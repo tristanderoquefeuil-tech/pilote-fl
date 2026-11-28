@@ -1,6 +1,17 @@
 {
- "maj": "2026-11-28T13:59:06.824Z",
+ "maj": "2026-11-28T21:40:16.165Z",
  "articles": [
+  {
+   "titre": "Info/Infox : supermarchés, les balances trompent-elles vraiment les consommateurs ?",
+   "source": "TF1+",
+   "date": "2026-11-28T20:35:11.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVGF4TnYzd1AwNElsaVBzV21mbHQ4ZDk0OWRqSEtnWVhqZkJ0dGVEOGpSZU5jMDBkMC1QSFNXZTZrVHgxcEZLWjg1UXJ5OURtRkdRNWRtN1pTZWxQXzJheVpYNnMwbWNWTnBuZUcxRVZKZ0hNajVDTWhYX2xaZDBidGNWaFFualg0RjBKTHJORTRvU1NRWm9kZzhmME12WFpldTZXQTV2Qm03NzEtWDBMNnJaNzd3UWtGblhyMmdicGlyVElDOVRvdGhkQ0FMYVpkajVz?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
   {
    "titre": "Crise climatique : 70 % d'aide pour les producteurs de fruits",
    "source": "Presse Agence",
@@ -65,17 +76,6 @@
    "img": "",
    "cats": [
     "fl",
-    "gms"
-   ]
-  },
-  {
-   "titre": "Le Loup d'Intermarché ou comment une pub de Noël est devenue une licence",
-   "source": "Je Bosse en Grande Distribution",
-   "date": "2026-11-27T14:39:19.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTnBDdGlzeXBTaVZRMnQzZG4ybnNwU3BZbGdBTWZLSlB6bERPRXRWY1pXM1g0Q0xnc3Y0bnpmTURnMzhLZzZnY2hBNGFJSXRtZlJMV0laaFRLQWNnVTZTcmNhSHhfTGJRbThOTFR2cDJxTVduWXQtbmQ2bXFQSWlVNHVKVzJzNnR3bnF4ajlJamJuQjI2NVBUYmJwaWc2NEtudWxzMDZMVE9pdmt3X3VWVVNab2V6TGVVc3N3Sm9rcDBOazFs?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
     "gms"
    ]
   },
@@ -311,6 +311,29 @@
    ]
   },
   {
+   "titre": "Consommation | Quatre enseignes rappellent des pommes de terre pour une teneur trop élevée de glycoalcaloïdes",
+   "source": "Action agricole Picarde",
+   "date": "2026-11-26T12:32:49.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSFU0RjNjby1wb19qT2FvbTZ6YnJtOGRaZzRJS2lwYXZlLTlfbjV4RDdLaXp3ak5icmpxNDUySUoyVnJvX0VjcUdiMkxqTGJjVGRObHJETUtvZnhsUGNnVFdJM1FZYmdPTmJaTmQzUmFOMGtScEhxXzd5ODZTTTJIaGdfTUFWZEVVU19reVRGOWFTY2tneE1DQ2c5Y2ppSTZLSldVUGZPWVJCdHpoeVdOM3l1X1F6MTNFbjJObE92c1dycHlsVmUyWWJ1dVhIVFE?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl",
+    "gms"
+   ]
+  },
+  {
+   "titre": "Tunisie : De nouvelles réductions sur le poulet, les fruits et les légumes ce week-end",
+   "source": "webdo",
+   "date": "2026-11-26T11:53:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUzQwZ0QwYkt4SzBRQnh0ckI3V1VXdGgwSkFkc25TSnpQeUpsdzZtc0xmQTBJSDlQZUtUMDRQWXRXd1RYMUJvMnRDMHFDRmVYT2xNSWprNEQyOFlqdU1tdW4xWFRDOFRURlVJcG03X0VUa3R5dkd3UER1b3VnNnJNS2JHZ0lVNFpxbDloZlFCVEc4ZGNON0ZQSHpuTUdDRzYxQjY5ZE1aOGp4Tk1GWmltWm9vRXNsNUIwMkFpc21Kc21QcVlFc2RNMzhHYm1CZTA?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
+  {
    "titre": "Lidl transforme son ancien magasin de Niort en Lidl Outlet et rouvre ce jeudi 26 novembre 2026",
    "source": "L’Express Franchise",
    "date": "2026-11-26T11:15:44.000Z",
@@ -326,6 +349,17 @@
    "source": "L’Express Franchise",
    "date": "2026-11-26T10:53:21.000Z",
    "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUEJqbXBSei1YLWV3cmNicm8tc0FKNmFBb3hMZGlLWWdQNFQ4S3hrZWdxMW9LQnJhcW4zdWFNcTNQaTdsTmhzZTdUUXpvX2hCcTZWS014b1lTS3pOaW5QYnp4Ql9NaDU0NnBOLWZweWRvWDVBV2RaXzN5dzNidGNidzVUbUNCY0ludWc?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Intermarché prévoit un nouveau rachat d'une filiale d'Auchan: quels sont ces 55 magasins qui pourraient bientôt changer d'enseigne?",
+   "source": "RMC",
+   "date": "2026-11-26T10:27:43.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNLUxmT01wcE8yRjVVc0hrOEFpNEQ2ZzVZT1FxMmttcnRBSlZKM2R1WnBPMEdJUTItcnR6VnlwMGpmVHRNU1FjQmUyQkhzR1A1OHFodEVMQWNjdVhmRExJUXpLeFBEVE5OeUpqenJ0MGstd1R6bl93ejJseUZIVENBb2VSX1d5NWxHeXpTbTRGV3VOLTlQQVNPVHBEOXdVZTQ5Q1ZJRGxxVVRiOGk0bEdwMlZQd2hVWDZaaVpyQzNvN29mXzBKMDVoTTdVQVF4VU1mMzAyMXRKVEZEZlF2ZHhkRzNLNXZHdi00aW5YSHRvM195SjNXaXhIWVk1V2ppZWZNLThEdjY0TVAtUzlHbGNaWkxIcDVCdUU0MW5xWVp1YXg0V2hSTERJb1AzVUllbWVGZE84?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -397,6 +431,17 @@
    "img": "",
    "cats": [
     "fl"
+   ]
+  },
+  {
+   "titre": "| Auchan Retail",
+   "source": "Auchan Retail",
+   "date": "2026-11-25T20:27:45.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUEh0Slc2WENKc2RvNkFEM2pnQ0owdUpaZEtKZjlWZ3B4RUxPRXVuOWd4TlZ5MFhObkRmSWVUeURCTnZ1Wk1XOGlqT3I0QmVfZ3FNUm4tdXRYaE94ckx2em9zVWFhSjJfRlFOajVscnhLaVdaWnhmVGZDdmVfNnVhc1pqb2Q3dU1yS2M4eng5Qm9yREJMMmRDWXZlWkxaVjFINTI3aUNmdVVRNTdrNUU5bW5PcS1ERVJaUkxsR3lPZWVoWGhZNTcwVS1uQWJMT0Y4LTN2aWsxdlRIQ1dqZUVQcDRRZ2M?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
    ]
   },
   {
@@ -484,18 +529,6 @@
    "resume": "",
    "img": "",
    "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Ne consommez pas ces pommes de terre vendues chez Lidl et Intermarché",
-   "source": "20 Minutes",
-   "date": "2026-11-25T10:42:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbGZYMEpTVHdUczktY3oxdl9zd1dwM0xBZ0JWN2xpNURwVE1WMk9fNG9feURLTllsVV9BWXN2MHBvTkFmMGNDVWtUalRLVDI5ajNDNVBaT2Jfa2RBMDRZZU1nQk01RHdJbi0tNEhTS2JSVF9yQ2JxRkt5NTU0U04zRnp6SjlzY0k3ODJVdXFhTmZ3d3ZMc3dOYzM2QnNLS3dWcmZfV0hERmlnNHE3ME9lVW0wbXpwRy1TSmk5VXZIMW4?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl",
     "gms"
    ]
   },
@@ -591,25 +624,15 @@
    ]
   },
   {
-   "titre": "Grand Frais ouvre ses portes à Aubagne : 1000 m², 5 métiers de bouche... tout savoir avant l'ouverture ce mercredi",
-   "source": "La Provence",
-   "date": "2026-11-24T16:30:04.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNazk5ZklidEVyQXhmM3BaN3FFYTgteFo2Q2R0SjZiUS03ZHZOYW9CY25aR1FMT1Z5WlhESVhBRFBraUJqTHlOM3A0ZmFVVGp2cnh2NHBJOW9LSjFBc2dySEwtb3F6cVpVNFdXS01PV1ZhdEdOSDZ2RzZUUUItbW15QnlBS1VoVUxUUDBkVlVKbmxsYVZVVm9JUFVESnktek03S0RFRVNNRjUwRWM2M1VZUXFsLWxiR2EtbnY5Z1JlbzVXU1daNXhjVXBEUVlXdHFqaWc0?oc=5",
+   "titre": "Auchan : des pommes de terre rouges sont impropres à la consommation",
+   "source": "60 Millions de Consommateurs",
+   "date": "2026-11-24T16:35:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcEZrZ3RGTHhfY1RNWFYtYnFMeFppRnlReC0yQmFqcy1FQ2gxWlY1YlBYbWRnaUJhTUpuaklvLWhSb2trbUZoeVQ3RTlEaWMzM0UtYjcxR2NSRmNQcXFRZF8zcHlOUU1zSkZzcm9ONFdBNTR3S2xjVWoyNU9xazhNaDVodU0tX1g2bkRtYjZlZW1FR05JMEFoRkVESGlrOHFZRnFDSUMwQjdDeG9wNTRhZWRkUzJQZFFwOVZ4X1Z0OTlULWxDTUZBTTZhc1p0YmZxXzgtYllIYw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
+    "fl",
     "gms"
-   ]
-  },
-  {
-   "titre": "Fruits et légumes : quatre événements à ne pas manquer entre décembre 2026 et mars 2027",
-   "source": "reussir.fr",
-   "date": "2026-11-24T13:30:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaVdGWTN6S05xbUQ3QklRTm1QRF93Zkh4a1pTOGZVdlZiVU9tdWNXSVJkcU1WSDh2YkhsNTkwV3R5R296UWIxbmJvMlZtbUZqbGRmZktQQ2hfeVVyU0tQS3ZOcUhIT2E5d1ZvMmRWdlhQbzdHakxjRDktdjlDNmhRWlc1V2xBcF84SUc2NC1MZURQOTZjTUV4MVdiOTVWeWh5eWhyS1pFMGJTT2ZQaFdpVnZNSGhpUQ?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
    ]
   },
   {
@@ -666,17 +689,6 @@
    "img": "",
    "cats": [
     "fl"
-   ]
-  },
-  {
-   "titre": "Carrefour : les franchisés frondeurs de l’AFC auraient trouvé un fournisseur alternatif à Codifrance après son rachat",
-   "source": "LSA conso",
-   "date": "2026-11-23T10:26:13.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOS19sT1FTV19DeURBNmxpNlpUbVdPbW1VSldWaXFYRG8zVl92Y3NaSmp5Z3VNOWRGdGNQTUI5d3RSZ1FRUFV1TWZFWmh2aEVlaVgzbWwzRFVrbHllb29jYzAzVVJ3aUZqN2pjc2FUWF9UbFh0bHkxU1BDbGNVRFBuVzFUZThyREp2UnJRYk1oMDJ1d1NvTzFPcXFybEZHdjF5U1lsOUg1NFFUN2M5UFpHRXdQN2ZDX3Zkc3JTTnhhUjFfU2l2UVRjdzVrWllVUHpNUktIdldVY2lpTDFPWGhDbS1hc214SUxPSVQxRktZN2NZSlUwTjJEQnlOeWo3NktTVy1mTllkWVl4WTh2clNBazZkbjJTeVh5R0dYUTE2dFNGUDJX?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
    ]
   },
   {
