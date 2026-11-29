@@ -19,10 +19,23 @@ Les saisies (opérations, rendez-vous, relevés de prix…) restent sur l'appare
 | `tools/prix.mjs` | Récupère les prix de vente au détail réels (INSEE, Open Prices) |
 | `tools/news.mjs` | Récupère les actualités fruits et légumes et GMS (flux RSS publics) |
 | `.github/workflows/news.yml` | Met à jour les actualités toutes les 3 heures, de 6 h à 21 h |
+| `tools/agent.mjs` | Pilote IA : l'essentiel du jour, les actions de la semaine et les tendances (`docs/data/agent.json`) |
+| `.github/workflows/agent.yml` | Lance Pilote IA chaque matin vers 6 h 45 |
+| `worker/` | Relais Cloudflare gratuit pour « Demander à Pilote IA » (voir `worker/LISEZMOI.md`) |
 
 ## Cours réels
 
 Source : Commission européenne, [Agri-food Data Portal](https://agridata.ec.europa.eu/extensions/API_Documentation/fruitandvegetables.html) (prix moyen départ station, France, hebdomadaire). Le robot GitHub (`cours.yml`) les met à jour chaque jour ; on peut le lancer à la main depuis l'onglet **Actions**.
+
+## Pilote IA (gratuit)
+
+Chaque matin, le robot `agent.yml` lit les actus, les cours, les prix et le calendrier des saisons, puis choisit les 3 à 6 actus qui comptent pour le rayon fruits et légumes, avec 3 actions pour la semaine et « ce qui monte » (Google Trends France, Bluesky ; YouTube en option).
+
+- **Sans réglage** : sélection automatique par mots-clés, sans IA.
+- **Avec l'IA gratuite de Cloudflare** (Workers AI, 10 000 neurones par jour, jamais facturé sur le plan gratuit) : ajoutez dans GitHub › Settings › Secrets and variables › Actions les secrets `CF_ACCOUNT_ID` et `CF_API_TOKEN` (voir `worker/LISEZMOI.md`).
+- **YouTube (option)** : secret `YT_API_KEY` (clé gratuite Google Cloud, « YouTube Data API v3 »).
+
+Règles : aucun chiffre absent des données (les phrases de l'IA qui en citent un autre sont écartées), chaque point cite sa source, et si l'IA échoue le résumé précédent est gardé. GitHub Models, prévu au départ, a été arrêté par GitHub le 30 juillet 2026.
 
 ## Publier une nouvelle version
 

@@ -1027,6 +1027,43 @@ nav.tabs.has-pill a[aria-current="page"]::before { display: none; }
 }
 /* Glissement entre onglets : la page qui suit le doigt ne crée pas de défilement horizontal */
 main { overflow-x: clip; }
+/* Pilote IA : l'essentiel du jour, tendances et questions */
+.ia-panel { margin-bottom: 16px; border-color: color-mix(in srgb, var(--leaf) 28%, var(--line)); background: linear-gradient(180deg, color-mix(in srgb, var(--leaf-soft) 55%, var(--surface)), var(--surface) 120px); }
+.ia-panel .ph { margin-bottom: 10px; }
+.ia-badge { display: inline-grid; place-items: center; width: 26px; height: 22px; border-radius: 7px; background: var(--primary); color: var(--on-primary); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.04em; }
+.ia-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.ia-list li { display: grid; gap: 4px; padding: 10px 2px; border-top: 1px solid var(--line); min-width: 0; }
+.ia-list li:first-child { border-top: 0; padding-top: 0; }
+.ia-list a { color: var(--text); font-weight: 650; font-size: 0.95rem; line-height: 1.35; text-decoration: none; overflow-wrap: anywhere; }
+.ia-list a:hover { color: var(--leaf); text-decoration: underline; }
+.ia-list p { margin: 0; color: var(--text-2); font-size: 0.86rem; line-height: 1.45; }
+.ia-theme { font-size: 0.68rem; padding: 1px 8px; border-radius: 999px; }
+.ia-actions { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 0.88rem; line-height: 1.45; color: var(--text); }
+.ia-src { color: var(--muted); font-size: 0.76rem; white-space: nowrap; }
+.ia-tend { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.ia-tc { display: grid; gap: 3px; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface); color: var(--text); text-decoration: none; font-size: 0.8rem; line-height: 1.35; min-width: 0; }
+.ia-tc:hover { border-color: var(--line-strong); }
+.ia-tc b { font-size: 0.92rem; }
+.ia-tc b::first-letter { text-transform: uppercase; }
+.ia-tc span { color: var(--text-2); }
+.ia-tc em { font-style: normal; color: var(--ink); }
+.ia-tc small { color: var(--muted); font-size: 0.7rem; }
+.ia-mention { margin: 12px 0 0; font-size: 0.76rem; }
+.ia-ask { margin-bottom: 16px; }
+.ia-ask .ph { margin-bottom: 10px; }
+.ia-ask-row { display: flex; gap: 8px; }
+.ia-ask-row input { flex: 1; min-width: 0; }
+.ia-rep { margin-top: 12px; padding: 12px 14px; border-radius: var(--radius-sm); background: var(--surface-2); border: 1px solid var(--line); font-size: 0.9rem; line-height: 1.5; color: var(--text); }
+.ia-rep p { margin: 0 0 6px; }
+.ia-rep p:last-child { margin-bottom: 0; }
+.ia-rep .ia-q { color: var(--muted); font-size: 0.8rem; }
+.ia-rep.wait { color: var(--muted); }
+.ia-rep.err { background: var(--bad-soft); color: var(--bad-ink); border-color: transparent; }
+@media (max-width: 600px) {
+  .ia-panel, .ia-ask { padding: 16px; }
+  .ia-tend { grid-template-columns: 1fr 1fr; }
+  .ia-ask-row { flex-direction: column; }
+}
 
 
 /* ===== Cours d'achat : même thème que le reste de l'appli (jetons de pro.css), clair ou sombre selon le système ===== */
@@ -1171,6 +1208,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       <section id="view-accueil" class="view">
         <div class="page">
           <span id="h-date" hidden></span>
+          <div class="panel ia-panel" id="ia-home" hidden></div>
           <div class="mk-hits" id="h-px"></div>
           <div class="kpis" id="h-kpis"></div>
           <div class="dash">
@@ -1522,6 +1560,16 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       <!-- ============ ACTUALITÉS ============ -->
       <section id="view-news" class="view" hidden>
         <div class="page">
+          <div class="panel ia-panel" id="ia-news" hidden></div>
+          <form class="panel ia-ask" id="ia-ask" hidden>
+            <div class="ph"><h3>Demander à Pilote IA</h3><span class="note push" id="ia-quota"></span></div>
+            <div class="ia-ask-row">
+              <input id="ia-q" type="text" maxlength="400" placeholder="Ex. : quels produits mettre en avant cette semaine ?" aria-label="Votre question à Pilote IA" autocomplete="off" enterkeyhint="send">
+              <button type="submit" class="primary" id="ia-go">Demander</button>
+            </div>
+            <div class="ia-rep" id="ia-rep" aria-live="polite" hidden></div>
+            <p class="note ia-mention">Réponses générées par IA à partir des actus, cours et prix du jour : vérifiez les sources. 10 questions par jour.</p>
+          </form>
           <div class="panel">
             <div class="ph news-ph">
               <div class="seg" role="group" aria-label="Rubrique">
@@ -1600,7 +1648,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.30</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.31</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -2866,6 +2914,67 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   $("news-refresh").addEventListener("click", () => loadNews(true));
   newsDot();
   setTimeout(() => loadNews().catch(() => {}), 1500); // au démarrage, sans retarder l'affichage
+
+  // ================= Pilote IA : l'essentiel du jour, tendances et questions =================
+  // agent.json est publié chaque matin par GitHub (tools/agent.mjs) ; les questions passent par un relais
+  // Cloudflare gratuit (worker/pilote-ia.js). Aucune clé dans l'appli.
+  const AGENT_URL = "https://tristanderoquefeuil-tech.github.io/pilote-fl/data/agent.json", IA_URL = "";
+  const AGENT_KEY = "pfl-agent";
+  let agent = null;
+  try { agent = JSON.parse(local.get(AGENT_KEY, "null")); } catch { agent = null; }
+  const IA_THEME = { "Rappel produit": "out", "Prix et cours": "", "Météo et récoltes": "soft", "Réglementation": "soft", "Enseignes et négociations": "" };
+  function renderAgent() {
+    ["ia-home", "ia-news"].forEach((id) => {
+      const box = $(id), full = id === "ia-news";
+      if (!agent || !Array.isArray(agent.essentiel) || !agent.essentiel.length) { box.hidden = true; return; }
+      const d = new Date(agent.maj);
+      const quand = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+      const ess = full ? agent.essentiel : agent.essentiel.slice(0, 3);
+      const tend = (agent.tendances || []).filter((t) => t.sujet);
+      box.innerHTML = `<div class="ph"><span class="ia-badge" aria-hidden="true">IA</span><h3>Pilote IA · l'essentiel du jour</h3><span class="note">${esc(quand)}</span>${full ? "" : '<button type="button" class="link" data-go="news">Tout voir</button>'}</div>
+        <ol class="ia-list">${ess.map((e) => `<li><div class="news-meta"><span class="chip ${IA_THEME[e.theme] || ""} ia-theme">${esc(e.theme || "")}</span><b>${esc(e.source)}</b></div>
+          <a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">${esc(e.titre)}</a><p>${esc(e.pourquoi || "")}</p></li>`).join("")}</ol>
+        ${(agent.actions || []).length ? `<div class="sub-h">Vos actions de la semaine</div><ul class="ia-actions">${agent.actions.map((a) => `<li>${esc(a.texte)} <span class="ia-src">Source : ${esc(a.source)}</span></li>`).join("")}</ul>` : ""}
+        ${tend.length ? `<div class="sub-h">Ce qui monte cette semaine</div><div class="ia-tend">${tend.map((t) => `<a class="ia-tc" href="${esc(t.lien || "#")}" target="_blank" rel="noopener noreferrer"><b>${esc(t.sujet)}</b><span>${esc(t.signal)}</span>${t.idee ? `<em>${esc(t.idee)}</em>` : ""}<small>${esc(t.source)}</small></a>`).join("")}</div>` : ""}
+        <p class="note ia-mention">${agent.mode === "ia" ? "Résumé généré par IA, vérifiez les sources." : "Sélection automatique par mots-clés (sans IA), vérifiez les sources."}</p>`;
+      box.hidden = false;
+    });
+  }
+  async function loadAgent() {
+    if (!AGENT_URL) return;
+    try {
+      const r = await fetch(AGENT_URL + "?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) throw new Error("http");
+      const j = await r.json();
+      if (!j || !Array.isArray(j.essentiel)) throw new Error("vide");
+      agent = j; local.set(AGENT_KEY, JSON.stringify(j));
+    } catch { /* hors ligne : dernier résumé gardé */ }
+    renderAgent();
+  }
+  // Questions : identifiant d'appareil anonyme pour la limite quotidienne
+  const iaAppareil = local.get("pfl-ia-id", "") || (() => { const id = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()); local.set("pfl-ia-id", id); return id; })();
+  if (IA_URL) {
+    $("ia-ask").hidden = false;
+    $("ia-ask").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const q = $("ia-q").value.trim(), rep = $("ia-rep");
+      if (q.length < 3) { $("ia-q").focus(); return; }
+      if (navigator.onLine === false) { rep.hidden = false; rep.className = "ia-rep err"; rep.textContent = "Pas de connexion : Pilote IA a besoin d'Internet pour répondre."; return; }
+      $("ia-go").disabled = true; rep.hidden = false; rep.className = "ia-rep wait"; rep.textContent = "Pilote IA réfléchit…";
+      try {
+        const r = await fetch(IA_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q, appareil: iaAppareil }) });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok || !j.reponse) throw new Error(j.erreur || "Pilote IA ne peut pas répondre pour le moment.");
+        rep.className = "ia-rep";
+        rep.innerHTML = `<p class="ia-q">${esc(q)}</p>${j.reponse.split(/\n+/).filter(Boolean).map((p) => `<p>${esc(p.replace(/\*\*/g, ""))}</p>`).join("")}`;
+      } catch (err) {
+        rep.className = "ia-rep err"; rep.textContent = navigator.onLine === false ? "Pas de connexion." : err instanceof TypeError ? "Pilote IA est injoignable pour le moment. Réessayez plus tard." : err.message;
+      }
+      $("ia-go").disabled = false;
+    });
+  }
+  renderAgent();
+  setTimeout(() => loadAgent(), 1800);
   netState();
   let coursBusy = false;
   async function refreshCours(force) {
