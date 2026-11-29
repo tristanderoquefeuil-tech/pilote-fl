@@ -4,6 +4,13 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.31 — 29 novembre 2026
+
+- **Pilote IA · l'essentiel du jour.** En haut de l'Accueil et de la page Actualités : les 3 à 6 actus qui comptent vraiment pour le rayon fruits et légumes (prix et cours, météo et récoltes, réglementation, enseignes et négociations, rappels produits), chacune avec sa source, son lien et une phrase « pourquoi ça vous concerne », plus 3 actions concrètes pour la semaine. Mis à jour chaque matin par un robot GitHub, gratuitement.
+- **Ce qui monte cette semaine.** Produits et recettes dont on parle de plus en plus : recherches en hausse sur Google en France et messages publics sur Bluesky (cette semaine contre la semaine d'avant), avec une idée de mise en avant en rayon.
+- **Demander à Pilote IA.** Sur la page Actualités, une zone pour poser une question ; la réponse s'appuie uniquement sur les actus, cours et prix du jour et cite ses sources (10 questions par jour et par appareil). Apparaît une fois le relais Cloudflare gratuit installé.
+- Tout est gratuit : IA de Cloudflare (offre gratuite, jamais facturée), sources publiques, aucune clé dans l'appli. Mention « résumé généré par IA, vérifiez les sources » sur chaque bloc.
+
 ## 3.30 — 25 novembre 2026
 
 - **Calendrier des saisons sur une seule colonne.** Sur téléphone, l'onglet Assortiment › Saisonnalité affiche à nouveau une ligne par produit (dessin + nom, puis les 12 mois), que l'on fait défiler de haut en bas, au lieu des deux colonnes serrées de la 3.23. Les cases sont plus grandes et lisibles, la ligne des mois reste collée en haut pendant le défilement. Rien ne change sur ordinateur.

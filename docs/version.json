@@ -1,6 +1,6 @@
 {
-  "versionCode": 41,
-  "versionName": "3.30",
+  "versionCode": 42,
+  "versionName": "3.31",
   "apk": "https://github.com/tristanderoquefeuil-tech/pilote-fl/releases/latest/download/PiloteFL.apk",
-  "notes": "Calendrier des saisons sur une seule colonne que l'on fait défiler, sur téléphone."
+  "notes": "Pilote IA : l'essentiel du jour pour le rayon fruits et légumes, les tendances de la semaine et des questions à l'assistant."
 }

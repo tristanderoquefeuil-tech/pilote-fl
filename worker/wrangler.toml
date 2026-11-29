@@ -1,0 +1,15 @@
+# Relais « Demander à Pilote IA » : Cloudflare Worker gratuit (voir worker/LISEZMOI.md).
+name = "pilote-ia"
+main = "pilote-ia.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# Modèles d'IA de Cloudflare (Workers AI), sans clé
+[ai]
+binding = "AI"
+
+# Compteurs de questions par jour (stockage KV gratuit).
+# Remplacez l'identifiant après « npx wrangler kv namespace create LIMITES ».
+[[kv_namespaces]]
+binding = "LIMITES"
+id = "A_REMPLACER"
