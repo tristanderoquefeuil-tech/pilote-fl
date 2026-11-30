@@ -757,7 +757,7 @@ nav.tabs .side-label:first-child { margin-top: 0; }
   nav.tabs { overflow: hidden; gap: 0; }
   nav.tabs a { flex: 1 1 0; min-width: 0; padding: 7px 0 6px; gap: 3px; }
   nav.tabs svg { width: 18px; height: 18px; }
-  nav.tabs .short { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.56rem; letter-spacing: -0.01em; }
+  nav.tabs .short { display: block; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.53rem; letter-spacing: -0.02em; }
 }
 
 /* ---------- Barre de menu ---------- */
@@ -800,7 +800,7 @@ nav.tabs a { position: relative; }
   .nav-more.on, .nav-more[aria-expanded="true"] { background: var(--side-active); color: var(--side-active-text); }
   .nav-more svg { width: 19px; height: 19px; }
   nav.tabs svg { width: 19px; height: 19px; }
-  nav.tabs .short { font-size: 0.64rem; letter-spacing: 0; }
+  nav.tabs .short { font-size: 0.58rem; letter-spacing: -0.01em; } /* 6 onglets : les noms tiennent en entier */
   nav.tabs .nav-badge .nav-badge { position: absolute; top: 2px; left: calc(50% + 4px); margin: 0; min-width: 17px; height: 17px; font-size: 0.62rem; padding: 0 4px; }
 }
 
@@ -852,7 +852,7 @@ th.sorted .th-sort { color: var(--text); }
   }
   nav.tabs::-webkit-scrollbar { display: none; }
   nav.tabs a[data-view] { order: 0; } /* ordre naturel : Accueil, Analyse, Promo, Assortiment, Prix */
-  nav.tabs a, nav.tabs a.m-more { display: flex; flex: 1 1 0; min-width: 62px; scroll-snap-align: center; padding: 8px 0 7px; }
+  nav.tabs a, nav.tabs a.m-more { display: flex; flex: 1 1 0; min-width: 52px; scroll-snap-align: center; padding: 8px 0 7px; }
   nav.tabs a:first-of-type { margin-left: 4px; }
   nav.tabs a:last-of-type { margin-right: 4px; }
 }
@@ -1064,6 +1064,69 @@ main { overflow-x: clip; }
   .ia-tend { grid-template-columns: 1fr 1fr; }
   .ia-ask-row { flex-direction: column; }
 }
+/* Pilote IA : sur les réseaux */
+.ia-rs { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.ia-rs-i { display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: baseline; padding: 8px 10px; border-radius: var(--radius-sm); border: 1px solid var(--line); background: var(--surface); color: var(--text); text-decoration: none; font-size: 0.78rem; min-width: 0; }
+.ia-rs-i:hover { border-color: var(--line-strong); }
+.ia-rs-i b { grid-column: 1 / -1; font-size: 0.88rem; overflow-wrap: anywhere; }
+.ia-rs-i b::first-letter { text-transform: uppercase; }
+.ia-rs-n { color: var(--text-2); white-space: nowrap; }
+.ia-rs-i small { grid-column: 1 / -1; color: var(--muted); font-size: 0.7rem; }
+.ia-evo { font-size: 0.72rem; font-weight: 650; color: var(--muted); text-align: right; white-space: nowrap; }
+.ia-evo.up { color: var(--leaf); }
+.ia-evo.down { color: var(--bad-ink); }
+.ia-quotes { display: grid; gap: 6px; margin-top: 8px; }
+.ia-quotes a { display: grid; gap: 2px; padding: 8px 12px; border-left: 3px solid var(--leaf-soft); color: var(--text-2); text-decoration: none; font-size: 0.82rem; line-height: 1.4; overflow-wrap: anywhere; }
+.ia-quotes a:hover { border-left-color: var(--leaf); }
+.ia-quotes small { color: var(--muted); font-size: 0.7rem; }
+.ia-rs-src { margin: 8px 0 0; font-size: 0.72rem; }
+@media (max-width: 600px) { .ia-rs { grid-template-columns: 1fr 1fr; } }
+/* Page Tendances : bulles */
+.tr-ph { margin-bottom: 10px; }
+.tr-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 0.74rem; color: var(--muted); margin-bottom: 8px; }
+.tr-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.tr-legend-size { margin-left: auto; font-style: italic; }
+.tr-c { display: inline-block; width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--tr-ink, var(--leaf)); background: var(--tr-bg, var(--leaf-soft)); flex: none; }
+.fruit { --tr-ink: var(--warn-ink); --tr-bg: var(--warn-soft); --tr-line: var(--chart-2); }
+.légume, .produit { --tr-ink: var(--leaf); --tr-bg: var(--leaf-soft); --tr-line: var(--leaf); }
+.recette { --tr-ink: var(--info); --tr-bg: var(--info-soft); --tr-line: var(--info); }
+.recherche { --tr-ink: var(--text-2); --tr-bg: var(--surface-3); --tr-line: var(--line-strong); }
+.tr-bulles { position: relative; min-height: 120px; margin: 4px 0 6px; }
+.tr-b { all: unset; box-sizing: border-box; position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 4px; border-radius: 50%; text-align: center; cursor: pointer; color: var(--tr-ink); background: radial-gradient(circle at 31% 24%, rgba(255, 255, 255, var(--tr-glint)) 0, rgba(255, 255, 255, calc(var(--tr-glint) * 0.35)) 13%, transparent 30%), radial-gradient(circle at 38% 32%, color-mix(in srgb, #fff 42%, var(--tr-bg)) 0, var(--tr-bg) 48%, color-mix(in srgb, var(--tr-line) 38%, var(--tr-bg)) 100%); border: 1px solid color-mix(in srgb, var(--tr-line) 40%, transparent); box-shadow: var(--tr-depth), var(--tr-drop); transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease; --tr-glint: 0.85; --tr-depth: inset -5px -7px 14px color-mix(in srgb, var(--tr-line) 30%, transparent), inset 3px 4px 8px rgba(255, 255, 255, 0.45); --tr-drop: 0 12px 16px -8px rgba(18, 27, 21, 0.32), 0 3px 6px rgba(18, 27, 21, 0.08); line-height: 1.12; }
+.tr-b b { font-weight: 700; max-width: 94%; overflow-wrap: normal; word-break: keep-all; }
+.tr-b b::first-letter { text-transform: uppercase; }
+.tr-b .tr-s { font-size: 0.74em; font-weight: 650; opacity: 0.85; white-space: nowrap; }
+.tr-b.hausse .tr-s, .tr-b.nouveau .tr-s { color: var(--leaf); }
+.tr-b.baisse .tr-s { color: var(--bad-ink); }
+.tr-b:hover { transform: scale(1.05); --tr-drop: 0 18px 20px -9px rgba(18, 27, 21, 0.36), 0 4px 8px rgba(18, 27, 21, 0.1); }
+.tr-b b, .tr-b .tr-s { text-shadow: 0 1px 0 color-mix(in srgb, var(--tr-bg) 70%, transparent); }
+.tr-b:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.tr-b.sel { border-color: var(--tr-line); border-width: 3px; transform: scale(1.06); box-shadow: 0 0 0 4px color-mix(in srgb, var(--tr-line) 22%, transparent), var(--tr-depth), var(--tr-drop); }
+@media (prefers-color-scheme: dark) { .tr-b { --tr-glint: 0.5; --tr-depth: inset -5px -7px 14px rgba(0, 0, 0, 0.35), inset 3px 4px 8px rgba(255, 255, 255, 0.12); --tr-drop: 0 12px 16px -8px rgba(0, 0, 0, 0.6), 0 3px 6px rgba(0, 0, 0, 0.3); } }
+@media (prefers-reduced-motion: no-preference) {
+  .tr-b { animation: tr-pop 0.42s cubic-bezier(0.2, 0.9, 0.3, 1.25) backwards, tr-float 4.6s ease-in-out infinite; animation-delay: calc(var(--i) * 28ms), calc(var(--i) * -0.73s); }
+  @keyframes tr-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
+  @keyframes tr-pop { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
+}
+.tr-detail { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 6px; display: grid; gap: 8px; font-size: 0.88rem; line-height: 1.45; color: var(--text); }
+.tr-detail p { margin: 0; }
+.tr-hint { color: var(--muted); text-align: center; font-size: 0.84rem; }
+.tr-d-h { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.tr-d-h h3 { margin: 0; font-size: 1.1rem; }
+.tr-d-h h3::first-letter { text-transform: uppercase; }
+.tr-d-h .tr-c { width: 14px; height: 14px; }
+.tr-d-sig { color: var(--text-2); font-weight: 600; }
+.tr-idee { display: grid; gap: 2px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--leaf-soft); color: var(--ink); }
+.tr-idee b { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; }
+.tr-src { font-size: 0.76rem; color: var(--muted); }
+.tr-src a { color: var(--leaf); }
+@media (max-width: 600px) {
+  .tr-panel { padding: 14px; }
+  .tr-ph .seg { width: 100%; }
+  .tr-ph .seg button { flex: 1; padding-inline: 4px; font-size: 0.8rem; }
+  .tr-ph .push { width: 100%; margin-left: 0; }
+  .tr-legend-size { margin-left: 0; width: 100%; }
+}
 
 
 /* ===== Cours d'achat : même thème que le reste de l'appli (jetons de pro.css), clair ou sombre selon le système ===== */
@@ -1186,6 +1249,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       <a href="#assort" data-view="assort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="full">Assortiment et saison</span><span class="short">Assortiment</span></a>
       <div class="side-label">Outils</div>
       <a href="#marche" data-view="marche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v18M17 3v18"/><rect x="5" y="7" width="4" height="8" rx="1"/><rect x="15" y="5" width="4" height="10" rx="1"/></svg><span class="full">Prix et marge</span><span class="short">Prix</span></a>
+      <a href="#tendances" data-view="tendances"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="14.5" r="5.5"/><circle cx="17" cy="7.5" r="4"/><circle cx="18" cy="17.5" r="2.5"/></svg><span class="full">Tendances</span><span class="short">Tendances</span></a>
     </nav>
     <button type="button" class="nav-arrow l" id="nav-arrow-l" aria-label="Outils précédents" tabindex="-1" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button type="button" class="nav-arrow r" id="nav-arrow-r" aria-label="Autres outils" tabindex="-1" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -1557,6 +1621,27 @@ details.mk-panel:not([open]) { padding-block: 12px; }
         </div>
       </section>
 
+      <!-- ============ TENDANCES ============ -->
+      <section id="view-tendances" class="view" hidden>
+        <div class="page">
+          <div class="panel tr-panel">
+            <div class="ph tr-ph">
+              <div class="seg" role="group" aria-label="Type de tendance">
+                <button type="button" data-tr="tout" aria-pressed="true">Tout</button>
+                <button type="button" data-tr="fruit" aria-pressed="false">Fruits</button>
+                <button type="button" data-tr="légume" aria-pressed="false">Légumes</button>
+                <button type="button" data-tr="recette" aria-pressed="false">Recettes</button>
+              </div>
+              <span class="note push" id="tr-maj"></span>
+            </div>
+            <div class="tr-legend" aria-hidden="true"><span><i class="tr-c fruit"></i>Fruit</span><span><i class="tr-c légume"></i>Légume</span><span><i class="tr-c recette"></i>Recette</span><span><i class="tr-c recherche"></i>Recherche Google</span><span class="tr-legend-size">Plus la bulle est grande, plus on en parle</span></div>
+            <div class="tr-bulles" id="tr-bulles" role="list" aria-label="Bulles de tendances"></div>
+            <div class="tr-detail" id="tr-detail" aria-live="polite" hidden></div>
+            <p class="note ia-mention" id="tr-note"></p>
+          </div>
+        </div>
+      </section>
+
       <!-- ============ ACTUALITÉS ============ -->
       <section id="view-news" class="view" hidden>
         <div class="page">
@@ -1648,7 +1733,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.31</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.32</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -1929,7 +2014,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   })();
 
   // ================= Navigation =================
-  const VIEWS = ["accueil", "analyse", "promo", "assort", "com", "marche", "saison", "marge", "reglages", "news"];
+  const VIEWS = ["accueil", "analyse", "promo", "assort", "com", "marche", "saison", "marge", "tendances", "reglages", "news"];
   const DATE_LONG = today.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const PAGE_TITLES = {
     accueil: ["Tableau de bord", `${DATE_LONG.charAt(0).toUpperCase() + DATE_LONG.slice(1)} · semaine ${isoWeek(today).split("-S")[1]}`],
@@ -1939,6 +2024,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     assort: ["Atelier assortiment", "Matrice d'assortiment, rendez-vous fournisseurs et veille prix"],
     marche: ["Cours d'achat", "Vos prix d'achat, tendances et alertes de prix"],
     news: ["Actualités", "Fruits et légumes et grande distribution"],
+    tendances: ["Tendances", "Ce dont on parle sur les réseaux cette semaine, vu par Pilote IA"],
     reglages: ["Paramètres et guide", "Préférences, sauvegarde de vos données et mode d'emploi"],
     demarque: ["Démarque", "Ventes et pertes par produit, magasin et semaine"],
     marge: ["Simulateur de marge", "Marge réelle après freinte et démarque"],
@@ -1988,6 +2074,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     if (v === "accueil") setTimeout(() => renderHome(), 0);
     if (v === "reglages") setTimeout(() => renderSettings(), 0);
     if (v === "news") setTimeout(() => newsOnShow(), 0);
+    if (v === "tendances") setTimeout(() => renderBulles(), 0);
     if (v === "marge") setTimeout(() => { if (!margeTouched) loadType(); }, 0);
     const [t, sub] = PAGE_TITLES[v];
     $("tb-title").textContent = t;
@@ -2109,7 +2196,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
 
   // ================= Téléphone : glisser le doigt pour passer à l'onglet voisin =================
   // Ordre de la barre du bas, en passant par les sous-onglets de chaque thème
-  const SWIPE_SEQ = ["accueil", "analyse", "promo", "com", "assort", "saison", "marche", "marge"];
+  const SWIPE_SEQ = ["accueil", "analyse", "promo", "com", "assort", "saison", "marche", "marge", "tendances"];
   (() => {
     const mainEl = document.querySelector("main");
     if (!mainEl) return;
@@ -2923,6 +3010,22 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   let agent = null;
   try { agent = JSON.parse(local.get(AGENT_KEY, "null")); } catch { agent = null; }
   const IA_THEME = { "Rappel produit": "out", "Prix et cours": "", "Météo et récoltes": "soft", "Réglementation": "soft", "Enseignes et négociations": "" };
+  // Sur les réseaux : fruits, légumes et recettes les plus cités cette semaine (Bluesky et Mastodon)
+  function reseauxHtml(full) {
+    const r = (agent.reseaux || []).filter((x) => x.terme && x.semaine > 0).slice(0, full ? 12 : 6);
+    if (!r.length) return "";
+    const evo = (x) => {
+      if (!x.avant) return '<span class="ia-evo up">nouveau</span>';
+      const e = x.semaine / x.avant - 1;
+      return Math.abs(e) < 0.1 ? '<span class="ia-evo">stable</span>' : `<span class="ia-evo ${e > 0 ? "up" : "down"}">${e > 0 ? "▲" : "▼"} ${Math.round(Math.abs(e) * 100)} %</span>`;
+    };
+    const ex = full ? r.flatMap((x) => (x.exemples || []).slice(0, 1).map((e) => ({ ...e, terme: x.terme }))).slice(0, 3) : [];
+    return `<div class="sub-h">Sur les réseaux cette semaine</div>
+      <div class="ia-rs">${r.map((x) => `<a class="ia-rs-i" href="https://bsky.app/search?q=${encodeURIComponent(x.terme)}" target="_blank" rel="noopener noreferrer" title="${x.bluesky || 0} sur Bluesky, ${x.mastodon || 0} sur Mastodon ; ${x.avant} la semaine d'avant">
+        <b>${esc(x.terme)}</b><span class="ia-rs-n">${x.semaine} message${x.semaine > 1 ? "s" : ""}</span>${evo(x)}<small>${x.type === "recette" ? "recette" : x.saison ? "de saison" : esc(x.type || "")}</small></a>`).join("")}</div>
+      ${ex.length ? `<div class="ia-quotes">${ex.map((e) => `<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">« ${esc(e.texte)}${e.texte.length >= 160 ? "…" : ""} »<small>${esc(e.reseau || "")} · ${esc(e.terme)}</small></a>`).join("")}</div>` : ""}
+      <p class="note ia-rs-src">Messages publics en français sur Bluesky et Mastodon qui citent le produit dans un contexte cuisine, comparés à la semaine d'avant.</p>`;
+  }
   function renderAgent() {
     ["ia-home", "ia-news"].forEach((id) => {
       const box = $(id), full = id === "ia-news";
@@ -2936,6 +3039,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
           <a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">${esc(e.titre)}</a><p>${esc(e.pourquoi || "")}</p></li>`).join("")}</ol>
         ${(agent.actions || []).length ? `<div class="sub-h">Vos actions de la semaine</div><ul class="ia-actions">${agent.actions.map((a) => `<li>${esc(a.texte)} <span class="ia-src">Source : ${esc(a.source)}</span></li>`).join("")}</ul>` : ""}
         ${tend.length ? `<div class="sub-h">Ce qui monte cette semaine</div><div class="ia-tend">${tend.map((t) => `<a class="ia-tc" href="${esc(t.lien || "#")}" target="_blank" rel="noopener noreferrer"><b>${esc(t.sujet)}</b><span>${esc(t.signal)}</span>${t.idee ? `<em>${esc(t.idee)}</em>` : ""}<small>${esc(t.source)}</small></a>`).join("")}</div>` : ""}
+        ${reseauxHtml(full)}
         <p class="note ia-mention">${agent.mode === "ia" ? "Résumé généré par IA, vérifiez les sources." : "Sélection automatique par mots-clés (sans IA), vérifiez les sources."}</p>`;
       box.hidden = false;
     });
@@ -2948,6 +3052,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       const j = await r.json();
       if (!j || !Array.isArray(j.essentiel)) throw new Error("vide");
       agent = j; local.set(AGENT_KEY, JSON.stringify(j));
+      if (!$("view-tendances").hidden) renderBulles();
     } catch { /* hors ligne : dernier résumé gardé */ }
     renderAgent();
   }
@@ -2973,6 +3078,90 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       $("ia-go").disabled = false;
     });
   }
+  // ---------- Page Tendances : bulles (taille = force du signal, couleur = type, flèche = sens) ----------
+  let trType = "tout", trSel = "";
+  const TR_TYPE = { fruit: "Fruit", "légume": "Légume", recette: "Recette", recherche: "Recherche Google", produit: "Produit" };
+  const trSens = (b) => b.sens === "hausse" ? `▲${b.evolution != null ? " " + b.evolution + " %" : ""}` : b.sens === "baisse" ? `▼ ${Math.abs(b.evolution)} %` : b.sens === "nouveau" ? "nouveau" : "stable";
+  // Placement des bulles : chacune vient se coller aux bulles déjà posées, au plus près du centre, sans chevauchement
+  function placer(items, W) {
+    const pos = [], G = 5, cx = W / 2, cy = 0;
+    const libre = (x, y, r) => x - r >= 2 && x + r <= W - 2 && pos.every((p) => Math.hypot(p.x - x, p.y - y) >= p.r + r + G - 0.01);
+    for (const it of items) {
+      const r = it.r, cand = [];
+      if (!pos.length) cand.push({ x: cx, y: cy });
+      // Contre une bulle (tout autour) et contre deux bulles à la fois (positions tangentes)
+      pos.forEach((p) => { for (let k = 0; k < 24; k++) { const a = (k / 24) * 2 * Math.PI; cand.push({ x: p.x + Math.cos(a) * (p.r + r + G), y: p.y + Math.sin(a) * (p.r + r + G) }); } });
+      for (let i = 0; i < pos.length; i++) for (let j = i + 1; j < pos.length; j++) {
+        const A = pos[i], B = pos[j], ra = A.r + r + G, rb = B.r + r + G, d = Math.hypot(B.x - A.x, B.y - A.y);
+        if (d > ra + rb || d < Math.abs(ra - rb) || !d) continue;
+        const l = (ra * ra - rb * rb + d * d) / (2 * d), h = Math.sqrt(Math.max(0, ra * ra - l * l));
+        const mx = A.x + (l * (B.x - A.x)) / d, my = A.y + (l * (B.y - A.y)) / d;
+        cand.push({ x: mx + (h * (B.y - A.y)) / d, y: my - (h * (B.x - A.x)) / d }, { x: mx - (h * (B.y - A.y)) / d, y: my + (h * (B.x - A.x)) / d });
+      }
+      let best = null, bd = Infinity;
+      for (const c of cand) { if (!libre(c.x, c.y, r)) continue; const dd = Math.hypot((c.x - cx) * 0.6, c.y - cy); if (dd < bd) { bd = dd; best = c; } }
+      if (best) pos.push({ ...best, r, it });
+    }
+    const top = Math.min(...pos.map((p) => p.y - p.r)), bas = Math.max(...pos.map((p) => p.y + p.r));
+    pos.forEach((p) => { p.y -= top - 4; });
+    return { pos, h: bas - top + 8 };
+  }
+  function renderBulles() {
+    const box = $("tr-bulles"), det = $("tr-detail");
+    const all = (agent && Array.isArray(agent.bulles)) ? agent.bulles : [];
+    $("tr-maj").textContent = agent && agent.maj ? "Mis à jour " + newsAgo(agent.maj) : "";
+    $("tr-note").textContent = all.some((b) => b.ia) ? "Résumés et idées rédigés par IA à partir des messages publics (Bluesky, Mastodon) et des recherches Google : vérifiez les sources." : "Sélection automatique à partir des messages publics (Bluesky, Mastodon) et des recherches Google, vérifiez les sources.";
+    const list = all.filter((b) => trType === "tout" || b.type === trType || (trType === "légume" && b.type === "produit"));
+    if (!list.length) {
+      box.style.height = "";
+      box.innerHTML = `<p class="empty">${all.length ? "Aucune tendance de ce type cette semaine." : navigator.onLine === false ? "Pas de connexion : les tendances s'afficheront au retour du réseau." : "Tendances indisponibles pour le moment."}</p>`;
+      det.hidden = true; return;
+    }
+    const W = box.clientWidth || 340;
+    trW = W;
+    // Taille selon la force du signal ; l'ensemble occupe environ la moitié d'un rectangle à peine plus haut que large
+    const base = list.map((b) => 0.32 + 0.68 * Math.sqrt(Math.max(0, Math.min(100, b.force)) / 100));
+    const Ht = Math.max(340, Math.min(W * (W < 600 ? 1.3 : 0.55), 620)), k = Math.sqrt((0.52 * W * Ht) / (Math.PI * base.reduce((s, x) => s + x * x, 0)));
+    const items = list.map((b, i) => ({ b, r: Math.max(24, Math.min(96, W / 3.2, k * base[i])) })).sort((x, y) => y.r - x.r);
+    const { pos, h } = placer(items, W);
+    box.style.height = h + "px";
+    box.innerHTML = pos.map((p, i) => {
+      const b = p.it.b, fleche = b.sens === "hausse" ? "▲" : b.sens === "baisse" ? "▼" : "";
+      return `<button type="button" role="listitem" class="tr-b ${esc(b.type)} ${esc(b.sens)}${b.id === trSel ? " sel" : ""}" data-b="${esc(b.id)}" style="left:${(p.x - p.r).toFixed(1)}px;top:${(p.y - p.r).toFixed(1)}px;width:${(2 * p.r).toFixed(1)}px;height:${(2 * p.r).toFixed(1)}px;--i:${i};font-size:${Math.max(9, Math.min(17, p.r / 3.4, (1.55 * p.r) / (0.6 * Math.max(...b.sujet.split(/\s+/).map((m) => m.length))))).toFixed(1)}px" aria-label="${esc(b.sujet)} : ${esc(b.signal)}"><b>${esc(b.sujet)}</b><span class="tr-s">${esc(p.r > 38 ? trSens(b) : fleche)}</span></button>`;
+    }).join("");
+    if (!list.some((b) => b.id === trSel)) trSel = "";
+    renderTrDetail();
+  }
+  function renderTrDetail() {
+    const det = $("tr-detail"), b = ((agent && agent.bulles) || []).find((x) => x.id === trSel);
+    document.querySelectorAll(".tr-b").forEach((x) => x.classList.toggle("sel", x.dataset.b === trSel));
+    det.hidden = false;
+    if (!b) { det.innerHTML = '<p class="tr-hint">Touchez une bulle pour voir le détail : sources, exemples et idée de mise en avant.</p>'; return; }
+    const ex = (b.exemples || []).map((e) => e.lien
+      ? `<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">« ${esc(e.texte)}${e.texte.length >= 160 ? "…" : ""} »<small>${esc(e.reseau || "")}</small></a>`
+      : `<div>« ${esc(e.texte)} »<small>${esc(e.reseau || "")}</small></div>`).join("");
+    const src = (b.sources || []).map((s) => s.lien ? `<a href="${esc(s.lien)}" target="_blank" rel="noopener noreferrer">${esc(s.nom)} (${esc(String(s.n))})</a>` : `${esc(s.nom)} (${esc(String(s.n))})`).join(" · ");
+    const chip = b.sens === "baisse" ? "out" : b.sens === "stable" ? "soft" : "";
+    det.innerHTML = `<div class="tr-d-h"><i class="tr-c ${esc(b.type)}"></i><h3>${esc(b.sujet)}</h3><span class="chip ${chip}">${esc(trSens(b))}</span><span class="note">${esc(TR_TYPE[b.type] || b.type)}${b.saison ? " · de saison" : ""}</span></div>
+      <p class="tr-d-sig">${esc(b.signal)}</p>
+      ${b.resume ? `<p>${esc(b.resume)}</p>` : ""}
+      ${b.idee ? `<div class="tr-idee"><b>Idée de mise en avant</b><span>${esc(b.idee)}</span></div>` : ""}
+      ${ex ? `<div class="ia-quotes">${ex}</div>` : ""}
+      <div class="tr-src">Sources : ${src}${b.ia ? " · texte rédigé par IA" : ""}</div>`;
+  }
+  $("tr-bulles").addEventListener("click", (e) => {
+    const t = e.target.closest("[data-b]"); if (!t) return;
+    trSel = trSel === t.dataset.b ? "" : t.dataset.b;
+    renderTrDetail();
+    if (trSel && matchMedia("(max-width: 900px)").matches) $("tr-detail").scrollIntoView({ behavior: reduceMq.matches ? "auto" : "smooth", block: "nearest" });
+  });
+  document.querySelectorAll("[data-tr]").forEach((b) => b.addEventListener("click", () => {
+    trType = b.dataset.tr;
+    document.querySelectorAll("[data-tr]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    renderBulles();
+  }));
+  let trW = 0;
+  window.addEventListener("resize", () => { const w = $("tr-bulles").clientWidth; if (!$("view-tendances").hidden && w && w !== trW) renderBulles(); });
   renderAgent();
   setTimeout(() => loadAgent(), 1800);
   netState();

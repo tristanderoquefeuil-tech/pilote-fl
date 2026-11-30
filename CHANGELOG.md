@@ -4,6 +4,11 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.32 — 30 novembre 2026
+
+- **Nouvel onglet Tendances (6e onglet de la barre du bas).** Des bulles pour les fruits, légumes et recettes dont on parle cette semaine : plus la bulle est grande, plus on en parle ; couleur selon le type (fruit orange, légume vert, recette bleu, recherche Google gris) ; flèche ▲ ou ▼ avec l'évolution par rapport à la semaine d'avant. Filtres Tout, Fruits, Légumes, Recettes. Toucher une bulle affiche le détail : nombre de messages par réseau avec les liens, ce qu'en disent les gens, une idée de mise en avant en rayon rédigée par Pilote IA, et des messages en exemple. Les bulles sont en 3D (sphères brillantes avec reflet et ombre portée, en clair comme en sombre), apparaissent une à une puis flottent doucement (sans animation si l'appareil demande moins d'animations).
+- **Sur les réseaux cette semaine.** Dans le bloc Pilote IA : les fruits, légumes et recettes les plus cités dans les messages publics en français sur Bluesky et Mastodon (tous les produits du calendrier, plus patate douce, potimarron, butternut, grenade, mangue…), avec le nombre de messages, l'évolution par rapport à la semaine d'avant et, sur la page Actualités, quelques messages en exemple. Seuls les messages qui parlent de cuisine sont comptés (« avoir le melon » ou « la cerise sur le gâteau » sont écartés). Les tendances « Ce qui monte » proposent une idée de mise en avant en rayon.
+
 ## 3.31 — 29 novembre 2026
 
 - **Pilote IA · l'essentiel du jour.** En haut de l'Accueil et de la page Actualités : les 3 à 6 actus qui comptent vraiment pour le rayon fruits et légumes (prix et cours, météo et récoltes, réglementation, enseignes et négociations, rappels produits), chacune avec sa source, son lien et une phrase « pourquoi ça vous concerne », plus 3 actions concrètes pour la semaine. Mis à jour chaque matin par un robot GitHub, gratuitement.

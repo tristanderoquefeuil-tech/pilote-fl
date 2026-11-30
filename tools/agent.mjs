@@ -112,30 +112,66 @@ async function googleTrends() {
 const AMBIGUS = { Orange: "oranges", Avocat: "avocat recette", Pomme: "pommes", "Mâche": "salade de mâche", Datte: "dattes", Kaki: "kakis", Ail: "ail cuisine" };
 const RECETTES = ["soupe", "velouté", "gratin", "raclette", "tartiflette", "pot-au-feu", "compote", "crumble", "potée"];
 const NON_ALIM = /apple crumble|jeu vid[ée]o|nintendo|playstation|steam\b/i; // homonymes (jeux…)
-const CUISINE = /recette|cuisin|mang|repas|plat|soupe|velout|four|po[eê]l|marche|march[ée]|saison|potager|jardin|legume|fruit|dessert|gout|miam|diner|dejeuner/;
+const CUISINE = /recette|cuisin|mang[eé]|repas|plat|soupe|velout|au four|poel|march[eé] |primeur|potager|legume|fruit|dessert|gout|miam|diner|dejeuner|tarte|gateau|compote|confiture|salade|cru|cuit|epluch|vitamine|panier|courses/;
+// Mots suivis sur les réseaux : tous les produits du calendrier, quelques produits « tendance » et des recettes de saison
+const EXTRAS = ["patate douce", "potimarron", "butternut", "châtaigne", "grenade", "mangue", "ananas", "litchi", "avocat", "champignon", "panais", "topinambour", "chou kale"];
+const TERMES = [...new Map([
+  ...PRODUITS.map((p) => [AMBIGUS[p.nom] || p.nom.toLowerCase(), { terme: AMBIGUS[p.nom] || p.nom.toLowerCase(), produit: p.nom, type: p.famille === "Fruit" ? "fruit" : "légume", saison: p.mois[m0] === 2 }]),
+  ...EXTRAS.map((t) => [AMBIGUS[t[0].toUpperCase() + t.slice(1)] || t, { terme: AMBIGUS[t[0].toUpperCase() + t.slice(1)] || t, produit: t, type: /grenade|mangue|ananas|litchi|ch[aâ]taigne|avocat/.test(t) ? "fruit" : "légume", saison: false }]),
+  ...RECETTES.map((t) => [t, { terme: t, produit: t, type: "recette", saison: false }]),
+]).values()];
+const motExact = (q) => new RegExp("(^|[^a-z])" + norm(q).replace(/[^a-z ]/g, ".") + "s?([^a-z]|$)");
+// Bluesky : messages publics en français contenant l'expression exacte, 7 derniers jours et 7 jours d'avant
 async function bluesky() {
   const iso = (j) => new Date(Date.now() - j * 864e5).toISOString().replace(/\.\d+Z$/, "Z");
-  const termes = [...new Set([...enSaison.map((n) => AMBIGUS[n] || n.toLowerCase()), ...RECETTES])].slice(0, 32);
-  const out = [];
-  for (const q of termes) {
+  const out = {};
+  for (const { terme: q } of TERMES) {
     try {
       const u = (s, e) => `https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=${encodeURIComponent(q)}&lang=fr&limit=100&since=${s}${e ? "&until=" + e : ""}`;
-      // On ne compte que les messages qui contiennent l'expression exacte (la recherche Bluesky prend aussi les mots séparés)
-      const mot = new RegExp("(^|[^a-z])" + norm(q).replace(/[^a-z ]/g, ".") + "s?([^a-z]|$)");
-      const garder = (j) => (j.posts || []).filter((p) => p.record && p.record.text && mot.test(norm(p.record.text)) && !NON_ALIM.test(p.record.text));
+      const mot = motExact(q); // la recherche Bluesky prend aussi les mots séparés
+      const garder = (j) => (j.posts || []).filter((p) => p.record && p.record.text && mot.test(norm(p.record.text)) && CUISINE.test(norm(p.record.text)) && !NON_ALIM.test(p.record.text)); // contexte cuisine obligatoire (« avoir le melon », « la cerise sur le gâteau »…)
       const sem = garder(JSON.parse(await getTexte(u(iso(7)))));
-      await pause(400);
+      await pause(300);
       const av = garder(JSON.parse(await getTexte(u(iso(14), iso(7)))));
-      await pause(400);
-      const ex = sem.filter((p) => p.record.text.length > 30 && CUISINE.test(norm(p.record.text))).slice(0, 2).map((p) => ({
-        texte: p.record.text.replace(/\s+/g, " ").slice(0, 160),
-        lien: `https://bsky.app/profile/${p.author.handle}/post/${p.uri.split("/").pop()}`,
+      await pause(300);
+      const RECETTE = /recette|#|au four|cuisin|dessert|soupe|velout|gratin|tarte|po[eê]l/i;
+      const ex = sem.filter((p) => p.record.text.length > 30).sort((x, y) => RECETTE.test(y.record.text) - RECETTE.test(x.record.text)).slice(0, 2).map((p) => ({
+        texte: p.record.text.replace(/\s+/g, " ").slice(0, 160), lien: `https://bsky.app/profile/${p.author.handle}/post/${p.uri.split("/").pop()}`, reseau: "Bluesky",
       }));
-      out.push({ terme: q, semaine: sem.length, avant: av.length, exemples: ex });
+      out[q] = { s: sem.length, a: av.length, ex };
     } catch (e) { console.warn("Bluesky", q, e.message); }
   }
-  // « Ce qui monte » : au moins 5 messages et nettement plus que la semaine d'avant
-  return out.filter((b) => b.semaine >= 5 && b.semaine >= b.avant * 1.3 + 2).sort((x, y) => y.semaine / (y.avant + 3) - x.semaine / (x.avant + 3)).slice(0, 6);
+  return out;
+}
+const decode = (t) => t.replace(/&amp;/g, "&").replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, "\"").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ");
+// Mastodon : messages publics des mots-dièse cuisine et fruits et légumes (instance française, sans clé)
+const MASTO = "https://piaille.fr";
+const HASHTAGS = ["recette", "recettes", "cuisine", "legumes", "fruits", "fruitsetlegumes", "mangerdesaison", "potager", "faitmaison", "soupe", "veggie", "vegetarien"];
+async function mastodon() {
+  const limite = Date.now() - 14 * 864e5, posts = new Map();
+  for (const tag of HASHTAGS) {
+    let max = "";
+    for (let page = 0; page < 5; page++) {
+      try {
+        const j = JSON.parse(await getTexte(`${MASTO}/api/v1/timelines/tag/${tag}?limit=40${max ? "&max_id=" + max : ""}`));
+        await pause(300);
+        if (!Array.isArray(j) || !j.length) break;
+        for (const p of j) if (!p.language || p.language === "fr") posts.set(p.uri, p);
+        max = j[j.length - 1].id;
+        if (new Date(j[j.length - 1].created_at) < limite) break;
+      } catch (e) { console.warn("Mastodon", tag, e.message); break; }
+    }
+  }
+  const semaine = Date.now() - 7 * 864e5, out = {};
+  const liste = [...posts.values()].filter((p) => new Date(p.created_at) >= limite).map((p) => ({ t: norm(p.content.replace(/<[^>]+>/g, " ")), brut: decode(p.content.replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim(), d: new Date(p.created_at), lien: p.url || p.uri }));
+  for (const { terme: q } of TERMES) {
+    const mot = motExact(q);
+    const m = liste.filter((p) => mot.test(p.t));
+    const sem = m.filter((p) => p.d >= semaine);
+    out[q] = { s: sem.length, a: m.length - sem.length, ex: sem.filter((p) => p.brut.length > 30).slice(0, 1).map((p) => ({ texte: p.brut.slice(0, 160), lien: p.lien, reseau: "Mastodon" })) };
+  }
+  console.log(`Mastodon : ${liste.length} messages lus`);
+  return out;
 }
 async function youtube() {
   if (!YT_API_KEY) return [];
@@ -145,7 +181,47 @@ async function youtube() {
   return (j.items || []).map((v) => ({ titre: v.snippet.title.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&"), chaine: v.snippet.channelTitle, lien: "https://www.youtube.com/watch?v=" + v.id.videoId })).slice(0, 6);
 }
 const sans = async (f, nom) => { try { return await f(); } catch (e) { console.warn(nom, "indisponible :", e.message); return []; } };
-const [trends, bsky, yt] = [await sans(googleTrends, "Google Trends"), await sans(bluesky, "Bluesky"), await sans(youtube, "YouTube")];
+const [trends, bs, ma, yt] = [await sans(googleTrends, "Google Trends"), await sans(bluesky, "Bluesky"), await sans(mastodon, "Mastodon"), await sans(youtube, "YouTube")];
+// Réseaux : mentions de la semaine (Bluesky + Mastodon) et comparaison avec la semaine d'avant
+const reseaux = TERMES.map((t) => {
+  const b = bs[t.terme] || { s: 0, a: 0, ex: [] }, m = ma[t.terme] || { s: 0, a: 0, ex: [] };
+  return { ...t, semaine: b.s + m.s, avant: b.a + m.a, bluesky: b.s, mastodon: m.s, exemples: [...m.ex, ...b.ex].slice(0, 2) };
+}).filter((r) => r.semaine > 0).sort((x, y) => y.semaine - x.semaine);
+// Un même message ne sert d'exemple qu'une fois
+const dejaVus = new Set();
+for (const r of reseaux) r.exemples = r.exemples.filter((e) => !dejaVus.has(e.lien) && dejaVus.add(e.lien));
+// « Ce qui monte » : au moins 5 messages et nettement plus que la semaine d'avant
+const bsky = reseaux.filter((b) => b.semaine >= 5 && b.semaine >= b.avant * 1.3 + 2).sort((x, y) => y.semaine / (y.avant + 3) - x.semaine / (x.avant + 3)).slice(0, 6);
+
+// ---------- Bulles de la page Tendances ----------
+// Taille (force) : volume de messages de la semaine ; sens : comparaison avec la semaine d'avant
+const maxSem = Math.max(1, ...reseaux.map((r) => r.semaine));
+const sensDe = (s, a) => (!a ? "nouveau" : s / a - 1 >= 0.1 ? "hausse" : s / a - 1 <= -0.1 ? "baisse" : "stable");
+const trafic = (t) => +String(t).replace(/[^\d]/g, "") || 0;
+const bullesBase = [
+  ...reseaux.filter((r) => r.semaine >= 3).slice(0, 16).map((r) => ({
+    sujet: r.terme, type: r.type, saison: r.saison, semaine: r.semaine, avant: r.avant, sens: sensDe(r.semaine, r.avant),
+    evolution: r.avant ? Math.round((r.semaine / r.avant - 1) * 100) : null,
+    force: Math.max(18, Math.round(100 * Math.sqrt(r.semaine / maxSem))),
+    sources: [
+      r.bluesky ? { nom: "Bluesky", n: r.bluesky, lien: `https://bsky.app/search?q=${encodeURIComponent(r.terme)}` } : null,
+      r.mastodon ? { nom: "Mastodon", n: r.mastodon, lien: (r.exemples.find((e) => e.reseau === "Mastodon") || {}).lien || "" } : null,
+    ].filter(Boolean),
+    exemples: r.exemples,
+  })),
+  ...trends.slice(0, 4).map((t) => ({
+    sujet: t.sujet, type: "recherche", saison: false, semaine: null, avant: null, sens: "hausse", evolution: null,
+    force: Math.min(100, 30 + Math.round(Math.log10(trafic(t.trafic) + 1) * 15)),
+    sources: [{ nom: "Google Trends", n: t.trafic, lien: "https://trends.google.fr/trending?geo=FR" }],
+    exemples: t.actu ? [{ texte: t.actu, lien: "", reseau: "Google Actualités" }] : [],
+  })),
+].map((b, i) => ({ id: "B" + (i + 1), ...b }));
+const signalDe = (b) => b.type === "recherche" ? `recherche en hausse sur Google en France (${b.sources[0].n})` : `${b.semaine} messages cette semaine sur les réseaux (${b.avant} la semaine d'avant)`;
+function resumeRegles(b) {
+  if (b.type === "recherche") return "Ce sujet fait partie des recherches qui montent sur Google aujourd'hui en France.";
+  const qui = b.type === "recette" ? "Cette recette" : "Ce produit";
+  return { nouveau: `${qui} apparaît dans les conversations cette semaine.`, hausse: `On en parle de plus en plus sur les réseaux.`, baisse: `On en parle moins que la semaine dernière.`, stable: `On en parle autant que la semaine dernière.` }[b.sens];
+}
 
 // ---------- Contexte (seule matière autorisée pour l'IA) ----------
 const lignesCours = faitsCours.slice(0, 10).map((f) => `- ${f.produit} : ${eurTxt(f.prix)}/kg HT départ station en semaine ${f.sem.split("-S")[1]} (${pctTxt(f.ev)} sur une semaine)${f.saison ? ", en pleine saison France" : ""} [source : Commission européenne]`);
@@ -158,7 +234,9 @@ const contexte = [
   "COURS D'ACHAT :", ...(lignesCours.length ? lignesCours : ["- aucune cotation récente"]),
   "PRIX DE VENTE AU DÉTAIL :", ...(lignesPrix.length ? lignesPrix : ["- aucun"]),
   "TENDANCES GOOGLE (recherches en hausse en France, filtrées alimentation) :", ...(trends.length ? trends.map((t) => `- « ${t.sujet} » (${t.trafic} recherches)${t.actu ? " — " + t.actu : ""}`) : ["- aucune recherche alimentaire dans le top du jour"]),
-  "BLUESKY (messages publics en français, 7 derniers jours contre 7 jours d'avant) :", ...(bsky.length ? bsky.map((b) => `- « ${b.terme} » : ${b.semaine} messages contre ${b.avant}`) : ["- pas de hausse nette"]),
+  "RÉSEAUX SOCIAUX (messages publics en français sur Bluesky et Mastodon, 7 derniers jours contre 7 jours d'avant) — en hausse :", ...(bsky.length ? bsky.map((b) => `- « ${b.terme} » : ${b.semaine} messages contre ${b.avant}`) : ["- pas de hausse nette"]),
+  "Les plus cités sur les réseaux cette semaine :", ...reseaux.slice(0, 8).map((r) => `- « ${r.terme} » : ${r.semaine} messages (${r.avant} la semaine d'avant)`),
+  "BULLES À COMMENTER (sujets suivis sur les réseaux, numérotés) :", ...(bullesBase.length ? bullesBase.map((b) => `[${b.id}] « ${b.sujet} » (${b.type}${b.saison ? ", en pleine saison" : ""}) : ${signalDe(b)}${b.exemples.length ? " ; exemples : " + b.exemples.map((e) => "« " + e.texte.slice(0, 120) + " »").join(" ; ") : ""}`) : ["- aucune"]),
   ...(yt.length ? ["YOUTUBE (vidéos recettes les plus vues de la semaine) :", ...yt.map((v) => `- ${v.titre} (${v.chaine})`)] : []),
 ].join("\n");
 
@@ -186,16 +264,20 @@ function actionsRegles() {
   if (arrivent.length) out.push({ texte: `Préparer l'arrivée en saison de ${arrivent.slice(0, 4).join(", ")} en ${MOIS_LONG[m1]} (assortiment, place en rayon).`, source: "calendrier Pilote F&L" });
   if (sortent.length) out.push({ texte: `Réduire les commandes de ${sortent.slice(0, 3).join(", ")}, qui sortent de saison.`, source: "calendrier Pilote F&L" });
   const top = bsky[0];
-  if (top) out.push({ texte: `Profiter de l'intérêt pour « ${top.terme} » (${top.semaine} messages Bluesky cette semaine contre ${top.avant}) : mise en avant ou idée recette en rayon.`, source: "Bluesky" });
+  if (top) out.push({ texte: `Profiter de l'intérêt pour « ${top.terme} » (${top.semaine} messages sur les réseaux cette semaine contre ${top.avant}) : mise en avant ou idée recette en rayon.`, source: "Bluesky et Mastodon" });
   const pv = faitsPrix.find((f) => Math.abs(f.ev) >= 0.05);
   if (pv) out.push({ texte: `Comparer votre prix de ${pv.produit} au prix moyen en rayon : ${eurTxt(pv.prix)}/kg (${pctTxt(pv.ev)} sur un mois).`, source: pv.source });
   const doux = faitsCours.find((f) => f.saison && f.ev < 0);
   if (doux && doux !== baisse) out.push({ texte: `${doux.produit} est en pleine saison et son cours d'achat baisse (${pctTxt(doux.ev)}) : bon candidat pour une promo.`, source: "Commission européenne" });
   return out.slice(0, 3);
 }
+function ideeRayon(r) {
+  if (r.type === "recette") return `Implantation croisée « ${r.terme} » : regrouper les fruits et légumes de la recette avec une fiche recette.`;
+  return r.saison ? `Mettre « ${r.terme} » en tête de rayon avec une idée recette : produit en pleine saison.` : `Rendre « ${r.terme} » plus visible en rayon (bout de gondole, idée recette).`;
+}
 function tendancesRegles() {
   return [
-    ...bsky.slice(0, 3).map((b) => ({ sujet: b.terme, signal: `${b.semaine} messages cette semaine sur Bluesky (${b.avant} la semaine d'avant)`, idee: "", source: "Bluesky", lien: `https://bsky.app/search?q=${encodeURIComponent(b.terme)}` })),
+    ...bsky.slice(0, 4).map((b) => ({ sujet: b.terme, signal: `${b.semaine} messages cette semaine sur les réseaux (${b.avant} la semaine d'avant)`, idee: ideeRayon(b), source: "Bluesky et Mastodon", lien: `https://bsky.app/search?q=${encodeURIComponent(b.terme)}` })),
     ...trends.slice(0, 2).map((t) => ({ sujet: t.sujet, signal: `recherche en hausse sur Google (${t.trafic})`, idee: "", source: "Google Trends", lien: "https://trends.google.fr/trending?geo=FR" })),
   ];
 }
@@ -207,7 +289,9 @@ Tu ne dois utiliser QUE les informations fournies. N'invente aucun chiffre, aucu
 Réponds uniquement par un objet JSON, sans texte autour, de cette forme :
 {"essentiel":[{"id":<numéro de l'actualité>,"pourquoi":"<une phrase : pourquoi ça concerne un category manager fruits et légumes>"}],
  "actions":[{"texte":"<action concrète pour la semaine>","source":"<source exacte entre crochets dans les données>"}],
- "tendances":[{"sujet":"<produit ou recette>","signal":"<ce que montrent les données>","idee":"<idée de mise en avant en rayon>","source":"Bluesky, Google Trends ou YouTube"}]}
+ "tendances":[{"sujet":"<produit ou recette>","signal":"<ce que montrent les données>","idee":"<idée de mise en avant en rayon>","source":"Bluesky et Mastodon, Google Trends ou YouTube"}],
+ "bulles":[{"id":"<identifiant B1, B2…>","resume":"<une phrase : de quoi parlent les gens à ce sujet, d'après les exemples>","idee":"<une idée concrète de mise en avant en rayon>"}]}
+"bulles" : une entrée pour CHAQUE sujet de la liste BULLES À COMMENTER. Si un sujet n'a manifestement rien à voir avec l'alimentation, mets "resume":"hors sujet".
 Règles : "essentiel" contient 3 à 6 actualités VRAIMENT importantes pour le métier (prix et cours, météo et récoltes, réglementation, enseignes et négociations, rappels produits), par ordre d'importance ; écarte la finance, la bourse, le sport, le marketing sans lien avec les fruits et légumes.
 "actions" contient exactement 3 actions, chacune appuyée sur une donnée fournie. "tendances" contient 0 à 4 éléments, seulement à partir des tendances fournies ; liste vide s'il n'y a rien d'alimentaire.`;
 async function appelIA() {
@@ -216,7 +300,7 @@ async function appelIA() {
       const r = await fetch(`https://api.cloudflare.com/client/v4/accounts/${CF_ACCOUNT_ID}/ai/run/${modele}`, {
         method: "POST",
         headers: { Authorization: "Bearer " + CF_API_TOKEN, "Content-Type": "application/json" },
-        body: JSON.stringify({ messages: [{ role: "system", content: CONSIGNE }, { role: "user", content: contexte }], max_tokens: 1600, temperature: 0.2 }),
+        body: JSON.stringify({ messages: [{ role: "system", content: CONSIGNE }, { role: "user", content: contexte }], max_tokens: 2800, temperature: 0.2 }),
         signal: AbortSignal.timeout(90000),
       });
       const j = await r.json();
@@ -245,7 +329,14 @@ if (CF_ACCOUNT_ID && CF_API_TOKEN) {
     const sujetsOk = norm([...bsky.map((b) => b.terme), ...trends.map((t) => t.sujet), ...yt.map((v) => v.titre)].join(" | "));
     const tendances = (Array.isArray(o.tendances) ? o.tendances : [])
       .filter((t) => t.sujet && sujetsOk.includes(norm(t.sujet).slice(0, 12)) && fiable(t.signal) && (!t.idee || fiable(t.idee)))
-      .map((t) => ({ sujet: t.sujet, signal: t.signal, idee: t.idee || "", source: t.source || "", lien: /bluesky/i.test(t.source) ? `https://bsky.app/search?q=${encodeURIComponent(t.sujet)}` : /youtube/i.test(t.source) ? (yt[0] || {}).lien || "" : "https://trends.google.fr/trending?geo=FR" })).slice(0, 4);
+      .map((t) => ({ sujet: t.sujet, signal: t.signal, idee: t.idee || "", source: t.source || "", lien: /bluesky|mastodon|r[ée]seau/i.test(t.source) ? `https://bsky.app/search?q=${encodeURIComponent(t.sujet)}` : /youtube/i.test(t.source) ? (yt[0] || {}).lien || "" : "https://trends.google.fr/trending?geo=FR" })).slice(0, 4);
+    for (const x of Array.isArray(o.bulles) ? o.bulles : []) {
+      const b = bullesBase.find((y) => y.id === String(x.id).trim());
+      if (!b) continue;
+      if (/hors sujet/i.test(x.resume || "")) { b.hors = true; continue; }
+      if (fiable(x.resume)) { b.resume = x.resume.trim(); b.ia = true; }
+      if (fiable(x.idee)) { b.idee = x.idee.trim(); b.ia = true; }
+    }
     if (essentiel.length >= 3) {
       sortie = { ...base, mode: "ia", modele: ia.modele, essentiel, actions: actions.length ? actions : actionsRegles(), tendances: tendances.length || !bsky.length ? tendances : tendancesRegles() };
     } else if (ancien) { console.log("Réponse de l'IA inutilisable : le résumé précédent est gardé."); process.exit(0); }
@@ -256,7 +347,9 @@ if (!sortie) {
   sortie = { ...base, mode: "regles", essentiel, actions: actionsRegles(), tendances: tendancesRegles() };
 }
 // Données brutes des tendances (affichées en détail et lues par le relais « Demander à Pilote IA »)
-sortie.sources = { trends, bluesky: bsky, youtube: yt };
+sortie.reseaux = reseaux.slice(0, 12).map((r) => ({ terme: r.terme, type: r.type, saison: r.saison, semaine: r.semaine, avant: r.avant, bluesky: r.bluesky, mastodon: r.mastodon, exemples: r.exemples }));
+sortie.sources = { trends, youtube: yt };
+sortie.bulles = bullesBase.filter((b) => !b.hors).map((b) => ({ ...b, signal: signalDe(b), resume: b.resume || resumeRegles(b), idee: b.idee || ideeRayon({ ...b, terme: b.sujet, produit: b.sujet }), ia: !!b.ia }));
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, JSON.stringify(sortie, null, 1) + "\n");
-console.log(`${OUT} : ${sortie.essentiel.length} actus, ${sortie.actions.length} actions, ${sortie.tendances.length} tendances (mode ${sortie.mode}${sortie.modele ? ", " + sortie.modele : ""}).`);
+console.log(`${OUT} : ${sortie.essentiel.length} actus, ${sortie.actions.length} actions, ${sortie.tendances.length} tendances, ${sortie.bulles.length} bulles (mode ${sortie.mode}${sortie.modele ? ", " + sortie.modele : ""}).`);
