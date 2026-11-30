@@ -1,5 +1,5 @@
 {
- "maj": "2026-11-30T11:25:36.461Z",
+ "maj": "2026-11-30T12:48:22.353Z",
  "mois": "novembre",
  "mode": "regles",
  "essentiel": [
@@ -93,9 +93,9 @@
    "terme": "soupe",
    "type": "recette",
    "saison": false,
-   "semaine": 94,
+   "semaine": 95,
    "avant": 91,
-   "bluesky": 90,
+   "bluesky": 91,
    "mastodon": 4,
    "exemples": [
     {
@@ -104,8 +104,8 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "La soupe au pistou LETZGOOOOOOO",
-     "lien": "https://bsky.app/profile/bricozouz.bsky.social/post/3n3jkq6wodc2g",
+     "texte": "#RappelProduit soupe courge - idées de saison Risques : inertes (verre, métal, plastique, papier, textile…) Motif : présence d'un corps étranger (fragment métal",
+     "lien": "https://bsky.app/profile/rappelconso.rivals.space.ap.brid.gy/post/3n3jp4flbxdc2",
      "reseau": "Bluesky"
     }
    ]
@@ -114,9 +114,9 @@
    "terme": "salade",
    "type": "légume",
    "saison": false,
-   "semaine": 90,
-   "avant": 72,
-   "bluesky": 90,
+   "semaine": 89,
+   "avant": 73,
+   "bluesky": 89,
    "mastodon": 0,
    "exemples": [
     {
@@ -135,9 +135,9 @@
    "terme": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 31,
-   "avant": 41,
-   "bluesky": 29,
+   "semaine": 30,
+   "avant": 40,
+   "bluesky": 28,
    "mastodon": 2,
    "exemples": [
     {
@@ -156,9 +156,9 @@
    "terme": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 21,
-   "avant": 34,
-   "bluesky": 21,
+   "semaine": 20,
+   "avant": 35,
+   "bluesky": 20,
    "mastodon": 0,
    "exemples": [
     {
@@ -174,27 +174,11 @@
    ]
   },
   {
-   "terme": "compote",
-   "type": "recette",
-   "saison": false,
-   "semaine": 15,
-   "avant": 15,
-   "bluesky": 14,
-   "mastodon": 1,
-   "exemples": [
-    {
-     "texte": "Yes j'ai jamais fait de recette du genre mais la compote par son humidité apporte du moelleux aux préparations en général donc c'est sûrement ça",
-     "lien": "https://bsky.app/profile/basos.bsky.social/post/3n3crhn46q224",
-     "reseau": "Bluesky"
-    }
-   ]
-  },
-  {
    "terme": "raclette",
    "type": "recette",
    "saison": false,
    "semaine": 14,
-   "avant": 10,
+   "avant": 11,
    "bluesky": 14,
    "mastodon": 0,
    "exemples": [
@@ -206,6 +190,22 @@
     {
      "texte": "Passion mettre du fromage à raclette SUR TOUT ! Semoule, pâtes, carottes et brocolis vapeur, pain au four, purée, fromage... SUR TOUT !",
      "lien": "https://bsky.app/profile/liligalipette.bsky.social/post/3n37jeikgns26",
+     "reseau": "Bluesky"
+    }
+   ]
+  },
+  {
+   "terme": "compote",
+   "type": "recette",
+   "saison": false,
+   "semaine": 14,
+   "avant": 16,
+   "bluesky": 13,
+   "mastodon": 1,
+   "exemples": [
+    {
+     "texte": "Yes j'ai jamais fait de recette du genre mais la compote par son humidité apporte du moelleux aux préparations en général donc c'est sûrement ça",
+     "lien": "https://bsky.app/profile/basos.bsky.social/post/3n3crhn46q224",
      "reseau": "Bluesky"
     }
    ]
@@ -337,15 +337,15 @@
    "sujet": "soupe",
    "type": "recette",
    "saison": false,
-   "semaine": 94,
+   "semaine": 95,
    "avant": 91,
    "sens": "stable",
-   "evolution": 3,
+   "evolution": 4,
    "force": 100,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 90,
+     "n": 91,
      "lien": "https://bsky.app/search?q=soupe"
     },
     {
@@ -361,12 +361,12 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "La soupe au pistou LETZGOOOOOOO",
-     "lien": "https://bsky.app/profile/bricozouz.bsky.social/post/3n3jkq6wodc2g",
+     "texte": "#RappelProduit soupe courge - idées de saison Risques : inertes (verre, métal, plastique, papier, textile…) Motif : présence d'un corps étranger (fragment métal",
+     "lien": "https://bsky.app/profile/rappelconso.rivals.space.ap.brid.gy/post/3n3jp4flbxdc2",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "94 messages cette semaine sur les réseaux (91 la semaine d'avant)",
+   "signal": "95 messages cette semaine sur les réseaux (91 la semaine d'avant)",
    "resume": "On en parle autant que la semaine dernière.",
    "idee": "Implantation croisée « soupe » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
@@ -376,15 +376,15 @@
    "sujet": "salade",
    "type": "légume",
    "saison": false,
-   "semaine": 90,
-   "avant": 72,
+   "semaine": 89,
+   "avant": 73,
    "sens": "hausse",
-   "evolution": 25,
-   "force": 98,
+   "evolution": 22,
+   "force": 97,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 90,
+     "n": 89,
      "lien": "https://bsky.app/search?q=salade"
     }
    ],
@@ -400,7 +400,7 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "90 messages cette semaine sur les réseaux (72 la semaine d'avant)",
+   "signal": "89 messages cette semaine sur les réseaux (73 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Rendre « salade » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
@@ -410,15 +410,15 @@
    "sujet": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 31,
-   "avant": 41,
+   "semaine": 30,
+   "avant": 40,
    "sens": "baisse",
-   "evolution": -24,
-   "force": 57,
+   "evolution": -25,
+   "force": 56,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 29,
+     "n": 28,
      "lien": "https://bsky.app/search?q=pommes"
     },
     {
@@ -439,7 +439,7 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "31 messages cette semaine sur les réseaux (41 la semaine d'avant)",
+   "signal": "30 messages cette semaine sur les réseaux (40 la semaine d'avant)",
    "resume": "On en parle moins que la semaine dernière.",
    "idee": "Mettre « pommes » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
@@ -449,15 +449,15 @@
    "sujet": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 21,
-   "avant": 34,
+   "semaine": 20,
+   "avant": 35,
    "sens": "baisse",
-   "evolution": -38,
-   "force": 47,
+   "evolution": -43,
+   "force": 46,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 21,
+     "n": 20,
      "lien": "https://bsky.app/search?q=cerise"
     }
    ],
@@ -473,55 +473,21 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "21 messages cette semaine sur les réseaux (34 la semaine d'avant)",
+   "signal": "20 messages cette semaine sur les réseaux (35 la semaine d'avant)",
    "resume": "On en parle moins que la semaine dernière.",
    "idee": "Rendre « cerise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
    "id": "B5",
-   "sujet": "compote",
-   "type": "recette",
-   "saison": false,
-   "semaine": 15,
-   "avant": 15,
-   "sens": "stable",
-   "evolution": 0,
-   "force": 40,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 14,
-     "lien": "https://bsky.app/search?q=compote"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": ""
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Yes j'ai jamais fait de recette du genre mais la compote par son humidité apporte du moelleux aux préparations en général donc c'est sûrement ça",
-     "lien": "https://bsky.app/profile/basos.bsky.social/post/3n3crhn46q224",
-     "reseau": "Bluesky"
-    }
-   ],
-   "signal": "15 messages cette semaine sur les réseaux (15 la semaine d'avant)",
-   "resume": "On en parle autant que la semaine dernière.",
-   "idee": "Implantation croisée « compote » : regrouper les fruits et légumes de la recette avec une fiche recette.",
-   "ia": false
-  },
-  {
-   "id": "B6",
    "sujet": "raclette",
    "type": "recette",
    "saison": false,
    "semaine": 14,
-   "avant": 10,
+   "avant": 11,
    "sens": "hausse",
-   "evolution": 40,
-   "force": 39,
+   "evolution": 27,
+   "force": 38,
    "sources": [
     {
      "nom": "Bluesky",
@@ -541,9 +507,43 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "14 messages cette semaine sur les réseaux (10 la semaine d'avant)",
+   "signal": "14 messages cette semaine sur les réseaux (11 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Implantation croisée « raclette » : regrouper les fruits et légumes de la recette avec une fiche recette.",
+   "ia": false
+  },
+  {
+   "id": "B6",
+   "sujet": "compote",
+   "type": "recette",
+   "saison": false,
+   "semaine": 14,
+   "avant": 16,
+   "sens": "baisse",
+   "evolution": -12,
+   "force": 38,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 13,
+     "lien": "https://bsky.app/search?q=compote"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": ""
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Yes j'ai jamais fait de recette du genre mais la compote par son humidité apporte du moelleux aux préparations en général donc c'est sûrement ça",
+     "lien": "https://bsky.app/profile/basos.bsky.social/post/3n3crhn46q224",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "14 messages cette semaine sur les réseaux (16 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
+   "idee": "Implantation croisée « compote » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
   },
   {
@@ -623,7 +623,7 @@
    "avant": 7,
    "sens": "hausse",
    "evolution": 43,
-   "force": 33,
+   "force": 32,
    "sources": [
     {
      "nom": "Bluesky",
@@ -662,7 +662,7 @@
    "avant": 8,
    "sens": "hausse",
    "evolution": 25,
-   "force": 33,
+   "force": 32,
    "sources": [
     {
      "nom": "Bluesky",
