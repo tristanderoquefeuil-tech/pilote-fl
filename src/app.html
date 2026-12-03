@@ -29,7 +29,7 @@
       <a href="#assort" data-view="assort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="full">Assortiment et saison</span><span class="short">Assortiment</span></a>
       <div class="side-label">Outils</div>
       <a href="#marche" data-view="marche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v18M17 3v18"/><rect x="5" y="7" width="4" height="8" rx="1"/><rect x="15" y="5" width="4" height="10" rx="1"/></svg><span class="full">Prix et marge</span><span class="short">Prix</span></a>
-      <a href="#essentiel" data-view="essentiel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M7.5 8h6M7.5 11.5h6M7.5 15h4"/></svg><span class="full">Veille</span><span class="short">Veille</span><span class="news-dot" id="news-dot" hidden></span></a>
+      <a href="#tendances" data-view="tendances"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="14.5" r="5.5"/><circle cx="17" cy="7.5" r="4"/><circle cx="18" cy="17.5" r="2.5"/></svg><span class="full">Tendances</span><span class="short">Tendances</span></a>
     </nav>
     <button type="button" class="nav-arrow l" id="nav-arrow-l" aria-label="Outils précédents" tabindex="-1" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button type="button" class="nav-arrow r" id="nav-arrow-r" aria-label="Autres outils" tabindex="-1" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -38,6 +38,7 @@
 
   <div class="main">
     <header class="topbar">
+      <a href="#news" class="tb-icon tb-news" data-view="news" aria-label="Actualités fruits et légumes et GMS" title="Actualités fruits et légumes et GMS"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M7.5 8h6M7.5 11.5h6M7.5 15h4"/></svg><span class="news-dot" id="news-dot" hidden></span></a>
       <span class="logo-mark" aria-hidden="true"></span>
       <div class="tb-title"><h1 id="tb-title">Tableau de bord</h1><span id="tb-sub"></span></div>
       <span class="net-pill" id="net-pill" role="status" hidden title="Les cours et les mises à jour reprendront au retour du réseau"><i aria-hidden="true"></i>Hors ligne</span>
@@ -50,7 +51,7 @@
       <!-- ============ TABLEAU DE BORD ============ -->
       <section id="view-accueil" class="view">
         <div class="page">
-          <!-- Barre « Demande à Pilote » : placée en haut de l'Accueil et de L'essentiel -->
+          <!-- Barre « Demande à Pilote », puis l'essentiel de Pilote IA -->
           <form class="pilote-bar" id="ia-ask" autocomplete="off">
             <div class="pb-row">
               <span class="ia-badge" aria-hidden="true">IA</span>
@@ -60,6 +61,7 @@
             <div class="ia-rep" id="ia-rep" aria-live="polite" hidden></div>
             <p class="note ia-mention" id="ia-quota" hidden>Réponses générées par IA à partir des actus, cours et prix du jour : vérifiez les sources. 10 questions par jour.</p>
           </form>
+          <div class="panel ia-panel" id="ia-home" hidden></div>
           <span id="h-date" hidden></span>
           <div class="mk-hits" id="h-px"></div>
           <div class="kpis h-key" id="h-kpis" aria-label="Chiffres clés"></div>
@@ -69,7 +71,6 @@
               <div class="list" id="h-todo"></div>
               <div class="todo-next" id="h-ev"></div>
             </div>
-            <div class="panel ia-panel span-12" id="ia-home" hidden></div>
             <div class="panel span-8 x-expert" id="p-start" hidden>
               <div class="ph"><h3>Pour commencer</h3><span class="note">chaque bloc apparaît dès qu'il a du contenu</span></div>
               <div class="list" id="h-start"></div>
@@ -406,14 +407,6 @@
         </div>
       </section>
 
-      <!-- ============ VEILLE : L'ESSENTIEL (Pilote IA) ============ -->
-      <section id="view-essentiel" class="view" hidden>
-        <div class="page">
-          <div class="panel ia-panel" id="ia-news" hidden></div>
-          <div class="panel empty-ia" id="ia-vide" hidden><p class="empty">L'essentiel du jour arrive chaque matin vers 6 h. Pas encore de résumé sur cet appareil : vérifiez la connexion.</p></div>
-        </div>
-      </section>
-
       <!-- ============ TENDANCES ============ -->
       <section id="view-tendances" class="view" hidden>
         <div class="page">
@@ -519,7 +512,7 @@
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.34</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.35</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -811,7 +804,7 @@
   })();
 
   // ================= Navigation =================
-  const VIEWS = ["accueil", "analyse", "promo", "assort", "com", "marche", "saison", "marge", "essentiel", "news", "tendances", "reglages"];
+  const VIEWS = ["accueil", "analyse", "promo", "assort", "com", "marche", "saison", "marge", "tendances", "reglages", "news"];
   const DATE_LONG = today.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const PAGE_TITLES = {
     accueil: ["Tableau de bord", `${DATE_LONG.charAt(0).toUpperCase() + DATE_LONG.slice(1)} · semaine ${isoWeek(today).split("-S")[1]}`],
@@ -820,7 +813,6 @@
     com: ["Atelier com", "Mail hebdo et affiches promo, prêts à envoyer"],
     assort: ["Atelier assortiment", "Matrice d'assortiment, rendez-vous fournisseurs et veille prix"],
     marche: ["Cours d'achat", "Vos prix d'achat, tendances et alertes de prix"],
-    essentiel: ["L'essentiel", "Pilote IA : les actus qui comptent, vos actions et ce qui monte"],
     news: ["Actualités", "Fruits et légumes et grande distribution"],
     tendances: ["Tendances", "Ce dont on parle sur les réseaux cette semaine, vu par Pilote IA"],
     reglages: ["Paramètres et guide", "Préférences, sauvegarde de vos données et mode d'emploi"],
@@ -837,7 +829,6 @@
     promo: [["promo", "Studio promo"], ["com", "Atelier com"]],
     assort: [["assort", "Assortiment"], ["saison", "Saisonnalité"]],
     marche: [["marche", "Cours d'achat"], ["marge", "Simulateur de marge"]],
-    essentiel: [["essentiel", "L'essentiel"], ["news", "Actualités"], ["tendances", "Tendances"]],
   };
   const groupOf = (v) => Object.keys(GROUPS).find((g) => GROUPS[g].some(([x]) => x === v)) || "";
   let lastInGroup = {};
@@ -853,7 +844,7 @@
   function route() {
     const h = location.hash.replace("#", "");
     const v = VIEWS.includes(h) ? h : "accueil";
-    if (v !== "reglages") lastView = v;
+    if (v !== "reglages" && v !== "news") lastView = v;
     curView = v;
     VIEWS.forEach((name) => { $("view-" + name).hidden = name !== v; });
     if (v === "saison") setTimeout(renderPeak, 0); // cours à jour sur les produits de saison
@@ -870,10 +861,6 @@
     if (v === "marche") setTimeout(() => drawChart(), 0);
     if (v === "com") setTimeout(() => comOnShow(), 0);
     if (v === "assort") setTimeout(() => renderAssort(), 0);
-    if (v === "accueil" || v === "essentiel") {
-      const pg2 = $("view-" + v).querySelector(".page"), bar = $("ia-ask"), sub = pg2.querySelector(".subtabs");
-      if (bar.parentNode !== pg2) { if (sub) sub.after(bar); else pg2.prepend(bar); }
-    }
     if (v === "accueil") setTimeout(() => renderHome(), 0);
     if (v === "reglages") setTimeout(() => renderSettings(), 0);
     if (v === "news") setTimeout(() => newsOnShow(), 0);
@@ -1000,7 +987,7 @@
 
   // ================= Téléphone : glisser le doigt pour passer à l'onglet voisin =================
   // Ordre de la barre du bas, en passant par les sous-onglets de chaque thème (Analyse : bouton vert du haut)
-  const SWIPE_SEQ = ["accueil", "promo", "com", "assort", "saison", "marche", "marge", "essentiel", "news", "tendances"];
+  const SWIPE_SEQ = ["accueil", "promo", "com", "assort", "saison", "marche", "marge", "tendances"];
   (() => {
     const mainEl = document.querySelector("main");
     if (!mainEl) return;
@@ -1836,10 +1823,9 @@
       <p class="note ia-rs-src">Messages publics en français sur Bluesky et Mastodon qui citent le produit dans un contexte cuisine, comparés à la semaine d'avant.</p>`;
   }
   function renderAgent() {
-    ["ia-home", "ia-news"].forEach((id) => {
-      const box = $(id), full = id === "ia-news";
-      if (!agent || !Array.isArray(agent.essentiel) || !agent.essentiel.length) { box.hidden = true; if (full) $("ia-vide").hidden = false; return; }
-      if (full) $("ia-vide").hidden = true;
+    ["ia-home"].forEach((id) => {
+      const box = $(id), full = true;
+      if (!agent || !Array.isArray(agent.essentiel) || !agent.essentiel.length) { box.hidden = true; return; }
       const d = new Date(agent.maj);
       const quand = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
       const ess = full ? agent.essentiel : agent.essentiel.slice(0, 3);

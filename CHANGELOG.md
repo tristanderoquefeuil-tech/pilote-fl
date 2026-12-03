@@ -4,6 +4,12 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.35 — 3 décembre 2026
+
+- **Actualités comme avant.** Le bouton journal revient en haut à gauche (avec sa pastille rouge des nouvelles actus) ; un second appui ramène à l'onglet précédent. L'onglet Veille et ses sous-onglets sont retirés : **Tendances** (bulles 3D) redevient un onglet de la barre du bas, qui garde 5 onglets sur téléphone (Accueil, Promo, Assortiment, Prix, Tendances).
+- **L'essentiel de Pilote IA sur l'Accueil, en entier**, juste sous la barre « Demande à Pilote » : les actus qui comptent, vos actions de la semaine, ce qui monte et les réseaux. Il n'existe plus en double (Accueil et page L'essentiel).
+- Glissement du doigt : Accueil → Promo → Com → Assortiment → Saisonnalité → Cours → Marge → Tendances.
+
 ## 3.34 — 3 décembre 2026
 
 Simplification de l'appli, sans rien supprimer.
