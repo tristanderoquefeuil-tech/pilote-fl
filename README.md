@@ -1,6 +1,8 @@
 # Pilote F&L
 
-Boîte à outils du category manager fruits et légumes : analyse express des ventes, studio promo, atelier assortiment, atelier com, cours d'achat réels, simulateur de marge et saisonnalité.
+Boîte à outils du category manager fruits et légumes : analyse express des ventes, studio promo, atelier assortiment, atelier com, cours d'achat réels, simulateur de marge, saisonnalité et veille (Pilote IA, actualités, tendances).
+
+Sur téléphone, 5 onglets : Accueil, Promo, Assortiment, Prix, Veille (l'Analyse express s'ouvre par le bouton vert du haut). Affichage **Simple** par défaut (Paramètres › Affichage : **Expert** pour réafficher les outils avancés) et mise en route en 3 questions au premier lancement.
 
 - **Site** : https://tristanderoquefeuil-tech.github.io/pilote-fl/
 - **Appli Android** : https://github.com/tristanderoquefeuil-tech/pilote-fl/releases/latest/download/PiloteFL.apk
@@ -15,24 +17,23 @@ Les saisies (opérations, rendez-vous, relevés de prix…) restent sur l'appare
 | `docs/` | Site publié sur GitHub Pages (généré), cours (`data/cours.json`) et `version.json` |
 | `android/` | Projet de l'appli Android (WebView) et script de compilation `build.sh` |
 | `tools/cours.mjs` | Récupère les cours réels de la Commission européenne |
-| `.github/workflows/cours.yml` | Met à jour les cours chaque jour, sans intervention |
 | `tools/prix.mjs` | Récupère les prix de vente au détail réels (INSEE, Open Prices) |
 | `tools/news.mjs` | Récupère les actualités fruits et légumes et GMS (flux RSS publics) |
-| `.github/workflows/news.yml` | Met à jour les actualités toutes les 3 heures, de 6 h à 21 h |
 | `tools/agent.mjs` | Pilote IA : l'essentiel du jour, les actions de la semaine et les tendances (`docs/data/agent.json`) |
-| `.github/workflows/agent.yml` | Lance Pilote IA chaque matin vers 6 h 45 |
+| `.github/workflows/robot.yml` | Robot du matin : vers 6 h, actualités, cours, prix puis Pilote IA ; ensuite les actualités toutes les 3 heures jusqu'à 21 h |
 | `worker/` | Relais Cloudflare gratuit pour « Demander à Pilote IA » (voir `worker/LISEZMOI.md`) |
 
 ## Cours réels
 
-Source : Commission européenne, [Agri-food Data Portal](https://agridata.ec.europa.eu/extensions/API_Documentation/fruitandvegetables.html) (prix moyen départ station, France, hebdomadaire). Le robot GitHub (`cours.yml`) les met à jour chaque jour ; on peut le lancer à la main depuis l'onglet **Actions**.
+Source : Commission européenne, [Agri-food Data Portal](https://agridata.ec.europa.eu/extensions/API_Documentation/fruitandvegetables.html) (prix moyen départ station, France, hebdomadaire). Le robot du matin (`robot.yml`) les met à jour chaque jour ; on peut le lancer à la main depuis l'onglet **Actions**.
 
 ## Pilote IA (gratuit)
 
-Chaque matin, le robot `agent.yml` lit les actus, les cours, les prix et le calendrier des saisons, puis choisit les 3 à 6 actus qui comptent pour le rayon fruits et légumes, avec 3 actions pour la semaine et « ce qui monte » et les produits les plus cités sur les réseaux (Google Trends France, Bluesky, Mastodon ; YouTube en option). Ces tendances alimentent aussi l'onglet **Tendances** (bulles), avec un résumé et une idée de mise en avant rédigés par l'IA pour chaque sujet.
+Chaque matin, le robot du matin (`robot.yml`), après avoir mis à jour les autres données, lit les actus, les cours, les prix et le calendrier des saisons, puis choisit les 3 à 6 actus qui comptent pour le rayon fruits et légumes, avec 3 actions pour la semaine et « ce qui monte » et les produits les plus cités sur les réseaux (Google Trends France, Bluesky, Mastodon ; YouTube en option). Le tout s'affiche dans l'onglet **Veille** (L'essentiel, Actualités, Tendances en bulles), avec un résumé et une idée de mise en avant rédigés par l'IA pour chaque sujet.
 
 - **Sans réglage** : sélection automatique par mots-clés, sans IA.
 - **Avec l'IA gratuite de Cloudflare** (Workers AI, 10 000 neurones par jour, jamais facturé sur le plan gratuit) : ajoutez dans GitHub › Settings › Secrets and variables › Actions les secrets `CF_ACCOUNT_ID` et `CF_API_TOKEN` (voir `worker/LISEZMOI.md`).
+- **Questions à Pilote IA** (barre « Demande à Pilote ») : relais Cloudflare gratuit à installer une fois (`worker/LISEZMOI.md`) ; son adresse se colle dans l'appli (barre ou Paramètres), sans nouvelle version.
 - **YouTube (option)** : secret `YT_API_KEY` (clé gratuite Google Cloud, « YouTube Data API v3 »).
 
 Règles : aucun chiffre absent des données (les phrases de l'IA qui en citent un autre sont écartées), chaque point cite sa source, et si l'IA échoue le résumé précédent est gardé. GitHub Models, prévu au départ, a été arrêté par GitHub le 30 juillet 2026.

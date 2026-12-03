@@ -18,7 +18,7 @@ Aucune clé n'est mise dans l'appli ni dans le dépôt : la clé du robot est ra
 3. Sur GitHub, dans le dépôt `pilote-fl` : **Settings › Secrets and variables › Actions › New repository secret**. Créez deux secrets :
    - `CF_ACCOUNT_ID` : l'identifiant du compte ;
    - `CF_API_TOKEN` : la clé du robot.
-4. Onglet **Actions › Pilote IA › Run workflow** : le robot rédige l'essentiel du jour avec l'IA. Dans l'appli, la mention devient « Résumé généré par IA ».
+4. Onglet **Actions › Robot du matin › Run workflow** : le robot rédige l'essentiel du jour avec l'IA. Dans l'appli, la mention devient « Résumé généré par IA ».
 
 ## 3. Installer le relais « Demander à Pilote IA »
 
@@ -44,7 +44,7 @@ Copiez l'`id` affiché et collez-le à la place de `A_REMPLACER` dans `worker/wr
 npx wrangler deploy
 ```
 
-L'adresse du relais s'affiche, du type `https://pilote-ia.<votre-nom>.workers.dev`. Donnez-la à Claude : elle sera inscrite dans `src/build-web.js` (`IA_URL`) et la zone « Demander à Pilote IA » apparaîtra dans l'appli.
+L'adresse du relais s'affiche, du type `https://pilote-ia.<votre-nom>.workers.dev`. Collez-la dans l'appli : barre « Demande à Pilote » (en haut de l'Accueil) › bouton **Brancher**, ou **Paramètres › Adresse du relais Pilote IA**. Pas besoin de nouvelle version.
 
 **Sans `wrangler`** : tableau de bord Cloudflare › **Workers & Pages › Create › Create Worker** (nom `pilote-ia`) › **Deploy** › **Edit code** : collez le contenu de `worker/pilote-ia.js` › **Deploy**. Puis **Settings › Bindings** : ajoutez **Workers AI** (nom `AI`) et un **KV namespace** créé dans **Storage & Databases › KV** (nom `LIMITES`).
 

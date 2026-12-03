@@ -805,8 +805,11 @@ nav.tabs a { position: relative; }
   .nav-more.on, .nav-more[aria-expanded="true"] { background: var(--side-active); color: var(--side-active-text); }
   .nav-more svg { width: 19px; height: 19px; }
   nav.tabs svg { width: 19px; height: 19px; }
-  nav.tabs .short { font-size: 0.58rem; letter-spacing: -0.01em; } /* 6 onglets : les noms tiennent en entier */
-  nav.tabs .nav-badge .nav-badge { position: absolute; top: 2px; left: calc(50% + 4px); margin: 0; min-width: 17px; height: 17px; font-size: 0.62rem; padding: 0 4px; }
+  nav.tabs .short { font-size: 0.62rem; letter-spacing: -0.01em; }
+  nav.tabs a.nav-desk { display: none; } /* Analyse : bouton vert du haut sur téléphone */
+  .tb-cta.on { box-shadow: 0 0 0 3px color-mix(in srgb, var(--leaf) 30%, transparent); }
+  nav.tabs .news-dot { top: 5px; right: calc(50% - 17px); }
+  nav.tabs .nav-badge { position: absolute; top: 2px; left: calc(50% + 4px); margin: 0; min-width: 17px; height: 17px; font-size: 0.62rem; padding: 0 4px; }
 }
 
 /* ---------- Ressenti appli native ---------- */
@@ -888,6 +891,7 @@ th.sorted .th-sort { color: var(--text); }
 /* Actualités : bouton journal en haut à gauche (hors barre des menus) et liste d'articles */
 .tb-news { position: relative; }
 .tb-news:hover svg { transform: none; }
+@media (min-width: 901px) { nav.tabs .news-dot { top: 50%; right: 12px; margin-top: -4.5px; } body.side-mini nav.tabs .news-dot { top: 7px; right: 14px; margin-top: 0; } }
 .news-dot { position: absolute; top: 6px; right: 6px; width: 9px; height: 9px; border-radius: 50%; background: var(--bad); box-shadow: 0 0 0 2px var(--surface); }
 .news-ph #news-search { width: 220px; }
 .news-list { display: grid; }
@@ -1160,6 +1164,51 @@ main { overflow-x: clip; }
   .tr-legend-size { margin-left: 0; width: 100%; }
 }
 
+/* ---------- 3.34 : mode Simple, chiffres clés, barre « Demande à Pilote », mise en route ---------- */
+body.mode-simple .x-expert:not(.force) { display: none !important; }
+#view-accueil .dash { grid-auto-flow: row dense; }
+.h-key { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.kpi-go { all: unset; box-sizing: border-box; cursor: pointer; position: relative; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; display: grid; gap: 3px; align-content: start; min-width: 0; transition: border-color 0.12s, box-shadow 0.12s, transform 0.12s; }
+.kpi-go:hover { border-color: var(--line-strong); box-shadow: var(--shadow-sm, 0 2px 8px rgba(0,0,0,0.06)); }
+.kpi-go:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.kpi-go .v { font-size: 1.35rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.kpi-go.bad .v { color: var(--bad-ink); } .kpi-go.good .v { color: var(--leaf); }
+.kpi-go .s { overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+@media (max-width: 600px) {
+  .h-key { gap: 8px; }
+  .kpi-go { padding: 10px 10px; border-radius: 14px; }
+  .kpi-go .eyebrow { font-size: 0.68rem; line-height: 1.2; }
+  .kpi-go .v { font-size: 1rem; }
+  .kpi-go .s { font-size: 0.68rem; }
+}
+.ia-more { margin: 4px 0 0; }
+.pilote-bar { display: grid; gap: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 10px 10px 12px; box-shadow: 0 1px 2px rgba(18, 27, 21, 0.04); }
+.pilote-bar > * { min-width: 0; }
+.pb-row { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.pb-row input { flex: 1; min-width: 0; width: 0; border: 0; background: transparent; box-shadow: none; padding: 8px 2px; font-size: 0.95rem; }
+.pb-row input:focus { outline: none; }
+.pilote-bar:focus-within { border-color: var(--leaf); box-shadow: 0 0 0 3px color-mix(in srgb, var(--leaf) 18%, transparent); }
+.pb-row .primary { flex: none; padding: 8px 14px; }
+.pilote-bar .ia-mention { margin: 0; }
+.ia-rep.guide { display: grid; gap: 8px; font-size: 0.88rem; line-height: 1.45; }
+.ia-rep.guide p { margin: 0; }
+.pb-guide { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.pb-guide code { font-size: 0.82em; padding: 1px 5px; border-radius: 5px; background: var(--surface-3); overflow-wrap: anywhere; }
+.pb-url { display: flex; gap: 8px; flex-wrap: wrap; }
+.pb-url input { flex: 1 1 220px; min-width: 0; }
+@media (max-width: 600px) { .pb-row .primary { padding: 8px 11px; } .pb-row input { font-size: 0.88rem; } }
+.st-aff .lab { font-size: 0.82rem; font-weight: 600; color: var(--text-2); }
+.st-aff .seg { justify-self: start; }
+.onb { width: min(440px, 100%); gap: 12px; }
+.onb h2 { margin: 0; font-size: 1.3rem; letter-spacing: -0.02em; color: var(--text); }
+.onb .note { margin: 0; }
+.onb-steps { display: flex; gap: 6px; }
+.onb-steps i { flex: 1; height: 4px; border-radius: 4px; background: var(--line); transition: background 0.2s ease; }
+.onb-steps i.on { background: var(--leaf); }
+.onb-body { display: grid; gap: 12px; }
+.onb-act { display: flex; align-items: center; gap: 8px; margin-top: 4px; }
+.onb-act .grow { flex: 1; }
+
 
 /* ===== Cours d'achat : même thème que le reste de l'appli (jetons de pro.css), clair ou sombre selon le système ===== */
 .mk { --mk-bg: var(--surface); --mk-card: var(--surface-2); --mk-line: var(--line); --mk-text: var(--text-2); --mk-mute: var(--muted); --mk-hi: var(--text); --mk-up: var(--bad-ink); --mk-dn: var(--good); --mk-amber: var(--chart-2); }
@@ -1275,13 +1324,13 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     <nav class="tabs" aria-label="Modules">
       <div class="side-label">Pilotage</div>
       <a href="#accueil" data-view="accueil"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg><span class="full">Tableau de bord</span><span class="short">Accueil</span></a>
-      <a href="#analyse" data-view="analyse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 17v-3M12 17v-6M15 17v-2"/></svg><span class="full">Analyse express</span><span class="short">Analyse</span></a>
+      <a href="#analyse" data-view="analyse" class="nav-desk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 17v-3M12 17v-6M15 17v-2"/></svg><span class="full">Analyse express</span><span class="short">Analyse</span></a>
       <div class="side-label">Missions</div>
       <a href="#promo" data-view="promo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg><span class="full">Promo et com</span><span class="short">Promo</span></a>
       <a href="#assort" data-view="assort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span class="full">Assortiment et saison</span><span class="short">Assortiment</span></a>
       <div class="side-label">Outils</div>
       <a href="#marche" data-view="marche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v18M17 3v18"/><rect x="5" y="7" width="4" height="8" rx="1"/><rect x="15" y="5" width="4" height="10" rx="1"/></svg><span class="full">Prix et marge</span><span class="short">Prix</span></a>
-      <a href="#tendances" data-view="tendances"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="14.5" r="5.5"/><circle cx="17" cy="7.5" r="4"/><circle cx="18" cy="17.5" r="2.5"/></svg><span class="full">Tendances</span><span class="short">Tendances</span></a>
+      <a href="#essentiel" data-view="essentiel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M7.5 8h6M7.5 11.5h6M7.5 15h4"/></svg><span class="full">Veille</span><span class="short">Veille</span><span class="news-dot" id="news-dot" hidden></span></a>
     </nav>
     <button type="button" class="nav-arrow l" id="nav-arrow-l" aria-label="Outils précédents" tabindex="-1" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button type="button" class="nav-arrow r" id="nav-arrow-r" aria-label="Autres outils" tabindex="-1" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
@@ -1290,7 +1339,6 @@ details.mk-panel:not([open]) { padding-block: 12px; }
 
   <div class="main">
     <header class="topbar">
-      <a href="#news" class="tb-icon tb-news" data-view="news" aria-label="Actualités fruits et légumes et GMS" title="Actualités fruits et légumes et GMS"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1-1h11a1 1 0 0 1 1 1v13a2 2 0 0 0 2 2H6a2 2 0 0 1-2-2z"/><path d="M17 8h2a1 1 0 0 1 1 1v9a2 2 0 0 1-2 2"/><path d="M7.5 8h6M7.5 11.5h6M7.5 15h4"/></svg><span class="news-dot" id="news-dot" hidden></span></a>
       <span class="logo-mark" aria-hidden="true"></span>
       <div class="tb-title"><h1 id="tb-title">Tableau de bord</h1><span id="tb-sub"></span></div>
       <span class="net-pill" id="net-pill" role="status" hidden title="Les cours et les mises à jour reprendront au retour du réseau"><i aria-hidden="true"></i>Hors ligne</span>
@@ -1303,42 +1351,48 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       <!-- ============ TABLEAU DE BORD ============ -->
       <section id="view-accueil" class="view">
         <div class="page">
+          <!-- Barre « Demande à Pilote » : placée en haut de l'Accueil et de L'essentiel -->
+          <form class="pilote-bar" id="ia-ask" autocomplete="off">
+            <div class="pb-row">
+              <span class="ia-badge" aria-hidden="true">IA</span>
+              <input id="ia-q" type="text" maxlength="400" placeholder="Demande à Pilote… ex. : que mettre en avant cette semaine ?" aria-label="Votre question à Pilote IA" enterkeyhint="send">
+              <button type="submit" class="primary" id="ia-go">Demander</button>
+            </div>
+            <div class="ia-rep" id="ia-rep" aria-live="polite" hidden></div>
+            <p class="note ia-mention" id="ia-quota" hidden>Réponses générées par IA à partir des actus, cours et prix du jour : vérifiez les sources. 10 questions par jour.</p>
+          </form>
           <span id="h-date" hidden></span>
-          <div class="panel ia-panel" id="ia-home" hidden></div>
           <div class="mk-hits" id="h-px"></div>
-          <div class="kpis" id="h-kpis"></div>
+          <div class="kpis h-key" id="h-kpis" aria-label="Chiffres clés"></div>
           <div class="dash">
             <div class="panel span-8">
               <div class="ph"><h3>À faire</h3><span class="note" id="h-todo-note"></span><button type="button" class="link" data-go="promo">Studio promo</button></div>
               <div class="list" id="h-todo"></div>
               <div class="todo-next" id="h-ev"></div>
             </div>
-            <div class="panel span-8" id="p-start" hidden>
+            <div class="panel ia-panel span-12" id="ia-home" hidden></div>
+            <div class="panel span-8 x-expert" id="p-start" hidden>
               <div class="ph"><h3>Pour commencer</h3><span class="note">chaque bloc apparaît dès qu'il a du contenu</span></div>
               <div class="list" id="h-start"></div>
             </div>
-            <div class="panel span-4" id="p-wx">
+            <div class="panel span-4 x-expert" id="p-wx">
               <div class="ph"><h3>Météo et approvisionnement</h3><span class="note push" id="wx-place"></span></div>
               <div class="wx-stack" id="wx"></div>
             </div>
-            <div class="panel span-8" id="p-an">
+            <div class="panel span-8 x-expert" id="p-an">
               <div class="ph"><h3>Dernière analyse</h3><span class="note" id="h-an-note"></span><button type="button" class="link" data-go="analyse">Analyse express</button></div>
               <div id="h-an"></div>
             </div>
-            <div class="panel span-4">
+            <div class="panel span-4 x-expert">
               <div class="ph"><h3>Saisonnalité</h3><button type="button" class="link" data-go="saison">Calendrier</button></div>
               <div class="sub-h" id="h-peak-label">En pleine saison</div>
               <div class="chips" id="h-peak"></div>
               <div class="sub-h">Arrivent le mois prochain</div>
               <div class="chips" id="h-in"></div>
             </div>
-            <div class="panel span-8" id="p-vp">
+            <div class="panel span-8 x-expert" id="p-vp">
               <div class="ph"><h3>Veille prix</h3><span class="note" id="h-vp-note"></span><button type="button" class="link" data-go-as="veille">Ouvrir la veille</button></div>
               <div id="h-vp"></div>
-            </div>
-            <div class="panel span-12">
-              <div class="ph"><h3>Cours d'achat de la semaine</h3><span class="note" id="h-movers-note"></span><button type="button" class="link" data-go="marche">Ouvrir les cours</button></div>
-              <div class="movers" id="h-movers"></div>
             </div>
           </div>
         </div>
@@ -1378,11 +1432,11 @@ details.mk-panel:not([open]) { padding-block: 12px; }
                       <button type="button" data-w="52" aria-pressed="true">1 an</button>
                       <button type="button" data-w="104" aria-pressed="false">2 ans</button>
                     </div>
-                    <div class="mk-seg" role="group" aria-label="Type de graphique" id="mk-type">
+                    <div class="mk-seg x-expert" role="group" aria-label="Type de graphique" id="mk-type">
                       <button type="button" data-t="ligne" aria-pressed="true">Courbe</button>
                       <button type="button" data-t="bougies" aria-pressed="false">Chandeliers</button>
                     </div>
-                    <select id="mk-cmp" aria-label="Comparer avec un autre produit"></select>
+                    <select id="mk-cmp" class="x-expert" aria-label="Comparer avec un autre produit"></select>
                     <button type="button" class="mk-btn" id="mk-fiche">Fiche produit</button>
                   </div>
                 </details>
@@ -1412,9 +1466,9 @@ details.mk-panel:not([open]) { padding-block: 12px; }
                   <input id="mk-px-prix" type="number" step="0.01" min="0" placeholder="Prix €/kg" aria-label="Prix d'achat en euros par kilo" inputmode="decimal">
                   <button class="primary" type="submit">Ajouter</button>
                 </form>
-                <textarea id="mk-px-csv" placeholder="2026-S46;Tomate;1,72&#10;20/11/2026;Tomate;1,65" aria-label="Historique de prix à importer"></textarea>
+                <textarea id="mk-px-csv" class="x-expert" placeholder="2026-S46;Tomate;1,72&#10;20/11/2026;Tomate;1,65" aria-label="Historique de prix à importer"></textarea>
                 <div class="mk-form">
-                  <button type="button" class="mk-btn" id="mk-px-import">Importer l'historique</button>
+                  <button type="button" class="mk-btn x-expert" id="mk-px-import">Importer l'historique</button>
                   <button type="button" class="mk-btn" id="mk-px-clear">Effacer mes prix de ce produit</button>
                 </div>
                 <p id="mk-px-msg" role="status"></p>
@@ -1459,7 +1513,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
                 <select id="an-mag" aria-label="Magasin" hidden></select>
                 <button type="button" class="ghost push" id="an-reset">Analyser un autre fichier</button>
               </div>
-              <details class="panel map" id="an-mapbox">
+              <details class="panel map x-expert" id="an-mapbox">
                 <summary>Colonnes détectées <span class="note" id="an-mapnote"></span></summary>
                 <div class="map-grid" id="an-map"></div>
               </details>
@@ -1653,6 +1707,14 @@ details.mk-panel:not([open]) { padding-block: 12px; }
         </div>
       </section>
 
+      <!-- ============ VEILLE : L'ESSENTIEL (Pilote IA) ============ -->
+      <section id="view-essentiel" class="view" hidden>
+        <div class="page">
+          <div class="panel ia-panel" id="ia-news" hidden></div>
+          <div class="panel empty-ia" id="ia-vide" hidden><p class="empty">L'essentiel du jour arrive chaque matin vers 6 h. Pas encore de résumé sur cet appareil : vérifiez la connexion.</p></div>
+        </div>
+      </section>
+
       <!-- ============ TENDANCES ============ -->
       <section id="view-tendances" class="view" hidden>
         <div class="page">
@@ -1677,16 +1739,6 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       <!-- ============ ACTUALITÉS ============ -->
       <section id="view-news" class="view" hidden>
         <div class="page">
-          <div class="panel ia-panel" id="ia-news" hidden></div>
-          <form class="panel ia-ask" id="ia-ask" hidden>
-            <div class="ph"><h3>Demander à Pilote IA</h3><span class="note push" id="ia-quota"></span></div>
-            <div class="ia-ask-row">
-              <input id="ia-q" type="text" maxlength="400" placeholder="Ex. : quels produits mettre en avant cette semaine ?" aria-label="Votre question à Pilote IA" autocomplete="off" enterkeyhint="send">
-              <button type="submit" class="primary" id="ia-go">Demander</button>
-            </div>
-            <div class="ia-rep" id="ia-rep" aria-live="polite" hidden></div>
-            <p class="note ia-mention">Réponses générées par IA à partir des actus, cours et prix du jour : vérifiez les sources. 10 questions par jour.</p>
-          </form>
           <div class="panel">
             <div class="ph news-ph">
               <div class="seg" role="group" aria-label="Rubrique">
@@ -1710,15 +1762,18 @@ details.mk-panel:not([open]) { padding-block: 12px; }
           <div class="dash">
             <form class="panel span-6 form-stack" id="st-form" autocomplete="off">
               <div class="ph"><h3>Préférences</h3><span class="note push">enregistrées sur cet appareil</span></div>
+              <div class="field st-aff"><span class="lab">Affichage</span><div class="seg" role="group" aria-label="Affichage"><button type="button" data-aff="simple" aria-pressed="true">Simple</button><button type="button" data-aff="expert" aria-pressed="false">Expert</button></div><span class="hint" id="st-aff-hint"></span></div>
               <div class="grid2">
                 <div class="field"><label for="st-nom">Votre nom</label><input id="st-nom" placeholder="Prénom Nom"><span class="hint">Signe le mail hebdo et le kit magasin.</span></div>
                 <div class="field"><label for="st-ens">Enseigne ou service</label><input id="st-ens" placeholder="Service Fruits et légumes"></div>
                 <div class="field"><label for="st-cible">Marge visée (%)</label><input id="st-cible" inputmode="decimal"><span class="hint">Simulateur et prix d'achat cible des RDV.</span></div>
-                <div class="field"><label for="st-tva">TVA par défaut (%)</label><input id="st-tva" inputmode="decimal"></div>
+                <div class="field x-expert"><label for="st-tva">TVA par défaut (%)</label><input id="st-tva" inputmode="decimal"></div>
                 <div class="field"><label for="st-freinte">Freinte moyenne (%)</label><input id="st-freinte" inputmode="decimal" placeholder="0"><span class="hint">Perte de poids entre réception et vente, relevée dans votre rayon.</span></div>
                 <div class="field"><label for="st-dem">Démarque moyenne (%)</label><input id="st-dem" inputmode="decimal" placeholder="0"><span class="hint">Produits jetés ou soldés, selon vos chiffres de démarque.</span></div>
               </div>
               <div class="field"><label for="st-ville">Ville pour la météo</label><input id="st-ville" placeholder="Lyon"><span class="hint">Prévisions automatiques dans l'appli Android.</span></div>
+              <div class="field"><label for="st-ia">Adresse du relais Pilote IA</label><input id="st-ia" type="url" inputmode="url" placeholder="https://pilote-ia.votre-nom.workers.dev" spellcheck="false"><span class="hint">Pour poser vos questions à Pilote IA (gratuit, voir « Demande à Pilote »). Laissez vide si vous ne l'avez pas installé.</span></div>
+              <div class="actions"><button type="button" class="ghost" id="st-onb">Refaire la mise en route</button></div>
               <div class="field" id="st-notif-box" hidden><label class="ck-inline"><input type="checkbox" id="st-notif"> Notifications sur le téléphone</label><span class="hint" id="st-notif-hint"></span><button type="button" class="ghost" id="st-notif-open" hidden>Ouvrir les réglages Android</button></div>
               <p class="note" id="st-msg" role="status"></p>
             </form>
@@ -1765,7 +1820,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.33</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.34</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -1873,6 +1928,17 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       </div>
     </form>
   </aside>
+</div>
+
+<div class="overlay" id="onb" hidden>
+  <div class="sheet onb" role="dialog" aria-modal="true" aria-labelledby="onb-t">
+    <div class="onb-steps" aria-hidden="true"><i></i><i></i><i></i></div>
+    <span class="eyebrow" id="onb-n"></span>
+    <h2 id="onb-t"></h2>
+    <p class="note" id="onb-p"></p>
+    <div class="onb-body" id="onb-body"></div>
+    <div class="onb-act"><button type="button" class="ghost" id="onb-skip">Passer</button><span class="grow"></span><button type="button" id="onb-prev">Précédent</button><button type="button" class="primary" id="onb-next">Suivant</button></div>
+  </div>
 </div>
 
 <div class="overlay" id="fiche" hidden>
@@ -2046,7 +2112,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   })();
 
   // ================= Navigation =================
-  const VIEWS = ["accueil", "analyse", "promo", "assort", "com", "marche", "saison", "marge", "tendances", "reglages", "news"];
+  const VIEWS = ["accueil", "analyse", "promo", "assort", "com", "marche", "saison", "marge", "essentiel", "news", "tendances", "reglages"];
   const DATE_LONG = today.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
   const PAGE_TITLES = {
     accueil: ["Tableau de bord", `${DATE_LONG.charAt(0).toUpperCase() + DATE_LONG.slice(1)} · semaine ${isoWeek(today).split("-S")[1]}`],
@@ -2055,6 +2121,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     com: ["Atelier com", "Mail hebdo et affiches promo, prêts à envoyer"],
     assort: ["Atelier assortiment", "Matrice d'assortiment, rendez-vous fournisseurs et veille prix"],
     marche: ["Cours d'achat", "Vos prix d'achat, tendances et alertes de prix"],
+    essentiel: ["L'essentiel", "Pilote IA : les actus qui comptent, vos actions et ce qui monte"],
     news: ["Actualités", "Fruits et légumes et grande distribution"],
     tendances: ["Tendances", "Ce dont on parle sur les réseaux cette semaine, vu par Pilote IA"],
     reglages: ["Paramètres et guide", "Préférences, sauvegarde de vos données et mode d'emploi"],
@@ -2071,6 +2138,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     promo: [["promo", "Studio promo"], ["com", "Atelier com"]],
     assort: [["assort", "Assortiment"], ["saison", "Saisonnalité"]],
     marche: [["marche", "Cours d'achat"], ["marge", "Simulateur de marge"]],
+    essentiel: [["essentiel", "L'essentiel"], ["news", "Actualités"], ["tendances", "Tendances"]],
   };
   const groupOf = (v) => Object.keys(GROUPS).find((g) => GROUPS[g].some(([x]) => x === v)) || "";
   let lastInGroup = {};
@@ -2086,7 +2154,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   function route() {
     const h = location.hash.replace("#", "");
     const v = VIEWS.includes(h) ? h : "accueil";
-    if (v !== "reglages" && v !== "news") lastView = v;
+    if (v !== "reglages") lastView = v;
     curView = v;
     VIEWS.forEach((name) => { $("view-" + name).hidden = name !== v; });
     if (v === "saison") setTimeout(renderPeak, 0); // cours à jour sur les produits de saison
@@ -2103,6 +2171,10 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     if (v === "marche") setTimeout(() => drawChart(), 0);
     if (v === "com") setTimeout(() => comOnShow(), 0);
     if (v === "assort") setTimeout(() => renderAssort(), 0);
+    if (v === "accueil" || v === "essentiel") {
+      const pg2 = $("view-" + v).querySelector(".page"), bar = $("ia-ask"), sub = pg2.querySelector(".subtabs");
+      if (bar.parentNode !== pg2) { if (sub) sub.after(bar); else pg2.prepend(bar); }
+    }
     if (v === "accueil") setTimeout(() => renderHome(), 0);
     if (v === "reglages") setTimeout(() => renderSettings(), 0);
     if (v === "news") setTimeout(() => newsOnShow(), 0);
@@ -2119,6 +2191,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       if (GROUPS[a.dataset.view]) a.setAttribute("href", "#" + (lastInGroup[a.dataset.view] || a.dataset.view));
       if (a.dataset.view === (g || v)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
+    document.querySelector(".tb-cta").classList.toggle("on", v === "analyse");
     document.querySelectorAll(".tb-icon").forEach((a) => {
       if (a.dataset.view === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
@@ -2227,8 +2300,8 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (pillOn && !pillBusy()) setPill(pillRect(pillOn)); });
 
   // ================= Téléphone : glisser le doigt pour passer à l'onglet voisin =================
-  // Ordre de la barre du bas, en passant par les sous-onglets de chaque thème
-  const SWIPE_SEQ = ["accueil", "analyse", "promo", "com", "assort", "saison", "marche", "marge", "tendances"];
+  // Ordre de la barre du bas, en passant par les sous-onglets de chaque thème (Analyse : bouton vert du haut)
+  const SWIPE_SEQ = ["accueil", "promo", "com", "assort", "saison", "marche", "marge", "essentiel", "news", "tendances"];
   (() => {
     const mainEl = document.querySelector("main");
     if (!mainEl) return;
@@ -2526,16 +2599,19 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     const nextOp = ops.map((op) => ({ op, ...opDates(op) })).filter((x) => daysUntil(x.e) >= 0).sort((a, b) => a.s - b.s)[0];
     const rdvs = RDVS.items.filter((r) => r.date && daysUntil(parseDay(r.date)) >= 0).sort((a, b) => String(a.date).localeCompare(String(b.date)));
     const nextRdv = rdvs[0];
+
+    // 3 chiffres clés, chacun mène à sa page
     const kpis = [];
-    if (R && R.P.length) {
-      const ev = R.flags.ca1 ? (R.T.ca - R.T.ca1) / R.T.ca1 : NaN;
-      kpis.push({ l: "Dernière analyse", v: eur0.format(R.T.ca), s: R.flags.ca1 ? `${sgnPct(ev)} vs N-1` : `${R.P.length} ${pl(R.P.length, "produit", "produits")}`, c: isFinite(ev) ? (ev >= 0 ? "good" : "bad") : "" });
-    }
-    if (nextOp) { const dd = daysUntil(nextOp.s); kpis.push({ l: "Prochaine opération", v: dd > 0 ? `J-${dd}` : "En cours", s: nextOp.op.nom }); }
-    if (allSteps.some((x) => !x.done)) kpis.push({ l: "Étapes promo en retard", v: String(lateSteps.length), s: `sur ${allSteps.filter((x) => !x.done).length} ${pl(allSteps.filter((x) => !x.done).length, "étape", "étapes")} à faire`, c: lateSteps.length ? "bad" : "good" });
-    if (nextRdv) { const dd = daysUntil(parseDay(nextRdv.date)); kpis.push({ l: "Prochain RDV fournisseur", v: dd === 0 ? "Aujourd'hui" : `J-${dd}`, s: nextRdv.fournisseur }); }
+    const cours = PRODUITS.map((p) => { const se = seriesOf(p.nom), d = se.data, lp = d[d.length - 1]; return { nom: p.nom, src: se.src, ch: chgOf(d), recent: !lp || !lp.d || daysUntil(parseDay(lp.d)) > -24 }; })
+      .filter((x) => (x.src === "ue" || x.src === "user") && x.recent && isFinite(x.ch)).sort((a, b) => Math.abs(b.ch) - Math.abs(a.ch));
+    if (cours.length) kpis.push({ l: `Cours d'achat · ${esc(cours[0].nom)}`, v: `${sgn(cours[0].ch, 0)} %`, s: `plus forte variation de la semaine, sur ${cours.length} ${pl(cours.length, "produit coté", "produits cotés")}`, c: cours[0].ch > 0 ? "bad" : "good", go: `data-mkgo="${esc(cours[0].nom)}"` });
+    else kpis.push({ l: "Cours d'achat", v: "–", s: "pas de cotation récente", go: 'data-go="marche"' });
+    kpis.push({ l: "En pleine saison", v: String(peak.length), s: `${pl(peak.length, "produit", "produits")} en ${MOIS_LONG[now]}`, go: 'data-go="saison"' });
+    if (lateSteps.length) kpis.push({ l: "Étapes promo en retard", v: String(lateSteps.length), s: `sur ${allSteps.filter((x) => !x.done).length} à faire`, c: "bad", go: 'data-go="promo"' });
+    else if (nextOp) { const dd = daysUntil(nextOp.s); kpis.push({ l: "Prochaine opération", v: dd > 0 ? `J-${dd}` : "En cours", s: nextOp.op.nom, go: 'data-go="promo"' }); }
+    else if (UPCOMING[0]) { const dd = daysUntil(UPCOMING[0].date); kpis.push({ l: "Prochain temps fort", v: dd > 0 ? `J-${dd}` : "Aujourd'hui", s: UPCOMING[0].nom, go: 'data-hev="0"' }); }
     $("h-kpis").hidden = !kpis.length;
-    $("h-kpis").innerHTML = kpis.map((k) => `<div class="kpi ${k.c || ""}"><span class="eyebrow">${k.l}</span><span class="v">${k.v}</span><span class="s">${esc(k.s)}</span></div>`).join("");
+    $("h-kpis").innerHTML = kpis.map((k) => `<button type="button" class="kpi kpi-go ${k.c || ""}" ${k.go}><span class="eyebrow">${k.l}</span><span class="v">${k.v}</span><span class="s">${esc(k.s)}</span></button>`).join("");
 
     // À faire : étapes en retard ou dans les 7 jours, rendez-vous de la semaine, temps forts sans opération
     const todo = [];
@@ -3037,7 +3113,9 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   // ================= Pilote IA : l'essentiel du jour, tendances et questions =================
   // agent.json est publié chaque matin par GitHub (tools/agent.mjs) ; les questions passent par un relais
   // Cloudflare gratuit (worker/pilote-ia.js). Aucune clé dans l'appli.
-  const AGENT_URL = "https://tristanderoquefeuil-tech.github.io/pilote-fl/data/agent.json", IA_URL = "";
+  const AGENT_URL = "https://tristanderoquefeuil-tech.github.io/pilote-fl/data/agent.json", IA_URL_BUILD = "";
+  const iaUrl = () => IA_URL_BUILD || local.get("pfl-ia-url", "");
+  const IA_OK = (u) => /^https:\/\/[a-z0-9.-]+\.workers\.dev\/?$/i.test(u);
   const AGENT_KEY = "pfl-agent";
   let agent = null;
   try { agent = JSON.parse(local.get(AGENT_KEY, "null")); } catch { agent = null; }
@@ -3061,17 +3139,18 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   function renderAgent() {
     ["ia-home", "ia-news"].forEach((id) => {
       const box = $(id), full = id === "ia-news";
-      if (!agent || !Array.isArray(agent.essentiel) || !agent.essentiel.length) { box.hidden = true; return; }
+      if (!agent || !Array.isArray(agent.essentiel) || !agent.essentiel.length) { box.hidden = true; if (full) $("ia-vide").hidden = false; return; }
+      if (full) $("ia-vide").hidden = true;
       const d = new Date(agent.maj);
       const quand = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
       const ess = full ? agent.essentiel : agent.essentiel.slice(0, 3);
       const tend = (agent.tendances || []).filter((t) => t.sujet);
-      box.innerHTML = `<div class="ph"><span class="ia-badge" aria-hidden="true">IA</span><h3>Pilote IA · l'essentiel du jour</h3><span class="note">${esc(quand)}</span>${full ? "" : '<button type="button" class="link" data-go="news">Tout voir</button>'}</div>
+      box.innerHTML = `<div class="ph"><span class="ia-badge" aria-hidden="true">IA</span><h3>Pilote IA · l'essentiel du jour</h3><span class="note">${esc(quand)}</span>${full ? "" : '<button type="button" class="link" data-go="essentiel">Tout voir</button>'}</div>
         <ol class="ia-list">${ess.map((e) => `<li><div class="news-meta"><span class="chip ${IA_THEME[e.theme] || ""} ia-theme">${esc(e.theme || "")}</span><b>${esc(e.source)}</b></div>
           <a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">${esc(e.titre)}</a><p>${esc(e.pourquoi || "")}</p></li>`).join("")}</ol>
         ${(agent.actions || []).length ? `<div class="sub-h">Vos actions de la semaine</div><ul class="ia-actions">${agent.actions.map((a) => `<li>${esc(a.texte)} <span class="ia-src">Source : ${esc(a.source)}</span></li>`).join("")}</ul>` : ""}
-        ${tend.length ? `<div class="sub-h">Ce qui monte cette semaine</div><div class="ia-tend">${tend.map((t) => `<a class="ia-tc" href="${esc(t.lien || "#")}" target="_blank" rel="noopener noreferrer"><b>${esc(t.sujet)}</b><span>${esc(t.signal)}</span>${t.idee ? `<em>${esc(t.idee)}</em>` : ""}<small>${esc(t.source)}</small></a>`).join("")}</div>` : ""}
-        ${reseauxHtml(full)}
+        ${full && tend.length ? `<div class="sub-h">Ce qui monte cette semaine</div><div class="ia-tend">${tend.map((t) => `<a class="ia-tc" href="${esc(t.lien || "#")}" target="_blank" rel="noopener noreferrer"><b>${esc(t.sujet)}</b><span>${esc(t.signal)}</span>${t.idee ? `<em>${esc(t.idee)}</em>` : ""}<small>${esc(t.source)}</small></a>`).join("")}</div>` : ""}
+        ${full ? reseauxHtml(true) : '<p class="ia-more"><button type="button" class="link" data-go="tendances">Tendances de la semaine</button></p>'}
         <p class="note ia-mention">${agent.mode === "ia" ? "Résumé généré par IA, vérifiez les sources." : "Sélection automatique par mots-clés (sans IA), vérifiez les sources."}</p>`;
       box.hidden = false;
     });
@@ -3090,11 +3169,47 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   }
   // Questions : identifiant d'appareil anonyme pour la limite quotidienne
   const iaAppareil = local.get("pfl-ia-id", "") || (() => { const id = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()); local.set("pfl-ia-id", id); return id; })();
-  if (IA_URL) {
-    $("ia-ask").hidden = false;
+  // Pas encore de relais : guide pas à pas pour créer le compte Cloudflare gratuit (le reste de l'appli fonctionne sans)
+  function iaGuide(rep) {
+    rep.hidden = false; rep.className = "ia-rep guide";
+    rep.innerHTML = `<p><b>Pilote IA n'est pas encore branché pour les questions.</b> Le résumé du matin, l'Accueil et la Veille fonctionnent déjà. Pour poser vos questions, il faut un relais gratuit chez Cloudflare (offre gratuite, sans carte bancaire, environ 10 minutes, une seule fois) :</p>
+      <ol class="pb-guide">
+        <li>Créez un compte gratuit sur <a href="https://dash.cloudflare.com/sign-up" target="_blank" rel="noopener">dash.cloudflare.com/sign-up</a> et validez l'e-mail reçu. Si Cloudflare propose un site ou une offre payante, passez : rien n'est nécessaire.</li>
+        <li>Sur l'ordinateur, ouvrez PowerShell dans le dossier du projet <code>pilote-fl</code>, puis tapez <code>cd worker</code> et <code>npx wrangler login</code> : une page Cloudflare s'ouvre, cliquez sur <b>Allow</b>.</li>
+        <li>Tapez <code>npx wrangler kv namespace create LIMITES</code>, copiez l'<code>id</code> affiché et collez-le à la place de <code>A_REMPLACER</code> dans <code>worker/wrangler.toml</code>.</li>
+        <li>Tapez <code>npx wrangler deploy</code> : l'adresse du relais s'affiche (<code>https://pilote-ia.…workers.dev</code>). Collez-la ci-dessous.</li>
+      </ol>
+      <div class="pb-url"><input id="ia-url" type="url" inputmode="url" placeholder="https://pilote-ia.votre-nom.workers.dev" aria-label="Adresse du relais Pilote IA" spellcheck="false"><button type="button" class="primary" id="ia-url-ok">Brancher</button></div>
+      <p class="note">Guide détaillé : <a href="https://github.com/tristanderoquefeuil-tech/pilote-fl/blob/main/worker/LISEZMOI.md" target="_blank" rel="noopener">worker/LISEZMOI.md</a>. L'adresse se modifie ensuite dans les Paramètres.</p>`;
+  }
+  function iaSetUrl(u, msgEl) {
+    u = String(u || "").trim();
+    if (u && !IA_OK(u)) { if (msgEl) { msgEl.textContent = "Adresse non reconnue : elle doit ressembler à https://pilote-ia.votre-nom.workers.dev"; } return false; }
+    local.set("pfl-ia-url", u.replace(/\/$/, ""));
+    if (!u) $("ia-rep").hidden = true;
+    iaBarState();
+    return true;
+  }
+  function iaBarState() {
+    const on = !!iaUrl();
+    $("ia-quota").hidden = !on;
+    $("ia-ask").classList.toggle("off", !on);
+    if ($("st-ia") && document.activeElement !== $("st-ia")) $("st-ia").value = local.get("pfl-ia-url", "");
+  }
+  iaBarState();
+  $("ia-rep").addEventListener("click", (e) => {
+    if (e.target.id !== "ia-url-ok") return;
+    const rep = $("ia-rep"), u = $("ia-url").value;
+    if (!u.trim()) { $("ia-url").focus(); return; }
+    const p = rep.querySelector(".pb-msg") || rep.appendChild(Object.assign(document.createElement("p"), { className: "note pb-msg" }));
+    if (iaSetUrl(u, p)) { rep.className = "ia-rep"; rep.innerHTML = "<p>Pilote IA est branché. Posez votre question ci-dessus.</p>"; $("ia-q").focus(); }
+  });
+  {
     $("ia-ask").addEventListener("submit", async (e) => {
       e.preventDefault();
       const q = $("ia-q").value.trim(), rep = $("ia-rep");
+      const IA_URL = iaUrl();
+      if (!IA_URL) { iaGuide(rep); return; }
       if (q.length < 3) { $("ia-q").focus(); return; }
       if (navigator.onLine === false) { rep.hidden = false; rep.className = "ia-rep err"; rep.textContent = "Pas de connexion : Pilote IA a besoin d'Internet pour répondre."; return; }
       $("ia-go").disabled = true; rep.hidden = false; rep.className = "ia-rep wait"; rep.textContent = "Pilote IA réfléchit…";
@@ -3110,6 +3225,64 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       $("ia-go").disabled = false;
     });
   }
+  // ---------- Affichage Simple (par défaut) ou Expert : en Simple, les outils avancés sont masqués, rien n'est supprimé ----------
+  const AFF_HINT = { simple: "Simple : l'essentiel, pour aller vite. Les outils avancés sont masqués, rien n'est supprimé.", expert: "Expert : tous les outils (chandeliers, comparaison de produits, import d'historique, colonnes détectées de l'Analyse, TVA, blocs détaillés de l'Accueil)." };
+  function setAff(m) {
+    m = m === "expert" ? "expert" : "simple";
+    local.set("pfl-affichage", m);
+    document.body.classList.toggle("mode-simple", m === "simple");
+    document.querySelectorAll("[data-aff]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.aff === m)));
+    $("st-aff-hint").textContent = AFF_HINT[m];
+    if (m === "simple") {
+      // Un réglage avancé resté actif ne doit pas rester coincé une fois masqué
+      const lig = document.querySelector('#mk-type [data-t="ligne"]');
+      if (lig && lig.getAttribute("aria-pressed") !== "true") lig.click();
+      if ($("mk-cmp").value) { $("mk-cmp").value = ""; $("mk-cmp").dispatchEvent(new Event("change")); }
+    }
+    if (!$("view-marche").hidden) setTimeout(() => drawChart(), 0);
+  }
+  document.querySelectorAll("[data-aff]").forEach((b) => b.addEventListener("click", () => setAff(b.dataset.aff)));
+  setAff(local.get("pfl-affichage", "simple"));
+
+  // ---------- Mise en route au premier lancement : 3 questions, passable, modifiable dans les Paramètres ----------
+  const ONB = [
+    { t: "Où est votre magasin ?", p: "Pour la météo et l'approvisionnement de la semaine.", f: [["onb-ville", "Ville", "Lyon", "text", "ville"]] },
+    { t: "Vos pertes habituelles", p: "Elles servent au calcul de la marge réelle. Laissez vide si vous ne les connaissez pas.", f: [["onb-freinte", "Freinte (%)", "0", "decimal", "freinte", "Perte de poids entre réception et vente."], ["onb-dem", "Démarque (%)", "0", "decimal", "dem", "Produits jetés ou soldés."]] },
+    { t: "Votre marge visée", p: "Pour le simulateur de marge et le prix d'achat cible des rendez-vous fournisseurs.", f: [["onb-cible", "Marge visée (%)", "30", "decimal", "cible"]] },
+  ];
+  let onbI = 0;
+  const onbVals = {};
+  function onbShow() {
+    const st = ONB[onbI];
+    $("onb-n").textContent = `Mise en route · ${onbI + 1} sur ${ONB.length}`;
+    $("onb-t").textContent = st.t; $("onb-p").textContent = st.p;
+    $("onb-body").innerHTML = st.f.map(([id, lab, ph, mode, key, hint]) => `<div class="field"><label for="${id}">${lab}</label><input id="${id}" placeholder="${ph}" inputmode="${mode === "decimal" ? "decimal" : "text"}" autocomplete="${key === "ville" ? "address-level2" : "off"}" value="${esc(onbVals[key] != null ? onbVals[key] : key === "ville" ? (PREFS.ville || "") : PREFS[key] ? String(PREFS[key]).replace(".", ",") : "")}">${hint ? `<span class="hint">${hint}</span>` : ""}</div>`).join("");
+    document.querySelectorAll(".onb-steps i").forEach((x, i) => x.classList.toggle("on", i <= onbI));
+    $("onb-prev").hidden = onbI === 0;
+    $("onb-next").textContent = onbI === ONB.length - 1 ? "Terminer" : "Suivant";
+    const first = $("onb-body").querySelector("input"); if (first && !matchMedia("(hover: none)").matches) first.focus();
+  }
+  function onbRead() { ONB[onbI].f.forEach(([id, , , , key]) => { onbVals[key] = $(id).value.trim(); }); }
+  function onbOpen() { onbI = 0; Object.keys(onbVals).forEach((k) => delete onbVals[k]); $("onb").hidden = false; document.body.classList.add("modal-open"); onbShow(); }
+  function onbClose(save) {
+    if (save) {
+      renderSettings();
+      if (onbVals.ville != null && onbVals.ville !== "") $("st-ville").value = onbVals.ville;
+      ["freinte", "dem", "cible"].forEach((k) => { if (onbVals[k] != null && onbVals[k] !== "") $("st-" + k).value = onbVals[k]; });
+      $("st-ville").dispatchEvent(new Event("input", { bubbles: true }));
+    }
+    local.set("pfl-onb", "1");
+    $("onb").hidden = true;
+    if ($("fiche").hidden) document.body.classList.remove("modal-open");
+  }
+  $("onb-next").addEventListener("click", () => { onbRead(); if (onbI < ONB.length - 1) { onbI++; onbShow(); } else onbClose(true); });
+  $("onb-prev").addEventListener("click", () => { onbRead(); if (onbI > 0) { onbI--; onbShow(); } });
+  $("onb-skip").addEventListener("click", () => { onbRead(); onbClose(Object.values(onbVals).some(Boolean)); });
+  $("onb-body").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); $("onb-next").click(); } });
+  $("onb").addEventListener("keydown", (e) => { if (e.key === "Escape") $("onb-skip").click(); });
+  $("st-onb").addEventListener("click", onbOpen);
+  if (!local.get("pfl-onb", "") && !PREFS.ville && !local.get("pfl-ville", "") && !PREFS.freinte && !PREFS.dem) setTimeout(() => { if (!document.body.classList.contains("modal-open")) onbOpen(); }, 1400);
+
   // ---------- Page Tendances : bulles (taille = force du signal, couleur = type, flèche = sens) ----------
   let trType = "tout", trSel = "";
   const TR_TYPE = { fruit: "Fruit", "légume": "Légume", recette: "Recette", recherche: "Recherche Google", produit: "Produit" };
@@ -3991,6 +4164,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     if (AN.map.ca == null) {
       $("an-rows").textContent = "";
       ["an-kpis", "an-synth", "an-pv", "an-contrib", "an-fam", "an-prod", "an-more"].forEach((id) => { $(id).innerHTML = ""; });
+      $("an-mapbox").classList.add("force"); $("an-mapbox").open = true; // indispensable ici, même en mode Simple
       $("an-synth").innerHTML = `<p class="note">Aucune colonne de chiffre d'affaires n'a été reconnue. Indiquez-la dans « Colonnes détectées » ci-dessus.</p>`;
       AN.text = "";
       return;
@@ -5197,6 +5371,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     $("st-cible").value = String(PREFS.cible).replace(".", ","); $("st-tva").value = String(PREFS.tva).replace(".", ",");
     $("st-freinte").value = PREFS.freinte ? String(PREFS.freinte).replace(".", ",") : ""; $("st-dem").value = PREFS.dem ? String(PREFS.dem).replace(".", ",") : "";
     $("st-ville").value = PREFS.ville || local.get("pfl-ville", "");
+    $("st-ia").value = local.get("pfl-ia-url", "");
     $("st-mode").textContent = storeMode === "db" ? "enregistrées en ligne" : storeMode === "local" ? "enregistrées sur ce téléphone" : "";
     const c = [
       [PROMOS.items.length, "opérations promo"], [RDVS.items.length, "rendez-vous"], [RELEVES.items.length, "relevés de prix"],
@@ -5215,6 +5390,8 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       const fr = $("st-freinte").value.trim() ? toNum($("st-freinte").value) : 0, de = $("st-dem").value.trim() ? toNum($("st-dem").value) : 0;
       if (fr >= 0 && fr < 60) PREFS.freinte = fr;
       if (de >= 0 && de < 60) PREFS.dem = de;
+      const iaU = $("st-ia").value.trim();
+      if (!iaU || IA_OK(iaU)) { if (iaU !== local.get("pfl-ia-url", "")) iaSetUrl(iaU); } else { $("st-msg").textContent = "Adresse du relais non reconnue (https://….workers.dev)."; return; }
       const ville = $("st-ville").value.trim();
       const villeChanged = ville !== (PREFS.ville || "");
       PREFS.ville = ville;

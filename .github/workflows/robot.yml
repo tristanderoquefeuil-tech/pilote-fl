@@ -1,0 +1,87 @@
+# Robot du matin : un seul robot pour toutes les données publiques de l'appli (aucune clé obligatoire).
+# - Chaque matin vers 6 h (heure de Paris en hiver) : actualités, cours d'achat, prix de vente au détail, puis Pilote IA
+#   (l'essentiel du jour et les tendances, rédigés après les autres données).
+# - Toutes les 3 heures de 9 h à 21 h : actualités seulement.
+# Sources : flux RSS publics (actus), Commission européenne Agri-food Data Portal (cours), INSEE et Open Prices (prix),
+# Google Trends, Bluesky et Mastodon (tendances). IA : Cloudflare Workers AI (offre gratuite) si les secrets
+# CF_ACCOUNT_ID et CF_API_TOKEN existent, sinon sélection automatique par mots-clés. YouTube en option : secret YT_API_KEY.
+# Si une source est en panne, les autres sont quand même publiées et le robot se signale en échec à la fin.
+name: Robot du matin
+
+on:
+  schedule:
+    - cron: "0 5 * * *"                # tournée complète, vers 6 h
+    - cron: "0 8,11,14,17,20 * * *"    # actualités, toutes les 3 heures jusqu'à 21 h
+  workflow_dispatch:                   # lancement à la main depuis l'onglet Actions
+    inputs:
+      tournee:
+        description: "Tournée complète (actus, cours, prix, Pilote IA) ou actualités seulement"
+        type: choice
+        options: [complete, actus]
+        default: complete
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication-donnees   # une seule publication à la fois
+  cancel-in-progress: false
+
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    env:
+      COMPLETE: ${{ (github.event_name == 'schedule' && github.event.schedule == '0 5 * * *') || (github.event_name == 'workflow_dispatch' && inputs.tournee != 'actus') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Actualités
+        id: actus
+        continue-on-error: true
+        run: node tools/news.mjs docs/data/news.json
+
+      - name: Cours d'achat
+        id: cours
+        if: env.COMPLETE == 'true'
+        continue-on-error: true
+        run: node tools/cours.mjs docs/data/cours.json
+
+      - name: Prix de vente au détail (INSEE, Open Prices)
+        id: prix
+        if: env.COMPLETE == 'true'
+        continue-on-error: true
+        run: node tools/prix.mjs docs/data/prix.json
+
+      - name: Pilote IA (l'essentiel du jour et les tendances)
+        id: agent
+        if: env.COMPLETE == 'true'
+        continue-on-error: true
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: node tools/agent.mjs docs/data/agent.json
+
+      - name: Publier s'il y a du nouveau
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/news.json docs/data/cours.json docs/data/prix.json docs/data/agent.json
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            if [ "$COMPLETE" = "true" ]; then msg="Robot du matin : actus, cours, prix et Pilote IA"; else msg="Mise à jour des actus"; fi
+            git commit -m "$msg"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Signaler une source en panne
+        if: steps.actus.outcome == 'failure' || steps.cours.outcome == 'failure' || steps.prix.outcome == 'failure' || steps.agent.outcome == 'failure'
+        run: |
+          echo "Sources en échec : actus=${{ steps.actus.outcome }} cours=${{ steps.cours.outcome }} prix=${{ steps.prix.outcome }} pilote-ia=${{ steps.agent.outcome }}"
+          exit 1
