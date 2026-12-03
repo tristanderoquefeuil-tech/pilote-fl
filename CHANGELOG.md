@@ -4,6 +4,17 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.34 — 3 décembre 2026
+
+Simplification de l'appli, sans rien supprimer.
+
+- **Nouvel onglet Veille.** Il regroupe trois sous-onglets : L'essentiel (le résumé de Pilote IA), Actualités et Tendances (les bulles 3D). Le bouton journal du haut et l'onglet Tendances disparaissent de la barre ; la pastille rouge des nouvelles actus passe sur l'onglet Veille. Sur téléphone, la barre du bas revient à 5 onglets : Accueil, Promo, Assortiment, Prix, Veille. L'Analyse express s'ouvre par le bouton vert du haut (qui s'entoure quand elle est ouverte) et reste dans la barre latérale sur ordinateur. Le glissement du doigt suit le nouvel ordre (Accueil → Promo → Com → Assortiment → Saisonnalité → Cours → Marge → L'essentiel → Actualités → Tendances) et l'indicateur animé suit l'onglet Veille.
+- **Accueil sans doublons.** En haut, la barre « Demande à Pilote », puis 3 chiffres clés qui mènent à leur page (le cours d'achat qui bouge le plus, le nombre de produits en pleine saison, les étapes promo en retard ou la prochaine opération ou le prochain temps fort), « À faire » et l'essentiel de Pilote IA (les 3 actus et les actions de la semaine). Le bloc « Cours d'achat de la semaine », qui répétait « En bref » (onglet Prix) et Pilote IA, est retiré de l'Accueil ; « Ce qui monte » et les réseaux restent dans Veille.
+- **Mode Simple ou Expert** (Paramètres › Affichage). Simple par défaut : les outils avancés sont masqués (chandeliers et comparaison de produits dans les cours, import d'historique de prix, colonnes détectées de l'Analyse, TVA par défaut, blocs détaillés de l'Accueil : météo, dernière analyse, saisonnalité, veille prix, pour commencer). Expert les réaffiche tous. Si l'Analyse ne reconnaît pas la colonne de chiffre d'affaires, les colonnes détectées s'ouvrent quand même, en mode Simple.
+- **Mise en route au premier lancement** en 3 questions : ville, freinte et démarque, marge visée. On peut passer ; tout se modifie ensuite dans les Paramètres, qui ont un bouton « Refaire la mise en route ». Elle ne s'affiche pas si ces préférences sont déjà remplies.
+- **Barre « Demande à Pilote ».** Si le relais Cloudflare est en place, elle envoie la question à Pilote IA. Sinon, elle explique pas à pas comment créer le relais gratuit (compte Cloudflare sans carte bancaire, 4 étapes) et permet d'en coller l'adresse, sans nouvelle version de l'appli ; l'adresse se change aussi dans les Paramètres. Le reste de l'appli fonctionne sans.
+- **Un seul robot GitHub, le « Robot du matin ».** Il remplace les trois robots (actus, cours et prix, Pilote IA) : vers 6 h, actualités, cours d'achat, prix de vente puis Pilote IA, dans cet ordre ; ensuite les actualités toutes les 3 heures jusqu'à 21 h, comme avant. Si une source est en panne, les autres sont quand même publiées et le robot se signale en échec.
+
 ## 3.33 — 30 novembre 2026
 
 - **Bulles de l'onglet Tendances encore plus en relief.** Éclairage façon verre ou bonbon : reflet net en haut, reflet doux en bas et liseré lumineux sur le bord. Ombre au sol qui rétrécit et s'éclaircit quand la bulle flotte vers le haut. Les tendances les plus fortes passent au premier plan, avec une ombre plus marquée. Les bulles s'inclinent légèrement vers le doigt ou la souris (le reflet suit la lumière), et la bulle touchée s'enfonce sous le doigt. Lisible en clair comme en sombre ; mouvements coupés si l'appareil demande moins d'animations.
