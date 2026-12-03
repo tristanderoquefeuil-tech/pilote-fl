@@ -4,6 +4,11 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.33 — 30 novembre 2026
+
+- **Bulles de l'onglet Tendances encore plus en relief.** Éclairage façon verre ou bonbon : reflet net en haut, reflet doux en bas et liseré lumineux sur le bord. Ombre au sol qui rétrécit et s'éclaircit quand la bulle flotte vers le haut. Les tendances les plus fortes passent au premier plan, avec une ombre plus marquée. Les bulles s'inclinent légèrement vers le doigt ou la souris (le reflet suit la lumière), et la bulle touchée s'enfonce sous le doigt. Lisible en clair comme en sombre ; mouvements coupés si l'appareil demande moins d'animations.
+- **Correction :** sur les téléphones étroits, les mots longs (« champignon », « framboise ») dépassaient de leur bulle ; le texte se réduit maintenant pour tenir dedans.
+
 ## 3.32 — 30 novembre 2026
 
 - **Nouvel onglet Tendances (6e onglet de la barre du bas).** Des bulles pour les fruits, légumes et recettes dont on parle cette semaine : plus la bulle est grande, plus on en parle ; couleur selon le type (fruit orange, légume vert, recette bleu, recherche Google gris) ; flèche ▲ ou ▼ avec l'évolution par rapport à la semaine d'avant. Filtres Tout, Fruits, Légumes, Recettes. Toucher une bulle affiche le détail : nombre de messages par réseau avec les liens, ce qu'en disent les gens, une idée de mise en avant en rayon rédigée par Pilote IA, et des messages en exemple. Les bulles sont en 3D (sphères brillantes avec reflet et ombre portée, en clair comme en sombre), apparaissent une à une puis flottent doucement (sans animation si l'appareil demande moins d'animations).

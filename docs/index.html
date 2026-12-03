@@ -1097,20 +1097,47 @@ main { overflow-x: clip; }
 .recette { --tr-ink: var(--info); --tr-bg: var(--info-soft); --tr-line: var(--info); }
 .recherche { --tr-ink: var(--text-2); --tr-bg: var(--surface-3); --tr-line: var(--line-strong); }
 .tr-bulles { position: relative; min-height: 120px; margin: 4px 0 6px; }
-.tr-b { all: unset; box-sizing: border-box; position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 4px; border-radius: 50%; text-align: center; cursor: pointer; color: var(--tr-ink); background: radial-gradient(circle at 31% 24%, rgba(255, 255, 255, var(--tr-glint)) 0, rgba(255, 255, 255, calc(var(--tr-glint) * 0.35)) 13%, transparent 30%), radial-gradient(circle at 38% 32%, color-mix(in srgb, #fff 42%, var(--tr-bg)) 0, var(--tr-bg) 48%, color-mix(in srgb, var(--tr-line) 38%, var(--tr-bg)) 100%); border: 1px solid color-mix(in srgb, var(--tr-line) 40%, transparent); box-shadow: var(--tr-depth), var(--tr-drop); transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease; --tr-glint: 0.85; --tr-depth: inset -5px -7px 14px color-mix(in srgb, var(--tr-line) 30%, transparent), inset 3px 4px 8px rgba(255, 255, 255, 0.45); --tr-drop: 0 12px 16px -8px rgba(18, 27, 21, 0.32), 0 3px 6px rgba(18, 27, 21, 0.08); line-height: 1.12; }
+.tr-bulles { --mx: 0; --my: 0; }
+.tr-b { all: unset; box-sizing: border-box; position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 4px; border-radius: 50%; text-align: center; cursor: pointer; color: var(--tr-ink); line-height: 1.12; -webkit-tap-highlight-color: transparent;
+  --d: 0.5; --sc: 1; --tr-glint: 0.9; --tr-rim: 0.42; --tr-ground: rgba(18, 27, 21, 0.2);
+  background:
+    radial-gradient(ellipse 44% 18% at 56% 87%, rgba(255, 255, 255, calc(var(--tr-glint) * 0.5)), transparent 72%),
+    radial-gradient(closest-side, transparent 82%, rgba(255, 255, 255, var(--tr-rim)) 95%, transparent 100%),
+    radial-gradient(circle at 36% 30%, color-mix(in srgb, #fff 30%, var(--tr-bg)) 0, color-mix(in srgb, #fff 8%, var(--tr-bg)) 24%, color-mix(in srgb, var(--tr-line) 10%, var(--tr-bg)) 50%, color-mix(in srgb, var(--tr-line) 34%, var(--tr-bg)) 78%, color-mix(in srgb, var(--tr-line) 60%, var(--tr-bg)) 100%);
+  border: 1px solid color-mix(in srgb, var(--tr-line) 35%, transparent);
+  --tr-depth: inset -6px -9px 18px color-mix(in srgb, var(--tr-line) 34%, transparent), inset 4px 5px 10px rgba(255, 255, 255, 0.5);
+  --tr-drop: 0 calc(10px + var(--d) * 8px) calc(14px + var(--d) * 10px) -8px rgba(18, 27, 21, calc(0.2 + var(--d) * 0.16)), 0 2px 5px rgba(18, 27, 21, 0.08);
+  box-shadow: var(--tr-depth), var(--tr-drop);
+  transform: translate(calc(var(--mx) * var(--d) * 7px), calc(var(--my) * var(--d) * 7px)) scale(var(--sc));
+  transition: transform 0.2s ease-out, box-shadow 0.18s ease, border-color 0.18s ease; }
+/* Reflet spéculaire net, qui suit la lumière (doigt ou souris) */
+.tr-b::before { content: ""; position: absolute; left: 17%; top: 11%; width: 36%; height: 22%; border-radius: 50%; pointer-events: none; background: radial-gradient(ellipse at 50% 50%, rgba(255, 255, 255, var(--tr-glint)) 0, rgba(255, 255, 255, var(--tr-glint)) 28%, rgba(255, 255, 255, calc(var(--tr-glint) * 0.35)) 52%, transparent 74%); transform: translate(calc(var(--mx) * 22%), calc(var(--my) * 26%)) rotate(-32deg); transition: transform 0.2s ease-out; }
+/* Ombre de contact au sol */
+.tr-b::after { content: ""; position: absolute; left: 20%; right: 20%; top: calc(100% + 3px); height: max(8px, 15%); border-radius: 50%; pointer-events: none; background: radial-gradient(closest-side, var(--tr-ground), transparent); transform: translate(calc(var(--mx) * var(--d) * -5px), 0); }
+.tr-b b, .tr-b .tr-s { position: relative; z-index: 1; transform: translate(calc(var(--mx) * var(--d) * 2px), calc(var(--my) * var(--d) * 2px)); transition: transform 0.2s ease-out; text-shadow: 0 1px 0 color-mix(in srgb, var(--tr-bg) 70%, transparent); }
 .tr-b b { font-weight: 700; max-width: 94%; overflow-wrap: normal; word-break: keep-all; }
 .tr-b b::first-letter { text-transform: uppercase; }
 .tr-b .tr-s { font-size: 0.74em; font-weight: 650; opacity: 0.85; white-space: nowrap; }
 .tr-b.hausse .tr-s, .tr-b.nouveau .tr-s { color: var(--leaf); }
 .tr-b.baisse .tr-s { color: var(--bad-ink); }
-.tr-b:hover { transform: scale(1.05); --tr-drop: 0 18px 20px -9px rgba(18, 27, 21, 0.36), 0 4px 8px rgba(18, 27, 21, 0.1); }
-.tr-b b, .tr-b .tr-s { text-shadow: 0 1px 0 color-mix(in srgb, var(--tr-bg) 70%, transparent); }
+.tr-b:hover { --sc: 1.05; --tr-drop: 0 calc(16px + var(--d) * 8px) calc(20px + var(--d) * 10px) -9px rgba(18, 27, 21, 0.38), 0 4px 8px rgba(18, 27, 21, 0.1); }
+/* Appui : la bulle s'enfonce */
+.tr-b:active { --sc: 0.92; --tr-depth: inset 5px 7px 16px color-mix(in srgb, var(--tr-line) 40%, transparent), inset -3px -4px 8px rgba(255, 255, 255, 0.35); --tr-drop: 0 4px 6px -3px rgba(18, 27, 21, 0.3); transition-duration: 0.08s; }
 .tr-b:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
-.tr-b.sel { border-color: var(--tr-line); border-width: 3px; transform: scale(1.06); box-shadow: 0 0 0 4px color-mix(in srgb, var(--tr-line) 22%, transparent), var(--tr-depth), var(--tr-drop); }
-@media (prefers-color-scheme: dark) { .tr-b { --tr-glint: 0.5; --tr-depth: inset -5px -7px 14px rgba(0, 0, 0, 0.35), inset 3px 4px 8px rgba(255, 255, 255, 0.12); --tr-drop: 0 12px 16px -8px rgba(0, 0, 0, 0.6), 0 3px 6px rgba(0, 0, 0, 0.3); } }
+.tr-b.sel { --sc: 1.06; border-color: var(--tr-line); border-width: 3px; box-shadow: 0 0 0 4px color-mix(in srgb, var(--tr-line) 22%, transparent), var(--tr-depth), var(--tr-drop); }
+.tr-b.sel:active { --sc: 0.95; }
+@media (prefers-color-scheme: dark) {
+  .tr-b { --tr-glint: 0.55; --tr-rim: 0.18; --tr-ground: rgba(0, 0, 0, 0.45);
+    --tr-depth: inset -6px -9px 18px rgba(0, 0, 0, 0.4), inset 4px 5px 10px rgba(255, 255, 255, 0.12);
+    --tr-drop: 0 calc(10px + var(--d) * 8px) calc(14px + var(--d) * 10px) -8px rgba(0, 0, 0, calc(0.45 + var(--d) * 0.2)), 0 2px 5px rgba(0, 0, 0, 0.3); }
+  .tr-b:hover { --tr-drop: 0 calc(16px + var(--d) * 8px) calc(20px + var(--d) * 10px) -9px rgba(0, 0, 0, 0.7), 0 4px 8px rgba(0, 0, 0, 0.3); }
+  .tr-b:active { --tr-depth: inset 5px 7px 16px rgba(0, 0, 0, 0.45), inset -3px -4px 8px rgba(255, 255, 255, 0.1); --tr-drop: 0 4px 6px -3px rgba(0, 0, 0, 0.5); }
+}
 @media (prefers-reduced-motion: no-preference) {
   .tr-b { animation: tr-pop 0.42s cubic-bezier(0.2, 0.9, 0.3, 1.25) backwards, tr-float 4.6s ease-in-out infinite; animation-delay: calc(var(--i) * 28ms), calc(var(--i) * -0.73s); }
-  @keyframes tr-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -5px; } }
+  .tr-b::after { animation: tr-ground 4.6s ease-in-out infinite; animation-delay: calc(var(--i) * -0.73s); }
+  @keyframes tr-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -6px; } }
+  @keyframes tr-ground { 0%, 100% { translate: 0 0; scale: 1; opacity: 1; } 50% { translate: 0 6px; scale: 0.78; opacity: 0.55; } }
   @keyframes tr-pop { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
 }
 .tr-detail { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 6px; display: grid; gap: 8px; font-size: 0.88rem; line-height: 1.45; color: var(--text); }
@@ -1738,7 +1765,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.32</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.33</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -3130,10 +3157,17 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     const items = list.map((b, i) => ({ b, r: Math.max(24, Math.min(96, W / 3.2, k * base[i])) })).sort((x, y) => y.r - x.r);
     const { pos, h } = placer(items, W);
     box.style.height = h + "px";
+    const rMax = Math.max(...pos.map((p) => p.r)), rMin = Math.min(...pos.map((p) => p.r));
     box.innerHTML = pos.map((p, i) => {
       const b = p.it.b, fleche = b.sens === "hausse" ? "▲" : b.sens === "baisse" ? "▼" : "";
-      return `<button type="button" role="listitem" class="tr-b ${esc(b.type)} ${esc(b.sens)}${b.id === trSel ? " sel" : ""}" data-b="${esc(b.id)}" style="left:${(p.x - p.r).toFixed(1)}px;top:${(p.y - p.r).toFixed(1)}px;width:${(2 * p.r).toFixed(1)}px;height:${(2 * p.r).toFixed(1)}px;--i:${i};font-size:${Math.max(9, Math.min(17, p.r / 3.4, (1.55 * p.r) / (0.6 * Math.max(...b.sujet.split(/\s+/).map((m) => m.length))))).toFixed(1)}px" aria-label="${esc(b.sujet)} : ${esc(b.signal)}"><b>${esc(b.sujet)}</b><span class="tr-s">${esc(p.r > 38 ? trSens(b) : fleche)}</span></button>`;
+      return `<button type="button" role="listitem" class="tr-b ${esc(b.type)} ${esc(b.sens)}${b.id === trSel ? " sel" : ""}" data-b="${esc(b.id)}" style="left:${(p.x - p.r).toFixed(1)}px;top:${(p.y - p.r).toFixed(1)}px;width:${(2 * p.r).toFixed(1)}px;height:${(2 * p.r).toFixed(1)}px;--i:${i};--d:${(rMax > rMin ? (p.r - rMin) / (rMax - rMin) : 0.5).toFixed(2)};z-index:${pos.length - i};font-size:${Math.max(9, Math.min(17, p.r / 3.4, (1.55 * p.r) / (0.6 * Math.max(...b.sujet.split(/\s+/).map((m) => m.length))))).toFixed(1)}px" aria-label="${esc(b.sujet)} : ${esc(b.signal)}"><b>${esc(b.sujet)}</b><span class="tr-s">${esc(p.r > 38 ? trSens(b) : fleche)}</span></button>`;
     }).join("");
+    // Mot long (« champignon ») sur petit écran : on réduit le texte jusqu'à ce qu'il tienne dans la bulle
+    box.querySelectorAll(".tr-b").forEach((el) => {
+      const t = el.querySelector("b"), place = el.offsetWidth * 0.84;
+      let fs = parseFloat(el.style.fontSize);
+      while (place && t.scrollWidth > place && fs > 7.5) { fs -= 0.5; el.style.fontSize = fs + "px"; }
+    });
     if (!list.some((b) => b.id === trSel)) trSel = "";
     renderTrDetail();
   }
@@ -3166,6 +3200,24 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     renderBulles();
   }));
   let trW = 0;
+  // Relief : les bulles s'inclinent légèrement vers le doigt ou la souris (sauf si l'appareil demande moins d'animations)
+  {
+    const box = $("tr-bulles"); let raf = 0, nx = 0, ny = 0;
+    const appliquer = () => { raf = 0; box.style.setProperty("--mx", nx.toFixed(3)); box.style.setProperty("--my", ny.toFixed(3)); };
+    const viser = (e) => {
+      if (reduceMq.matches) return;
+      const r = box.getBoundingClientRect(); if (!r.width) return;
+      nx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+      ny = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
+      if (!raf) raf = requestAnimationFrame(appliquer);
+    };
+    const repos = () => { nx = 0; ny = 0; if (!raf) raf = requestAnimationFrame(appliquer); };
+    box.addEventListener("pointermove", viser, { passive: true });
+    box.addEventListener("pointerdown", viser, { passive: true });
+    box.addEventListener("pointerleave", repos);
+    box.addEventListener("pointercancel", repos);
+    box.addEventListener("pointerup", (e) => { if (e.pointerType !== "mouse") setTimeout(repos, 450); });
+  }
   window.addEventListener("resize", () => { const w = $("tr-bulles").clientWidth; if (!$("view-tendances").hidden && w && w !== trW) renderBulles(); });
   renderAgent();
   setTimeout(() => loadAgent(), 1800);
