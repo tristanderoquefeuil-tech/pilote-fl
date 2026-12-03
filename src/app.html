@@ -513,7 +513,7 @@
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.32</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.33</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -1905,10 +1905,17 @@
     const items = list.map((b, i) => ({ b, r: Math.max(24, Math.min(96, W / 3.2, k * base[i])) })).sort((x, y) => y.r - x.r);
     const { pos, h } = placer(items, W);
     box.style.height = h + "px";
+    const rMax = Math.max(...pos.map((p) => p.r)), rMin = Math.min(...pos.map((p) => p.r));
     box.innerHTML = pos.map((p, i) => {
       const b = p.it.b, fleche = b.sens === "hausse" ? "▲" : b.sens === "baisse" ? "▼" : "";
-      return `<button type="button" role="listitem" class="tr-b ${esc(b.type)} ${esc(b.sens)}${b.id === trSel ? " sel" : ""}" data-b="${esc(b.id)}" style="left:${(p.x - p.r).toFixed(1)}px;top:${(p.y - p.r).toFixed(1)}px;width:${(2 * p.r).toFixed(1)}px;height:${(2 * p.r).toFixed(1)}px;--i:${i};font-size:${Math.max(9, Math.min(17, p.r / 3.4, (1.55 * p.r) / (0.6 * Math.max(...b.sujet.split(/\s+/).map((m) => m.length))))).toFixed(1)}px" aria-label="${esc(b.sujet)} : ${esc(b.signal)}"><b>${esc(b.sujet)}</b><span class="tr-s">${esc(p.r > 38 ? trSens(b) : fleche)}</span></button>`;
+      return `<button type="button" role="listitem" class="tr-b ${esc(b.type)} ${esc(b.sens)}${b.id === trSel ? " sel" : ""}" data-b="${esc(b.id)}" style="left:${(p.x - p.r).toFixed(1)}px;top:${(p.y - p.r).toFixed(1)}px;width:${(2 * p.r).toFixed(1)}px;height:${(2 * p.r).toFixed(1)}px;--i:${i};--d:${(rMax > rMin ? (p.r - rMin) / (rMax - rMin) : 0.5).toFixed(2)};z-index:${pos.length - i};font-size:${Math.max(9, Math.min(17, p.r / 3.4, (1.55 * p.r) / (0.6 * Math.max(...b.sujet.split(/\s+/).map((m) => m.length))))).toFixed(1)}px" aria-label="${esc(b.sujet)} : ${esc(b.signal)}"><b>${esc(b.sujet)}</b><span class="tr-s">${esc(p.r > 38 ? trSens(b) : fleche)}</span></button>`;
     }).join("");
+    // Mot long (« champignon ») sur petit écran : on réduit le texte jusqu'à ce qu'il tienne dans la bulle
+    box.querySelectorAll(".tr-b").forEach((el) => {
+      const t = el.querySelector("b"), place = el.offsetWidth * 0.84;
+      let fs = parseFloat(el.style.fontSize);
+      while (place && t.scrollWidth > place && fs > 7.5) { fs -= 0.5; el.style.fontSize = fs + "px"; }
+    });
     if (!list.some((b) => b.id === trSel)) trSel = "";
     renderTrDetail();
   }
@@ -1941,6 +1948,24 @@
     renderBulles();
   }));
   let trW = 0;
+  // Relief : les bulles s'inclinent légèrement vers le doigt ou la souris (sauf si l'appareil demande moins d'animations)
+  {
+    const box = $("tr-bulles"); let raf = 0, nx = 0, ny = 0;
+    const appliquer = () => { raf = 0; box.style.setProperty("--mx", nx.toFixed(3)); box.style.setProperty("--my", ny.toFixed(3)); };
+    const viser = (e) => {
+      if (reduceMq.matches) return;
+      const r = box.getBoundingClientRect(); if (!r.width) return;
+      nx = Math.max(-1, Math.min(1, ((e.clientX - r.left) / r.width) * 2 - 1));
+      ny = Math.max(-1, Math.min(1, ((e.clientY - r.top) / r.height) * 2 - 1));
+      if (!raf) raf = requestAnimationFrame(appliquer);
+    };
+    const repos = () => { nx = 0; ny = 0; if (!raf) raf = requestAnimationFrame(appliquer); };
+    box.addEventListener("pointermove", viser, { passive: true });
+    box.addEventListener("pointerdown", viser, { passive: true });
+    box.addEventListener("pointerleave", repos);
+    box.addEventListener("pointercancel", repos);
+    box.addEventListener("pointerup", (e) => { if (e.pointerType !== "mouse") setTimeout(repos, 450); });
+  }
   window.addEventListener("resize", () => { const w = $("tr-bulles").clientWidth; if (!$("view-tendances").hidden && w && w !== trW) renderBulles(); });
   renderAgent();
   setTimeout(() => loadAgent(), 1800);
