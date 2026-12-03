@@ -2,7 +2,7 @@
 
 Boîte à outils du category manager fruits et légumes : analyse express des ventes, studio promo, atelier assortiment, atelier com, cours d'achat réels, simulateur de marge, saisonnalité et veille (Pilote IA, actualités, tendances).
 
-Sur téléphone, 5 onglets : Accueil, Promo, Assortiment, Prix, Veille (l'Analyse express s'ouvre par le bouton vert du haut). Affichage **Simple** par défaut (Paramètres › Affichage : **Expert** pour réafficher les outils avancés) et mise en route en 3 questions au premier lancement.
+Sur téléphone, 5 onglets : Accueil, Promo, Assortiment, Prix, Tendances ; les Actualités s'ouvrent par le bouton journal du haut et l'Analyse express par le bouton vert. Affichage **Simple** par défaut (Paramètres › Affichage : **Expert** pour réafficher les outils avancés) et mise en route en 3 questions au premier lancement.
 
 - **Site** : https://tristanderoquefeuil-tech.github.io/pilote-fl/
 - **Appli Android** : https://github.com/tristanderoquefeuil-tech/pilote-fl/releases/latest/download/PiloteFL.apk
@@ -29,7 +29,7 @@ Source : Commission européenne, [Agri-food Data Portal](https://agridata.ec.eur
 
 ## Pilote IA (gratuit)
 
-Chaque matin, le robot du matin (`robot.yml`), après avoir mis à jour les autres données, lit les actus, les cours, les prix et le calendrier des saisons, puis choisit les 3 à 6 actus qui comptent pour le rayon fruits et légumes, avec 3 actions pour la semaine et « ce qui monte » et les produits les plus cités sur les réseaux (Google Trends France, Bluesky, Mastodon ; YouTube en option). Le tout s'affiche dans l'onglet **Veille** (L'essentiel, Actualités, Tendances en bulles), avec un résumé et une idée de mise en avant rédigés par l'IA pour chaque sujet.
+Chaque matin, le robot du matin (`robot.yml`), après avoir mis à jour les autres données, lit les actus, les cours, les prix et le calendrier des saisons, puis choisit les 3 à 6 actus qui comptent pour le rayon fruits et légumes, avec 3 actions pour la semaine et « ce qui monte » et les produits les plus cités sur les réseaux (Google Trends France, Bluesky, Mastodon ; YouTube en option). L'essentiel s'affiche en haut de l'Accueil, sous la barre « Demande à Pilote », et les tendances dans l'onglet **Tendances** (bulles), avec un résumé et une idée de mise en avant rédigés par l'IA pour chaque sujet.
 
 - **Sans réglage** : sélection automatique par mots-clés, sans IA.
 - **Avec l'IA gratuite de Cloudflare** (Workers AI, 10 000 neurones par jour, jamais facturé sur le plan gratuit) : ajoutez dans GitHub › Settings › Secrets and variables › Actions les secrets `CF_ACCOUNT_ID` et `CF_API_TOKEN` (voir `worker/LISEZMOI.md`).
