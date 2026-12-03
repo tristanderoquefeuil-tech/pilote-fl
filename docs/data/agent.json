@@ -1,13 +1,37 @@
 {
- "maj": "2026-12-03T05:37:18.141Z",
+ "maj": "2026-12-03T13:52:17.342Z",
  "mois": "décembre",
  "mode": "regles",
  "essentiel": [
   {
-   "titre": "L'offre excédentaire et les coûts marquent la campagne des agrumes en Argentine",
+   "titre": "La saison de la pomme de terre chypriote démarre avec des prix à la production de 0,75 à 0,80 €/kg",
    "source": "FreshPlaza",
-   "lien": "https://www.freshplaza.fr/article/9896483/l-offre-excedentaire-et-les-couts-marquent-la-campagne-des-agrumes-en-argentine/",
-   "date": "2026-12-01T12:54:00.000Z",
+   "lien": "https://www.freshplaza.fr/article/9896880/la-saison-de-la-pomme-de-terre-chypriote-demarre-avec-des-prix-a-la-production-de-0-75-a-0-80-eur-kg/",
+   "date": "2026-12-03T12:52:00.000Z",
+   "theme": "Prix et cours",
+   "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
+  },
+  {
+   "titre": "Concombre grec : une production confrontée à la hausse des coûts et aux aléas climatiques",
+   "source": "FreshPlaza",
+   "lien": "https://www.freshplaza.fr/article/9897356/concombre-grec-une-production-confrontee-a-la-hausse-des-couts-et-aux-aleas-climatiques/",
+   "date": "2026-12-03T12:52:00.000Z",
+   "theme": "Prix et cours",
+   "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
+  },
+  {
+   "titre": "« Le produit est de bonne qualité : au marché de le mettre en valeur »",
+   "source": "FreshPlaza",
+   "lien": "https://www.freshplaza.fr/article/9897373/le-produit-est-de-bonne-qualite-au-marche-de-le-mettre-en-valeur/",
+   "date": "2026-12-03T12:52:00.000Z",
+   "theme": "Prix et cours",
+   "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
+  },
+  {
+   "titre": "« La pression sur les prix de la laitue est constante et ne tient pas compte de la hausse des coûts »",
+   "source": "FreshPlaza",
+   "lien": "https://www.freshplaza.fr/article/9898415/la-pression-sur-les-prix-de-la-laitue-est-constante-et-ne-tient-pas-compte-de-la-hausse-des-couts/",
+   "date": "2026-12-03T12:52:00.000Z",
    "theme": "Prix et cours",
    "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
   },
@@ -18,36 +42,12 @@
    "date": "2026-11-30T19:30:00.000Z",
    "theme": "Prix et cours",
    "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
-  },
-  {
-   "titre": "Russie : les importations de fruits frais progressent, les producteurs de pommes sous pression",
-   "source": "FreshPlaza",
-   "lien": "https://www.freshplaza.fr/article/9896890/russie-les-importations-de-fruits-frais-progressent-les-producteurs-de-pommes-sous-pression/",
-   "date": "2026-12-01T12:54:00.000Z",
-   "theme": "Prix et cours",
-   "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
-  },
-  {
-   "titre": "Asie centrale : l'essor de la production fruitière redessine les circuits d'exportation",
-   "source": "FreshPlaza",
-   "lien": "https://www.freshplaza.fr/article/9897294/asie-centrale-l-essor-de-la-production-fruitiere-redessine-les-circuits-d-exportation/",
-   "date": "2026-12-01T12:54:00.000Z",
-   "theme": "Météo et récoltes",
-   "pourquoi": "Météo ou récolte : les volumes et la qualité disponibles peuvent changer dans les semaines qui viennent."
-  },
-  {
-   "titre": "Hausse des prix des fruits et légumes: cela va continuer \"à court terme\", selon Dominique Schelcher, PDG de Coopérative U",
-   "source": "Orange Actualités",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPSWlTWjdRN0dWU25lWFBSYkltQy1nTGV3ZHFvV3V3N2tFbzBBTDBDLXZGV190WUpMTGd6ZDQtMlBUZjFVRWdMSG9mSXlBbE5RVEpGNUtzQllMUk5GRWdvWDV1c0tDaTJUODhaazZVZFVqUkdScVNER2xWRHBIQUlSZ1gxRFJLM1VsU2tHOFNfeUNSSHc0Q3NnQjBWQUxGZC1lMWhIaHRIN2pTT0hVaXU3ZDFsOFBaZ1c5QjNwMDdITG1WbS1IVWh5d25TNFB6Y0Q2cWl4SkFGaXFkS3k4bV9KRTc0V2hHSzZaMlZQVThpOERsVlRpNW00Sk9CWUJLVUpVeHVmMw?oc=5",
-   "date": "2026-12-01T20:40:09.000Z",
-   "theme": "Prix et cours",
-   "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
   }
  ],
  "actions": [
   {
-   "texte": "Vérifier en magasin les produits concernés par le rappel : « Ce fromage vendu chez Carrefour rappelé dans toute la France pour listeria ».",
-   "source": "20 Minutes"
+   "texte": "Vérifier en magasin les produits concernés par le rappel : « Carrefour, Intermarché, E.Leclerc, U : excès de pesticide dans le mélange pour salade La Croquante Daco Bello ».",
+   "source": "60 Millions de Consommateurs"
   },
   {
    "texte": "Profiter de l'intérêt pour « brocoli » (6 messages sur les réseaux cette semaine contre 0) : mise en avant ou idée recette en rayon.",
@@ -75,17 +75,24 @@
   },
   {
    "sujet": "raclette",
-   "signal": "17 messages cette semaine sur les réseaux (9 la semaine d'avant)",
+   "signal": "17 messages cette semaine sur les réseaux (10 la semaine d'avant)",
    "idee": "Implantation croisée « raclette » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "source": "Bluesky et Mastodon",
    "lien": "https://bsky.app/search?q=raclette"
   },
   {
-   "sujet": "poire",
-   "signal": "12 messages cette semaine sur les réseaux (6 la semaine d'avant)",
-   "idee": "Mettre « poire » en tête de rayon avec une idée recette : produit en pleine saison.",
+   "sujet": "tartiflette",
+   "signal": "5 messages cette semaine sur les réseaux (1 la semaine d'avant)",
+   "idee": "Implantation croisée « tartiflette » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=poire"
+   "lien": "https://bsky.app/search?q=tartiflette"
+  },
+  {
+   "sujet": "licenciement",
+   "signal": "recherche en hausse sur Google (2000+)",
+   "idee": "",
+   "source": "Google Trends",
+   "lien": "https://trends.google.fr/trending?geo=FR"
   }
  ],
  "reseaux": [
@@ -104,8 +111,8 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "Je cite votre fille qui pleurnichait : \"J'en ai marre de manger de la soupe\" Et après elle a fini son assiette, en me demandant l'autorisation de tout finir par",
-     "lien": "https://bsky.app/profile/estegilead.fr/post/3n3ptnaerls2i",
+     "texte": "J'hésite entre le cheveu dans la soupe et la couille dans le potage Notez qu'on peut aisément faire un doublé",
+     "lien": "https://bsky.app/profile/gloriapatapouf.eurosky.social/post/3n3r73kgc6s2b",
      "reseau": "Bluesky"
     }
    ]
@@ -114,9 +121,9 @@
    "terme": "salade",
    "type": "légume",
    "saison": false,
-   "semaine": 91,
-   "avant": 80,
-   "bluesky": 91,
+   "semaine": 81,
+   "avant": 89,
+   "bluesky": 81,
    "mastodon": 0,
    "exemples": [
     {
@@ -135,9 +142,9 @@
    "terme": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 39,
-   "avant": 37,
-   "bluesky": 39,
+   "semaine": 38,
+   "avant": 36,
+   "bluesky": 38,
    "mastodon": 0,
    "exemples": [
     {
@@ -156,9 +163,9 @@
    "terme": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 24,
-   "avant": 31,
-   "bluesky": 24,
+   "semaine": 23,
+   "avant": 29,
+   "bluesky": 23,
    "mastodon": 0,
    "exemples": [
     {
@@ -178,7 +185,7 @@
    "type": "recette",
    "saison": false,
    "semaine": 17,
-   "avant": 9,
+   "avant": 10,
    "bluesky": 17,
    "mastodon": 0,
    "exemples": [
@@ -198,9 +205,9 @@
    "terme": "compote",
    "type": "recette",
    "saison": false,
-   "semaine": 15,
-   "avant": 19,
-   "bluesky": 15,
+   "semaine": 16,
+   "avant": 18,
+   "bluesky": 16,
    "mastodon": 0,
    "exemples": [
     {
@@ -219,19 +226,19 @@
    "terme": "poire",
    "type": "fruit",
    "saison": true,
-   "semaine": 12,
-   "avant": 6,
-   "bluesky": 11,
-   "mastodon": 1,
+   "semaine": 10,
+   "avant": 9,
+   "bluesky": 10,
+   "mastodon": 0,
    "exemples": [
-    {
-     "texte": "Découvrez notre article : \"Dessert de Noël : pavlova, poires pochées et 3 autres idées pour changer de la bûche\" - Poires pochées au miel et aux épices, par La ",
-     "lien": "https://mastodon.social/@chefsimon/117681796566470287",
-     "reseau": "Mastodon"
-    },
     {
      "texte": "Un petit sandwich saumon avocat, tout seul... et la tarte poire chocolat bien sûr. #gayfr",
      "lien": "https://bsky.app/profile/barbapulpe.gayfr.social.ap.brid.gy/post/3n3opmzissn22",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "#UnJourUnePhoto #Photovember #Photography 30 - Pomme, poire... ou scoubidou.... Et surtout de la patience pour réaliser cette tarte!...😄",
+     "lien": "https://bsky.app/profile/manuidel.bsky.social/post/3n3k3btsums2v",
      "reseau": "Bluesky"
     }
    ]
@@ -300,27 +307,6 @@
    ]
   },
   {
-   "terme": "carotte",
-   "type": "légume",
-   "saison": false,
-   "semaine": 6,
-   "avant": 4,
-   "bluesky": 5,
-   "mastodon": 1,
-   "exemples": [
-    {
-     "texte": "Purée de carottes J'ai à nouveau ajouté un petit peu de curry. # purée # cuisine # carotte Voir la préparation complète",
-     "lien": "https://cuisine.social/dmathieu/p/325",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Le #froid arrive, il est temps de profiter des légumes d’hiver qui sont encore dans nos #potagers. Pour cela, rien de tel qu’un bon pot-au-feu. Nous vous donnon",
-     "lien": "https://bsky.app/profile/mamahele.bsky.social/post/3n3jk4wxv7k2q",
-     "reseau": "Bluesky"
-    }
-   ]
-  },
-  {
    "terme": "brocoli",
    "type": "légume",
    "saison": false,
@@ -340,10 +326,37 @@
      "reseau": "Bluesky"
     }
    ]
+  },
+  {
+   "terme": "framboise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 6,
+   "avant": 5,
+   "bluesky": 6,
+   "mastodon": 0,
+   "exemples": [
+    {
+     "texte": "Tu me considères traîtresse pour une chanson ?!? C'est contre tes valeurs Framboise, ressaisis toi sinon je t'envoie une tarte 🫵 (aux fruits des bois)",
+     "lien": "https://bsky.app/profile/lise-l.bsky.social/post/3n3idifqlks2o",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Framboise. Douceur & gourmandise 🍇 Légende : Veloutée, éclatante et irrésistible. Framboise joue sur une sensualité tout en nuances, entre fraîcheur et intensi",
+     "lien": "https://bsky.app/profile/alcove-curieuse.bsky.social/post/3n3hji2modc2s",
+     "reseau": "Bluesky"
+    }
+   ]
   }
  ],
  "sources": {
-  "trends": [],
+  "trends": [
+   {
+    "sujet": "licenciement",
+    "trafic": "2000+",
+    "actu": "Exclu d&apos;un repas de Noël puis licencié, il attaque son employeur en justice et obtient plus de 84 000 €"
+   }
+  ],
   "youtube": []
  },
  "bulles": [
@@ -376,8 +389,8 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "Je cite votre fille qui pleurnichait : \"J'en ai marre de manger de la soupe\" Et après elle a fini son assiette, en me demandant l'autorisation de tout finir par",
-     "lien": "https://bsky.app/profile/estegilead.fr/post/3n3ptnaerls2i",
+     "texte": "J'hésite entre le cheveu dans la soupe et la couille dans le potage Notez qu'on peut aisément faire un doublé",
+     "lien": "https://bsky.app/profile/gloriapatapouf.eurosky.social/post/3n3r73kgc6s2b",
      "reseau": "Bluesky"
     }
    ],
@@ -391,15 +404,15 @@
    "sujet": "salade",
    "type": "légume",
    "saison": false,
-   "semaine": 91,
-   "avant": 80,
-   "sens": "hausse",
-   "evolution": 14,
-   "force": 98,
+   "semaine": 81,
+   "avant": 89,
+   "sens": "stable",
+   "evolution": -9,
+   "force": 93,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 91,
+     "n": 81,
      "lien": "https://bsky.app/search?q=salade"
     }
    ],
@@ -415,8 +428,8 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "91 messages cette semaine sur les réseaux (80 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
+   "signal": "81 messages cette semaine sur les réseaux (89 la semaine d'avant)",
+   "resume": "On en parle autant que la semaine dernière.",
    "idee": "Rendre « salade » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
@@ -425,15 +438,15 @@
    "sujet": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 39,
-   "avant": 37,
+   "semaine": 38,
+   "avant": 36,
    "sens": "stable",
-   "evolution": 5,
+   "evolution": 6,
    "force": 64,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 39,
+     "n": 38,
      "lien": "https://bsky.app/search?q=pommes"
     }
    ],
@@ -449,7 +462,7 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "39 messages cette semaine sur les réseaux (37 la semaine d'avant)",
+   "signal": "38 messages cette semaine sur les réseaux (36 la semaine d'avant)",
    "resume": "On en parle autant que la semaine dernière.",
    "idee": "Mettre « pommes » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
@@ -459,15 +472,15 @@
    "sujet": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 24,
-   "avant": 31,
+   "semaine": 23,
+   "avant": 29,
    "sens": "baisse",
-   "evolution": -23,
-   "force": 51,
+   "evolution": -21,
+   "force": 49,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 24,
+     "n": 23,
      "lien": "https://bsky.app/search?q=cerise"
     }
    ],
@@ -483,7 +496,7 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "24 messages cette semaine sur les réseaux (31 la semaine d'avant)",
+   "signal": "23 messages cette semaine sur les réseaux (29 la semaine d'avant)",
    "resume": "On en parle moins que la semaine dernière.",
    "idee": "Rendre « cerise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
@@ -494,9 +507,9 @@
    "type": "recette",
    "saison": false,
    "semaine": 17,
-   "avant": 9,
+   "avant": 10,
    "sens": "hausse",
-   "evolution": 89,
+   "evolution": 70,
    "force": 43,
    "sources": [
     {
@@ -517,7 +530,7 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "17 messages cette semaine sur les réseaux (9 la semaine d'avant)",
+   "signal": "17 messages cette semaine sur les réseaux (10 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Implantation croisée « raclette » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
@@ -527,15 +540,15 @@
    "sujet": "compote",
    "type": "recette",
    "saison": false,
-   "semaine": 15,
-   "avant": 19,
+   "semaine": 16,
+   "avant": 18,
    "sens": "baisse",
-   "evolution": -21,
-   "force": 40,
+   "evolution": -11,
+   "force": 41,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 15,
+     "n": 16,
      "lien": "https://bsky.app/search?q=compote"
     }
    ],
@@ -551,7 +564,7 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "15 messages cette semaine sur les réseaux (19 la semaine d'avant)",
+   "signal": "16 messages cette semaine sur les réseaux (18 la semaine d'avant)",
    "resume": "On en parle moins que la semaine dernière.",
    "idee": "Implantation croisée « compote » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
@@ -561,36 +574,31 @@
    "sujet": "poire",
    "type": "fruit",
    "saison": true,
-   "semaine": 12,
-   "avant": 6,
+   "semaine": 10,
+   "avant": 9,
    "sens": "hausse",
-   "evolution": 100,
-   "force": 36,
+   "evolution": 11,
+   "force": 33,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 11,
+     "n": 10,
      "lien": "https://bsky.app/search?q=poire"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://mastodon.social/@chefsimon/117681796566470287"
     }
    ],
    "exemples": [
     {
-     "texte": "Découvrez notre article : \"Dessert de Noël : pavlova, poires pochées et 3 autres idées pour changer de la bûche\" - Poires pochées au miel et aux épices, par La ",
-     "lien": "https://mastodon.social/@chefsimon/117681796566470287",
-     "reseau": "Mastodon"
-    },
-    {
      "texte": "Un petit sandwich saumon avocat, tout seul... et la tarte poire chocolat bien sûr. #gayfr",
      "lien": "https://bsky.app/profile/barbapulpe.gayfr.social.ap.brid.gy/post/3n3opmzissn22",
      "reseau": "Bluesky"
+    },
+    {
+     "texte": "#UnJourUnePhoto #Photovember #Photography 30 - Pomme, poire... ou scoubidou.... Et surtout de la patience pour réaliser cette tarte!...😄",
+     "lien": "https://bsky.app/profile/manuidel.bsky.social/post/3n3k3btsums2v",
+     "reseau": "Bluesky"
     }
    ],
-   "signal": "12 messages cette semaine sur les réseaux (6 la semaine d'avant)",
+   "signal": "10 messages cette semaine sur les réseaux (9 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Mettre « poire » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
@@ -709,45 +717,6 @@
   },
   {
    "id": "B11",
-   "sujet": "carotte",
-   "type": "légume",
-   "saison": false,
-   "semaine": 6,
-   "avant": 4,
-   "sens": "hausse",
-   "evolution": 50,
-   "force": 25,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 5,
-     "lien": "https://bsky.app/search?q=carotte"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://cuisine.social/dmathieu/p/325"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Purée de carottes J'ai à nouveau ajouté un petit peu de curry. # purée # cuisine # carotte Voir la préparation complète",
-     "lien": "https://cuisine.social/dmathieu/p/325",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Le #froid arrive, il est temps de profiter des légumes d’hiver qui sont encore dans nos #potagers. Pour cela, rien de tel qu’un bon pot-au-feu. Nous vous donnon",
-     "lien": "https://bsky.app/profile/mamahele.bsky.social/post/3n3jk4wxv7k2q",
-     "reseau": "Bluesky"
-    }
-   ],
-   "signal": "6 messages cette semaine sur les réseaux (4 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « carotte » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B12",
    "sujet": "brocoli",
    "type": "légume",
    "saison": false,
@@ -786,14 +755,14 @@
    "ia": false
   },
   {
-   "id": "B13",
+   "id": "B12",
    "sujet": "framboise",
    "type": "fruit",
    "saison": false,
    "semaine": 6,
-   "avant": 6,
-   "sens": "stable",
-   "evolution": 0,
+   "avant": 5,
+   "sens": "hausse",
+   "evolution": 20,
    "force": 25,
    "sources": [
     {
@@ -814,13 +783,13 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "6 messages cette semaine sur les réseaux (6 la semaine d'avant)",
-   "resume": "On en parle autant que la semaine dernière.",
+   "signal": "6 messages cette semaine sur les réseaux (5 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Rendre « framboise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
-   "id": "B14",
+   "id": "B13",
    "sujet": "melon",
    "type": "fruit",
    "saison": false,
@@ -854,76 +823,149 @@
    "ia": false
   },
   {
-   "id": "B15",
-   "sujet": "patate douce",
-   "type": "légume",
-   "saison": false,
-   "semaine": 6,
-   "avant": 3,
-   "sens": "hausse",
-   "evolution": 100,
-   "force": 25,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 5,
-     "lien": "https://bsky.app/search?q=patate%20douce"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Gaufres à la patate douce Des gaufres sympa pour un repas salé. # vegetarien https:// cuisine.social/dmathieu/r/gauf res-a-la-patate-douce",
-     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "[lien] Wellington de patate douce, farce aux marrons, pommes et cranberries – Kilomètre-0 #winteriscoming #recipes #miam",
-     "lien": "https://bsky.app/profile/n.gotosocial.tourmentine.com.ap.brid.gy/post/3n3mplqaiznq2",
-     "reseau": "Bluesky"
-    }
-   ],
-   "signal": "6 messages cette semaine sur les réseaux (3 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « patate douce » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B16",
+   "id": "B14",
    "sujet": "gratin",
    "type": "recette",
    "saison": false,
    "semaine": 6,
-   "avant": 15,
+   "avant": 16,
    "sens": "baisse",
-   "evolution": -60,
+   "evolution": -62,
    "force": 25,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 5,
+     "n": 4,
      "lien": "https://bsky.app/search?q=gratin"
     },
     {
      "nom": "Mastodon",
-     "n": 1,
-     "lien": ""
+     "n": 2,
+     "lien": "https://mastodon.social/@chefsimon/117722267674596702"
     }
    ],
    "exemples": [
+    {
+     "texte": "Découvrez notre article : \"Gratin dauphinois : faut-il du fromage ? La réponse du Chef Simon et 4 autres gratins\" - Gratin dauphinois, par Chef Simon - Gratin d",
+     "lien": "https://mastodon.social/@chefsimon/117722267674596702",
+     "reseau": "Mastodon"
+    },
     {
      "texte": "Gratin de légumes colorés, croûte dorée au fromage de montagne #Lifestyle 📷 Gingagi/iStock via Getty Images",
      "lien": "https://bsky.app/profile/people-news-ch.bsky.social/post/3n3pdpzgsv22a",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "6 messages cette semaine sur les réseaux (15 la semaine d'avant)",
+   "signal": "6 messages cette semaine sur les réseaux (16 la semaine d'avant)",
    "resume": "On en parle moins que la semaine dernière.",
    "idee": "Implantation croisée « gratin » : regrouper les fruits et légumes de la recette avec une fiche recette.",
+   "ia": false
+  },
+  {
+   "id": "B15",
+   "sujet": "carotte",
+   "type": "légume",
+   "saison": false,
+   "semaine": 5,
+   "avant": 5,
+   "sens": "stable",
+   "evolution": 0,
+   "force": 23,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 4,
+     "lien": "https://bsky.app/search?q=carotte"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://cuisine.social/dmathieu/p/325"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Purée de carottes J'ai à nouveau ajouté un petit peu de curry. # purée # cuisine # carotte Voir la préparation complète",
+     "lien": "https://cuisine.social/dmathieu/p/325",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Le #froid arrive, il est temps de profiter des légumes d’hiver qui sont encore dans nos #potagers. Pour cela, rien de tel qu’un bon pot-au-feu. Nous vous donnon",
+     "lien": "https://bsky.app/profile/mamahele.bsky.social/post/3n3jk4wxv7k2q",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "5 messages cette semaine sur les réseaux (5 la semaine d'avant)",
+   "resume": "On en parle autant que la semaine dernière.",
+   "idee": "Rendre « carotte » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B16",
+   "sujet": "figue",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 5,
+   "avant": 2,
+   "sens": "hausse",
+   "evolution": 150,
+   "force": 23,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 4,
+     "lien": "https://bsky.app/search?q=figue"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://mastodon.social/@chefsimon/117693494656982090"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Découvrez notre article : \"5 pâtés en croûte incontournables pour votre table de réveillon\" - Pâté en croûte rustique, par La Pistacheraie - Pâté en croûte au c",
+     "lien": "https://mastodon.social/@chefsimon/117693494656982090",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Le seul vrai reproche tenait en une bizarrerie : trois circuits, dont l'Arc-en-ciel, ne font qu'un tour au lieu de trois. Le test en faisait une affaire d'État,",
+     "lien": "https://bsky.app/profile/krinein.com/post/3n3peecrft22v",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "5 messages cette semaine sur les réseaux (2 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « figue » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B17",
+   "sujet": "licenciement",
+   "type": "recherche",
+   "saison": false,
+   "semaine": null,
+   "avant": null,
+   "sens": "hausse",
+   "evolution": null,
+   "force": 80,
+   "sources": [
+    {
+     "nom": "Google Trends",
+     "n": "2000+",
+     "lien": "https://trends.google.fr/trending?geo=FR"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Exclu d&apos;un repas de Noël puis licencié, il attaque son employeur en justice et obtient plus de 84 000 €",
+     "lien": "",
+     "reseau": "Google Actualités"
+    }
+   ],
+   "signal": "recherche en hausse sur Google en France (2000+)",
+   "resume": "Ce sujet fait partie des recherches qui montent sur Google aujourd'hui en France.",
+   "idee": "Rendre « licenciement » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   }
  ]
