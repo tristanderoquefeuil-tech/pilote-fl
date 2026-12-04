@@ -64,6 +64,7 @@
               <p class="car-say" id="h-todo-say"></p>
               <div class="list" id="h-todo"></div>
               <div class="todo-next" id="h-ev"></div>
+              <button type="button" class="link car-tout" id="h-car-tout" aria-expanded="false" hidden></button>
             </div>
           </div>
           <div class="panel ia-panel" id="ia-home" hidden></div>
@@ -512,7 +513,7 @@
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.37</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.38</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -782,6 +783,12 @@
     if (box.__said === t) return;
     box.__said = t; box.classList.remove("parle"); void box.offsetWidth; box.classList.add("parle");
   }
+  $("h-car-tout").addEventListener("click", () => {
+    const c = $("h-car"), open = c.classList.toggle("ouvert"), b = $("h-car-tout");
+    b.setAttribute("aria-expanded", String(open));
+    const nX = c.querySelectorAll(".car-x").length;
+    b.textContent = open ? "Réduire" : nX ? `Voir tout (${nX} de plus)` : "Voir les prochains temps forts";
+  });
   function pico(nom, size = "") {
     const p = findProd(nom);
     if (p && (PICO_SVG[p.nom] || p.icon)) return `<span class="pico ${size}" aria-hidden="true">${svgOf(p)}</span>`;
@@ -1330,11 +1337,12 @@
         html: `<button type="button" class="list-row" data-go="reglages"><span class="pico sm txt" aria-hidden="true">SV</span><span class="grow">Sauvegarder mes données<small>${days === null ? "aucune sauvegarde pour l'instant" : `dernière sauvegarde il y a ${days} jours`} · ${nData} élément${nData > 1 ? "s gardés" : " gardé"} sur ce téléphone seulement</small></span><span class="st todo">À faire</span></button>` });
     }
     todo.sort((a, b) => (b.late - a.late) || (a.date - b.date));
-    $("h-todo").innerHTML = todo.slice(0, 8).map((t) => t.html).join("");
+    // Bulle courte : 3 choses à faire, le reste (et les temps forts suivants) derrière « Voir tout »
+    $("h-todo").innerHTML = todo.slice(0, 8).map((t, i) => (i < 3 ? t.html : t.html.replace('class="list-row"', 'class="list-row car-x"'))).join("");
     const nLate = todo.filter((t) => t.late).length;
-    $("h-todo-say").innerHTML = !todo.length ? "<b>Bonjour !</b> Rien d'urgent cette semaine. Profitez-en pour préparer les prochains temps forts."
-      : nLate ? `<b>Attention !</b> ${nLate} ${pl(nLate, "étape est", "étapes sont")} en retard. Voici ce que vous devez faire :`
-      : `<b>Bonjour !</b> Voici ce que vous devez faire cette semaine${todo.length > 1 ? ` (${todo.length} choses)` : ""} :`;
+    $("h-todo-say").innerHTML = !todo.length ? "<b>Bonjour !</b> Rien d'urgent cette semaine."
+      : nLate ? `<b>Attention !</b> ${nLate} ${pl(nLate, "étape", "étapes")} en retard :`
+      : `<b>Bonjour !</b> À faire cette semaine :`;
     replayCarotte($("h-car"));
 
     // Dernière analyse (gardée en mémoire le temps de la session, jamais enregistrée)
@@ -1368,6 +1376,11 @@
     // Temps forts : ceux qui ne sont pas déjà dans « À faire », en une ligne sous la liste
     const enListe = new Set(todo.map((t) => (t.html.match(/data-hev="(\d+)"/) || [])[1]).filter(Boolean));
     const suivants = UPCOMING.slice(0, 5).map((e, i) => ({ e, i })).filter(({ i }) => !enListe.has(String(i))).slice(0, 4);
+    {
+      const nX = Math.max(0, Math.min(8, todo.length) - 3), b = $("h-car-tout"), open = $("h-car").classList.contains("ouvert");
+      b.hidden = !nX && !suivants.length;
+      b.textContent = open ? "Réduire" : nX ? `Voir tout (${nX} de plus)` : "Voir les prochains temps forts";
+    }
     $("h-ev").innerHTML = suivants.length ? `<span class="sub-h">Ensuite</span><div class="chips">${suivants.map(({ e, i }) => `<button type="button" class="chip" data-hev="${i}" title="Préparer « ${esc(e.nom)} »">${esc(e.nom)} · ${e.date.getDate()} ${MOIS[e.date.getMonth()].toLowerCase()}</button>`).join("")}</div>` : "";
 
     // Blocs encore vides : regroupés dans « Pour commencer », chacun revient à sa place dès qu'il a du contenu
