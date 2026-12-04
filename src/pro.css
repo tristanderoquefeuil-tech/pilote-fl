@@ -1251,3 +1251,18 @@ body.mode-simple .x-expert:not(.force) { display: none !important; }
 .ia-ans .ph { margin-bottom: 0; }
 .ia-ans .ia-rep { margin-top: 10px; }
 @media (max-width: 900px) { .tb-search { width: 100%; max-width: none; } }
+
+/* ===== 3.38 : bulle de la carotte plus petite ===== */
+#h-car { margin-bottom: 12px; }
+#h-car .car-fig { width: 40px; height: 52px; margin-top: 0; }
+#h-car .car-bulle { padding: 8px 11px; border-radius: 14px; font-size: 0.88rem; }
+#h-car .car-bulle::before { top: 14px; width: 12px; height: 12px; left: -7px; }
+#h-car .car-bulle .list:not(:empty) { margin-top: 6px; gap: 4px; }
+#h-car .list-row { padding: 6px 8px; gap: 8px; min-height: 0; font-size: 0.86rem; }
+#h-car .list-row .pico { display: none; }
+#h-car .list-row small { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.74rem; }
+#h-car .list-row .grow { min-width: 0; }
+#h-car .list-row .st { font-size: 0.7rem; padding: 2px 7px; }
+#h-car:not(.ouvert) .car-x, #h-car:not(.ouvert) .todo-next { display: none; }
+#h-car .todo-next { margin-top: 8px; padding-top: 8px; }
+.car-tout { display: block; margin: 6px 0 0 auto; min-height: 0; padding: 2px 0; border: 0; background: none; box-shadow: none; color: var(--leaf); font-size: 0.8rem; font-weight: 600; cursor: pointer; }
