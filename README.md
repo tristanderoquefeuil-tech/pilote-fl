@@ -34,7 +34,13 @@ Chaque matin, le robot du matin (`robot.yml`), après avoir mis à jour les autr
 - **Sans réglage** : sélection automatique par mots-clés, sans IA.
 - **Avec l'IA gratuite de Cloudflare** (Workers AI, 10 000 neurones par jour, jamais facturé sur le plan gratuit) : ajoutez dans GitHub › Settings › Secrets and variables › Actions les secrets `CF_ACCOUNT_ID` et `CF_API_TOKEN` (voir `worker/LISEZMOI.md`).
 - **Questions à Pilote IA** (dans la barre du haut, la même que la recherche de produit) : relais Cloudflare gratuit à installer une fois (`worker/LISEZMOI.md`) ; son adresse se colle dans l'appli (bouton Brancher ou Paramètres), sans nouvelle version.
-- **YouTube (option)** : secret `YT_API_KEY` (clé gratuite Google Cloud, « YouTube Data API v3 »).
+- **YouTube (option, gratuit)** : vidéos et Shorts recettes publiés cette semaine en France, produit par produit (nombre de vidéos et de vues), ajoutés aux bulles de l'onglet Tendances. Clé gratuite, sans carte bancaire :
+  1. Sur [console.cloud.google.com](https://console.cloud.google.com), créez un projet (par ex. « pilote-fl »).
+  2. Menu « API et services › Bibliothèque » : cherchez **YouTube Data API v3** et cliquez sur **Activer**.
+  3. « API et services › Identifiants › Créer des identifiants › Clé API ». Copiez la clé (vous pouvez la restreindre à YouTube Data API v3).
+  4. Sur GitHub : dépôt › **Settings › Secrets and variables › Actions › New repository secret**, nom `YT_API_KEY`, valeur : la clé.
+  5. Onglet **Actions › Robot du matin › Run workflow** (tournée complète) pour un premier essai. Le robot fait au plus 45 recherches par jour, sous le quota gratuit de 10 000 unités.
+- **Pinterest (option, gratuit, sur validation)** : recherches alimentaires qui montent en France, en bulles grises et dans le détail des produits. Il faut un compte Pinterest professionnel (gratuit) et une application déclarée sur [developers.pinterest.com](https://developers.pinterest.com) (« My apps › Connect app »), validée par Pinterest ; l'accès aux tendances peut être réservé à certains partenaires. Une fois l'application acceptée, générez un jeton d'accès (droit `user_accounts:read`) et ajoutez-le en secret `PINTEREST_TOKEN` (il expire au bout de 30 jours). Pour qu'il se renouvelle seul, ajoutez plutôt `PINTEREST_APP_ID`, `PINTEREST_APP_SECRET` et `PINTEREST_REFRESH_TOKEN`. Si Pinterest refuse, le robot continue sans.
 
 Règles : aucun chiffre absent des données (les phrases de l'IA qui en citent un autre sont écartées), chaque point cite sa source, et si l'IA échoue le résumé précédent est gardé. GitHub Models, prévu au départ, a été arrêté par GitHub le 30 juillet 2026.
 

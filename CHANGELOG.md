@@ -4,6 +4,12 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.39 — 4 décembre 2026
+
+- **Tendances : YouTube par produit.** Avec la clé gratuite `YT_API_KEY`, le robot du matin compte, pour chaque produit suivi, les vidéos et Shorts recettes publiés cette semaine en France et leurs vues. Elles s'ajoutent aux messages Bluesky et Mastodon dans la taille des bulles ; le détail d'une bulle montre la vidéo la plus vue et le lien vers les vidéos de la semaine. Au plus 45 recherches par jour, sous le quota gratuit.
+- **Tendances : Pinterest (prêt à brancher).** Avec un jeton Pinterest (application validée par Pinterest), les recherches alimentaires qui montent en France apparaissent en bulles et dans le détail des produits concernés. Sans jeton, ou si Pinterest refuse, rien ne change.
+- Les mentions indiquent les réseaux réellement lus ce matin ; « messages » devient « publications ». Guide pas à pas des clés dans le README.
+
 ## 3.38 — 4 décembre 2026
 
 - **Bulle de la carotte plus petite** sur l'Accueil : phrase plus courte, lignes plus compactes, 3 choses à faire au maximum ; le reste et les prochains temps forts s'ouvrent avec « Voir tout » (puis « Réduire »).

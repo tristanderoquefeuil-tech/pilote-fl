@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "3.38",
+  "versionCode": 50,
+  "versionName": "3.39",
   "apk": "https://github.com/tristanderoquefeuil-tech/pilote-fl/releases/latest/download/PiloteFL.apk",
-  "notes": "La bulle de la carotte sur l'Accueil est plus petite : 3 choses à faire, le reste derrière « Voir tout »."
+  "notes": "Tendances : vidéos et Shorts recettes YouTube de la semaine par produit, et recherches qui montent sur Pinterest (dès que les clés gratuites sont ajoutées)."
 }
