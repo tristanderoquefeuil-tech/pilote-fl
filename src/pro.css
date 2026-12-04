@@ -1242,3 +1242,12 @@ body.mode-simple .x-expert:not(.force) { display: none !important; }
   .car-bulle .list-row { padding: 8px 9px; gap: 8px; }
   .car-bulle .chips { gap: 6px; }
 }
+
+/* ===== 3.37 : une seule barre (produit ou question à Pilote IA) ===== */
+.tb-search { width: 360px; max-width: 40vw; }
+.gs-ia .ia-badge { flex: none; }
+.gs-ia b { color: var(--leaf); }
+.ia-ans { margin-bottom: 14px; }
+.ia-ans .ph { margin-bottom: 0; }
+.ia-ans .ia-rep { margin-top: 10px; }
+@media (max-width: 900px) { .tb-search { width: 100%; max-width: none; } }

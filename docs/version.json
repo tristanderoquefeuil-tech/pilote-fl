@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "3.36",
+  "versionCode": 48,
+  "versionName": "3.37",
   "apk": "https://github.com/tristanderoquefeuil-tech/pilote-fl/releases/latest/download/PiloteFL.apk",
-  "notes": "Recherche rapide de produit, prompt pour créer une belle affiche, la carotte qui vous dit quoi faire sur l'Accueil et ses remarques dans En bref, bulles Tendances corrigées."
+  "notes": "Une seule barre en haut : elle trouve un produit ou pose votre question à Pilote IA."
 }

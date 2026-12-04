@@ -4,6 +4,11 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.37 — 4 décembre 2026
+
+- **Une seule barre en haut.** La barre « Rechercher un produit ou demander à Pilote… » fait les deux : en tapant, elle propose les produits (comme avant) et « Demander à Pilote IA ». Cette proposition passe en premier quand la saisie ressemble à une question (point d'interrogation, mot comme « que », « comment », « pourquoi », ou phrase de plusieurs mots). Entrée ou un appui envoie la question ; la réponse s'affiche en haut de l'Accueil, avec un bouton Fermer.
+- La barre « Demande à Pilote » de l'Accueil est retirée, sans rien perdre : limite de 10 questions par jour, mention IA, guide pour brancher le relais Cloudflare gratuit et réglage de son adresse dans les Paramètres.
+
 ## 3.36 — 3 décembre 2026
 
 - **Recherche rapide.** La loupe du haut propose les produits dès les premières lettres (accents, pluriels et fautes de frappe tolérés), avec leur saison et leur cours ; un appui ouvre la fiche. La fiche montre désormais aussi les **promos** du produit : vos opérations qui le contiennent (dates, prix promo, état) et les temps forts où on l'attend, chacun ouvrant le Studio promo.

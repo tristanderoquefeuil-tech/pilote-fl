@@ -29,11 +29,11 @@ Source : Commission européenne, [Agri-food Data Portal](https://agridata.ec.eur
 
 ## Pilote IA (gratuit)
 
-Chaque matin, le robot du matin (`robot.yml`), après avoir mis à jour les autres données, lit les actus, les cours, les prix et le calendrier des saisons, puis choisit les 3 à 6 actus qui comptent pour le rayon fruits et légumes, avec 3 actions pour la semaine et « ce qui monte » et les produits les plus cités sur les réseaux (Google Trends France, Bluesky, Mastodon ; YouTube en option). L'essentiel s'affiche en haut de l'Accueil, sous la barre « Demande à Pilote », et les tendances dans l'onglet **Tendances** (bulles), avec un résumé et une idée de mise en avant rédigés par l'IA pour chaque sujet.
+Chaque matin, le robot du matin (`robot.yml`), après avoir mis à jour les autres données, lit les actus, les cours, les prix et le calendrier des saisons, puis choisit les 3 à 6 actus qui comptent pour le rayon fruits et légumes, avec 3 actions pour la semaine et « ce qui monte » et les produits les plus cités sur les réseaux (Google Trends France, Bluesky, Mastodon ; YouTube en option). L'essentiel s'affiche sur l'Accueil (les questions se posent dans la barre du haut), et les tendances dans l'onglet **Tendances** (bulles), avec un résumé et une idée de mise en avant rédigés par l'IA pour chaque sujet.
 
 - **Sans réglage** : sélection automatique par mots-clés, sans IA.
 - **Avec l'IA gratuite de Cloudflare** (Workers AI, 10 000 neurones par jour, jamais facturé sur le plan gratuit) : ajoutez dans GitHub › Settings › Secrets and variables › Actions les secrets `CF_ACCOUNT_ID` et `CF_API_TOKEN` (voir `worker/LISEZMOI.md`).
-- **Questions à Pilote IA** (barre « Demande à Pilote ») : relais Cloudflare gratuit à installer une fois (`worker/LISEZMOI.md`) ; son adresse se colle dans l'appli (barre ou Paramètres), sans nouvelle version.
+- **Questions à Pilote IA** (dans la barre du haut, la même que la recherche de produit) : relais Cloudflare gratuit à installer une fois (`worker/LISEZMOI.md`) ; son adresse se colle dans l'appli (bouton Brancher ou Paramètres), sans nouvelle version.
 - **YouTube (option)** : secret `YT_API_KEY` (clé gratuite Google Cloud, « YouTube Data API v3 »).
 
 Règles : aucun chiffre absent des données (les phrases de l'IA qui en citent un autre sont écartées), chaque point cite sa source, et si l'IA échoue le résumé précédent est gardé. GitHub Models, prévu au départ, a été arrêté par GitHub le 30 juillet 2026.
