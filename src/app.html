@@ -42,7 +42,7 @@
       <span class="logo-mark" aria-hidden="true"></span>
       <div class="tb-title"><h1 id="tb-title">Tableau de bord</h1><span id="tb-sub"></span></div>
       <span class="net-pill" id="net-pill" role="status" hidden title="Les cours et les mises à jour reprendront au retour du réseau"><i aria-hidden="true"></i>Hors ligne</span>
-      <label class="tb-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gsearch" type="search" list="produits-list" placeholder="Rechercher un produit" aria-label="Rechercher un produit" autocomplete="off"></label>
+      <label class="tb-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gsearch" type="search" placeholder="Rechercher un produit (ex. : fraise)" aria-label="Rechercher un produit" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="gs-sug" aria-autocomplete="list"><div class="gs-sug" id="gs-sug" role="listbox" aria-label="Produits trouvés" hidden></div></label>
       <button type="button" class="primary tb-cta" data-go="analyse" aria-label="Analyser un export de ventes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span class="lbl">Analyser un export</span></button>
       <a href="#reglages" class="tb-icon" data-view="reglages" aria-label="Paramètres et guide" title="Paramètres et guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a>
     </header>
@@ -51,6 +51,15 @@
       <!-- ============ TABLEAU DE BORD ============ -->
       <section id="view-accueil" class="view">
         <div class="page">
+          <!-- La carotte : ce qu'il y a à faire, dans sa bulle -->
+          <div class="carotte" id="h-car">
+            <div class="car-fig" data-car></div>
+            <div class="car-bulle">
+              <p class="car-say" id="h-todo-say"></p>
+              <div class="list" id="h-todo"></div>
+              <div class="todo-next" id="h-ev"></div>
+            </div>
+          </div>
           <!-- Barre « Demande à Pilote », puis l'essentiel de Pilote IA -->
           <form class="pilote-bar" id="ia-ask" autocomplete="off">
             <div class="pb-row">
@@ -66,11 +75,6 @@
           <div class="mk-hits" id="h-px"></div>
           <div class="kpis h-key" id="h-kpis" aria-label="Chiffres clés"></div>
           <div class="dash">
-            <div class="panel span-8">
-              <div class="ph"><h3>À faire</h3><span class="note" id="h-todo-note"></span><button type="button" class="link" data-go="promo">Studio promo</button></div>
-              <div class="list" id="h-todo"></div>
-              <div class="todo-next" id="h-ev"></div>
-            </div>
             <div class="panel span-8 x-expert" id="p-start" hidden>
               <div class="ph"><h3>Pour commencer</h3><span class="note">chaque bloc apparaît dès qu'il a du contenu</span></div>
               <div class="list" id="h-start"></div>
@@ -360,7 +364,7 @@
           <div class="toolbar">
             <div class="seg" role="group" aria-label="Type de communication" id="com-mode">
               <button type="button" data-cm="mail" aria-pressed="true">Mail hebdo</button>
-              <button type="button" data-cm="affiche" aria-pressed="false">Affiches promo</button>
+              <button type="button" data-cm="affiche" aria-pressed="false">Prompt d'affiche</button>
             </div>
           </div>
 
@@ -399,9 +403,9 @@
               </div>
             </form>
             <div class="panel">
-              <div class="ph"><h3>Aperçu</h3><button type="button" class="push primary" id="af-save">Télécharger l'image</button></div>
-              <div class="poster-wrap"><canvas id="af-canvas" role="img" aria-label="Aperçu de l'affiche"></canvas></div>
-              <p class="note" id="af-msg" role="status"></p>
+              <div class="ph"><h3>Prompt pour créer l'affiche</h3><button type="button" class="push primary" id="af-copy">Copier le prompt</button></div>
+              <p class="note" style="margin:0 0 10px">Collez ce texte dans un générateur d'images gratuit (ChatGPT, Gemini, Microsoft Copilot…) : il dessine l'affiche. Vérifiez le prix et l'orthographe sur l'image avant de l'imprimer.</p>
+              <pre class="af-prompt" id="af-prompt"></pre>
             </div>
           </div>
         </div>
@@ -502,7 +506,7 @@
                 <details><summary>Analyse express</summary><p><b>Résultats de ventes :</b> déposez un export Excel ou CSV (ou collez des cellules). Les colonnes sont reconnues automatiquement ; corrigez-les si besoin dans « Colonnes détectées ». Vous obtenez les indicateurs, une synthèse rédigée à copier, l'effet volume et l'effet prix, les contributions, le détail par famille et par produit, avec la saison de chaque produit.</p><p><b>Bilan d'opération :</b> saisissez les prix normal et promo, les prix d'achat et les volumes vendus. Vous obtenez la hausse des ventes, la marge gagnée ou perdue, le point mort et une préconisation.</p><p><b>Astuce :</b> l'analyse reste en mémoire pendant la session ; elle alimente le tableau de bord, la matrice d'assortiment, le mail hebdo et les fiches RDV.</p></details>
                 <details><summary>Studio promo</summary><p>Créez une opération (catalogue, temps fort ou promotion magasin) avec sa date de lancement : le rétroplanning se calcule à rebours avec les dates et les responsables. Cochez les étapes faites ; les retards apparaissent en rouge. Dans « Produits et kit magasin », ajoutez les produits, ajustez les prix : la remise et la marge promo se calculent, et le kit magasin se rédige tout seul.</p><p><b>Astuce :</b> « Copier pour Excel » colle le rétroplanning directement dans un tableur.</p></details>
                 <details><summary>Atelier assortiment</summary><p><b>Matrice :</b> à partir de l'analyse en cours, chaque produit est classé A, B ou C et placé dans un quadrant (piliers, générateurs de trafic, pépites, à questionner) avec une préconisation qui tient compte de la saison.</p><p><b>RDV fournisseur :</b> indiquez le fournisseur, les produits et vos objectifs ; la fiche de préparation (saison, ventes, prix d'achat maximum, questions) se rédige toute seule. Remplissez le compte rendu après le rendez-vous.</p><p><b>Veille prix :</b> saisissez les prix relevés chez les concurrents. L'indice par enseigne compare leurs prix aux vôtres (base 100).</p></details>
-                <details><summary>Atelier com</summary><p><b>Mail hebdo :</b> « Remplir automatiquement » reprend votre analyse, la saisonnalité, vos opérations et vos points d'attention. Modifiez librement, puis « Copier le mail » : la mise en forme est conservée dans Outlook ou Gmail.</p><p><b>Affiches :</b> choisissez un produit (ou partez d'une opération), un format et un style, puis téléchargez l'image.</p></details>
+                <details><summary>Atelier com</summary><p><b>Mail hebdo :</b> « Remplir automatiquement » reprend votre analyse, la saisonnalité, vos opérations et vos points d'attention. Modifiez librement, puis « Copier le mail » : la mise en forme est conservée dans Outlook ou Gmail.</p><p><b>Prompt d'affiche :</b> choisissez un produit (ou partez d'une opération), un format et un style. L'appli rédige un prompt à copier dans un générateur d'images gratuit (ChatGPT, Gemini, Copilot…), qui crée une belle affiche.</p></details>
                 <details><summary>Cours d'achat, marge et saisonnalité</summary><p><b>Cours d'achat :</b> 12 produits (tomate, pomme, poire, clémentine, chou-fleur, concombre, raisin, kiwi, aubergine, melon, pêche, abricot) affichent les <b>cours réels</b> publiés chaque semaine par la Commission européenne : prix moyen départ station en France, en € HT/kg, hors transport. Dans l'appli Android, « Actualiser les cours » récupère les derniers chiffres (mise à jour automatique toutes les 12 heures). Pour les autres produits, saisissez ou importez vos propres prix d'achat. Créez des alertes de prix pour être prévenu.</p><p><b>Prix de vente :</b> prix moyens réels au détail en France, mis à jour chaque jour : INSEE (prix moyens mensuels en métropole) quand la série existe, sinon médiane des relevés en magasin d'Open Prices (Open Food Facts, hors bio). Sans prix public, saisissez le vôtre.</p><p><b>Simulateur de marge :</b> mesurez l'effet de la freinte et de la démarque sur la marge réelle, et obtenez le prix de vente conseillé. Freinte et démarque : vos taux, à indiquer dans les Préférences.</p><p><b>Saisonnalité :</b> calendrier de 37 fruits et légumes, mois par mois, avec les origines d'import.</p></details>
                 <details><summary>Confidentialité et données</summary><p>Les fichiers de ventes sont analysés sur votre appareil et ne sont ni enregistrés ni envoyés. Les opérations, rendez-vous et relevés sont enregistrés en ligne (version claude.ai, privée par défaut) ou sur le téléphone (appli Android). Demandez l'accord de votre tuteur avant d'y saisir des informations confidentielles de l'entreprise.</p><p>Dans l'appli Android, pensez à sauvegarder régulièrement vos données (ci-dessus) : elles sont supprimées si l'application est désinstallée.</p></details>
                 <details><summary>Installer sur un téléphone</summary><p><b>Android :</b> transférez le fichier PiloteFL.apk sur le téléphone, ouvrez-le, autorisez l'installation depuis cette source puis touchez « Installer ». Pour une nouvelle version, installez le nouveau fichier par-dessus : vos données sont conservées.</p><p><b>iPhone :</b> ouvrez la version en ligne dans Safari, touchez Partager puis « Sur l'écran d'accueil ».</p></details>
@@ -512,7 +516,7 @@
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.35</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.36</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -772,6 +776,16 @@
   })();
   const savePrefs = () => local.set("pfl-prefs", JSON.stringify(PREFS));
 
+  // Mascotte : la carotte qui parle (dessin vectoriel, sans image externe)
+  const CAR_SVG = `<svg viewBox="0 0 64 84" aria-hidden="true"><g class="car-feuilles" fill="#4f9d3a"><path d="M31 21C25 9 17 6 12 9c6 2 11 6 16 13z"/><path d="M32 20c-1-12 3-18 8-17-3 5-4 10-5 17z" fill="#62b14a"/><path d="M34 22c6-10 15-11 19-8-6 1-11 4-16 9z"/></g><path class="car-corps" d="M17 27c6-8 24-8 30 0 4 6 2 13-1 20L35 77c-1.6 4-4.4 4-6 0L18 47c-3-7-5-14-1-20z" fill="#f28c3a"/><path d="M17 27c6-8 24-8 30 0 1 2 2 4 2 6-7-6-24-7-33 1 0-2 0-5 1-7z" fill="#f7a65c" opacity=".7"/><g stroke="#d9702a" stroke-width="2" stroke-linecap="round" fill="none"><path d="M21 50h5M38 56h4M27 64h4"/></g><g class="car-yeux"><circle cx="26" cy="34" r="3" fill="#2b1d12"/><circle cx="38" cy="34" r="3" fill="#2b1d12"/><circle cx="27" cy="33" r="1" fill="#fff"/><circle cx="39" cy="33" r="1" fill="#fff"/></g><circle cx="21.5" cy="40" r="2.6" fill="#ff7b7b" opacity=".45"/><circle cx="42.5" cy="40" r="2.6" fill="#ff7b7b" opacity=".45"/><ellipse class="car-bouche" cx="32" cy="41.5" rx="3.6" ry="2.4" fill="#7a2e12"/></svg>`;
+  document.querySelectorAll("[data-car]").forEach((el) => { el.innerHTML = CAR_SVG; });
+  // La carotte « parle » quand son message change
+  function replayCarotte(box) {
+    if (!box) return;
+    const t = box.textContent;
+    if (box.__said === t) return;
+    box.__said = t; box.classList.remove("parle"); void box.offsetWidth; box.classList.add("parle");
+  }
   function pico(nom, size = "") {
     const p = findProd(nom);
     if (p && (PICO_SVG[p.nom] || p.icon)) return `<span class="pico ${size}" aria-hidden="true">${svgOf(p)}</span>`;
@@ -810,7 +824,7 @@
     accueil: ["Tableau de bord", `${DATE_LONG.charAt(0).toUpperCase() + DATE_LONG.slice(1)} · semaine ${isoWeek(today).split("-S")[1]}`],
     analyse: ["Analyse express", "Déposez un export de ventes : synthèse et préconisations en quelques secondes"],
     promo: ["Studio promo", "Rétroplannings, temps forts et kits magasin"],
-    com: ["Atelier com", "Mail hebdo et affiches promo, prêts à envoyer"],
+    com: ["Atelier com", "Mail hebdo et prompts d'affiche, prêts à envoyer"],
     assort: ["Atelier assortiment", "Matrice d'assortiment, rendez-vous fournisseurs et veille prix"],
     marche: ["Cours d'achat", "Vos prix d'achat, tendances et alertes de prix"],
     news: ["Actualités", "Fruits et légumes et grande distribution"],
@@ -1320,8 +1334,12 @@
         html: `<button type="button" class="list-row" data-go="reglages"><span class="pico sm txt" aria-hidden="true">SV</span><span class="grow">Sauvegarder mes données<small>${days === null ? "aucune sauvegarde pour l'instant" : `dernière sauvegarde il y a ${days} jours`} · ${nData} élément${nData > 1 ? "s gardés" : " gardé"} sur ce téléphone seulement</small></span><span class="st todo">À faire</span></button>` });
     }
     todo.sort((a, b) => (b.late - a.late) || (a.date - b.date));
-    $("h-todo").innerHTML = todo.slice(0, 8).map((t) => t.html).join("") || `<p class="note" style="margin:0">Rien d'urgent cette semaine.</p>`;
-    $("h-todo-note").textContent = todo.length ? `${todo.length} élément${todo.length > 1 ? "s" : ""}` : "";
+    $("h-todo").innerHTML = todo.slice(0, 8).map((t) => t.html).join("");
+    const nLate = todo.filter((t) => t.late).length;
+    $("h-todo-say").innerHTML = !todo.length ? "<b>Bonjour !</b> Rien d'urgent cette semaine. Profitez-en pour préparer les prochains temps forts."
+      : nLate ? `<b>Attention !</b> ${nLate} ${pl(nLate, "étape est", "étapes sont")} en retard. Voici ce que vous devez faire :`
+      : `<b>Bonjour !</b> Voici ce que vous devez faire cette semaine${todo.length > 1 ? ` (${todo.length} choses)` : ""} :`;
+    replayCarotte($("h-car"));
 
     // Dernière analyse (gardée en mémoire le temps de la session, jamais enregistrée)
     if (R && R.P.length) {
@@ -1495,6 +1513,22 @@
       const srcLab = sr.src === "ue" ? "cours réel, prix moyen départ station France (Commission européenne)" : "vos prix d'achat";
       html += `<section><h3>Cours d'achat</h3><div class="mini-kpis"><div><b>${f2(lastOf(sd))} €</b><span>€ HT/kg · semaine ${lp.sem.split("-S")[1]}</span></div><div><b class="${ch > 0 ? "neg" : "pos"}">${sgn(ch)} %</b><span>sur une semaine</span></div><div><b>${f2(maOf(sd))} €</b><span>moyenne 8 semaines</span></div></div><p class="note" style="margin:0">Source : ${srcLab}.</p></section>`;
     }
+    // Promos du produit : vos opérations qui le contiennent, puis les temps forts où il est attendu
+    {
+      const k = normH(nom);
+      const mesOps = PROMOS.items.filter((op) => (op.produits || []).some((l) => normH(l.nom) === k))
+        .map((op) => ({ op, ...opDates(op) })).sort((a, b) => b.s - a.s).slice(0, 4);
+      const tf = UPCOMING.map((e, i) => ({ e, i })).filter(({ e }) => (e.produits || []).some((x) => normH(x) === k)).slice(0, 3);
+      const opRow = ({ op, s: d0, e: d1 }) => {
+        const l = op.produits.find((x) => normH(x.nom) === k), pp = toNum(l && l.pp), dd = daysUntil(d0), fin = daysUntil(d1);
+        const st = fin < 0 ? ["done", "Terminée"] : dd <= 0 ? ["week", "En cours"] : ["todo", "J-" + dd];
+        return `<button type="button" class="list-row" data-ficheop="${esc(op.id)}"><span class="pico sm txt" aria-hidden="true">PR</span><span class="grow">${esc(op.nom)}<small>${dayShort(d0)} → ${dayShort(d1)}${isFinite(pp) ? ` · ${f2(pp)} € en promo` : ""}</small></span><span class="st ${st[0]}">${st[1]}</span></button>`;
+      };
+      html += `<section><h3>Promos</h3>` +
+        (mesOps.length ? `<div class="list">${mesOps.map(opRow).join("")}</div>` : `<p class="note" style="margin:0">Aucune opération avec ce produit pour l'instant.</p>`) +
+        (tf.length ? `<p class="note" style="margin:8px 0 4px">Temps forts où on l'attend :</p><div class="chips">${tf.map(({ e, i }) => `<button type="button" class="chip" data-fichehev="${i}">${esc(e.nom)} · ${e.date.getDate()} ${MOIS[e.date.getMonth()].toLowerCase()}</button>`).join("")}</div>` : "") +
+        `</section>`;
+    }
     // Chiffres du produit dans la dernière analyse de ventes (si un fichier a été déposé)
     const R = AN.res, an = R ? R.P.filter((x) => (x.ref && p && x.ref.nom === p.nom) || normH(x.nom) === normH(nom)) : [];
     if (an.length) {
@@ -1523,7 +1557,11 @@
     const mkg = e.target.closest("[data-mkgo]");
     if (mkg) { const n = mkg.dataset.mkgo; closeFiche(); showMarket(n); return; }
     const add = e.target.closest("[data-addfor]");
-    if (add) { const n = add.dataset.addfor; closeFiche(); go("promo"); openPromoDrawer({ produits: [n] }); }
+    if (add) { const n = add.dataset.addfor; closeFiche(); go("promo"); openPromoDrawer({ produits: [n] }); return; }
+    const fo = e.target.closest("[data-ficheop]");
+    if (fo) { closeFiche(); PR.sel = fo.dataset.ficheop; PR.delArmed = false; local.set("pfl-promo-sel", PR.sel); go("promo"); renderPromo(); return; }
+    const fh = e.target.closest("[data-fichehev]");
+    if (fh) { const x = UPCOMING[+fh.dataset.fichehev]; closeFiche(); go("promo"); openPromoDrawer({ nom: `${x.nom} ${x.date.getFullYear()}`, type: "tempsfort", debut: ymd(addDays(x.date, -6)), duree: 7, produits: x.produits }); }
   });
   // Téléphone, premier lancement : la barre du bas glisse un peu puis revient, pour montrer qu'elle défile (une seule fois)
   setTimeout(() => {
@@ -1577,24 +1615,42 @@
     else if (!$("fiche").hidden) closeFiche();
     else if (!$("pr-drawer").hidden) closePromoDrawer();
   });
-  // Recherche globale : ouvre la fiche du produit choisi
-  function searchGo() {
-    const p = findProd($("gsearch").value);
-    if (p) { $("gsearch").value = ""; $("gsearch").blur(); openFiche(p.nom); }
+  // Recherche rapide : suggestions dès la première lettre (accents, pluriels et fautes de frappe tolérés), puis la fiche du produit
+  const gsKey = (x) => normH(x).replace(/[^a-z0-9]+/g, " ").trim().split(" ").map((w) => (w.length > 3 ? w.replace(/[sx]$/, "") : w)).join(" ");
+  const GS = { list: [], cur: -1 };
+  function gsMatches(q) {
+    const k = gsKey(q);
+    if (!k) return [];
+    const sc = (p) => { const n = gsKey(p.nom); return n === k ? 0 : n.startsWith(k) ? 1 : n.split(" ").some((w) => w.startsWith(k)) ? 2 : n.includes(k) ? 3 : 9; };
+    return PRODUITS.map((p) => ({ p, s: sc(p) })).filter((x) => x.s < 9).sort((a, b) => a.s - b.s || a.p.nom.localeCompare(b.p.nom, "fr")).slice(0, 6).map((x) => x.p);
   }
-  $("gsearch").addEventListener("change", searchGo);
+  function gsRender() {
+    const box = $("gs-sug"), q = $("gsearch").value;
+    GS.list = gsMatches(q);
+    if (GS.cur >= GS.list.length) GS.cur = GS.list.length - 1;
+    if (!q.trim()) { box.hidden = true; $("gsearch").setAttribute("aria-expanded", "false"); return; }
+    box.innerHTML = GS.list.length ? GS.list.map((p, i) => {
+      const sd = seriesOf(p.nom).data, ch = chgOf(sd), info = [SAISON_LABEL[p.mois[now]], sd.length && `${f2(lastOf(sd))} € HT/kg${isFinite(ch) ? ` (${sgn(ch, 0)} %)` : ""}`].filter(Boolean).join(" · ");
+      return `<button type="button" class="gs-row" role="option" id="gs-o${i}" aria-selected="${i === GS.cur}" data-gs="${esc(p.nom)}">${pico(p.nom, "sm")}<span class="grow"><b>${esc(p.nom)}</b><small>${esc(info)}</small></span></button>`;
+    }).join("") : `<p class="note gs-none">Aucun produit trouvé pour « ${esc(q.trim())} ».</p>`;
+    box.hidden = false; $("gsearch").setAttribute("aria-expanded", "true");
+    if (GS.cur >= 0) $("gsearch").setAttribute("aria-activedescendant", "gs-o" + GS.cur); else $("gsearch").removeAttribute("aria-activedescendant");
+  }
+  function gsOpen(nom) { $("gsearch").value = ""; GS.cur = -1; gsRender(); $("gsearch").blur(); openFiche(nom); }
+  $("gsearch").addEventListener("input", () => { GS.cur = -1; gsRender(); });
+  $("gsearch").addEventListener("focus", gsRender);
+  $("gsearch").addEventListener("blur", () => setTimeout(() => { $("gs-sug").hidden = true; $("gsearch").setAttribute("aria-expanded", "false"); }, 150));
   $("gsearch").addEventListener("keydown", (e) => {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); const n = GS.list.length; if (!n) return; GS.cur = (GS.cur + (e.key === "ArrowDown" ? 1 : n - 1 + (GS.cur < 0 ? 1 : 0))) % n; gsRender(); return; }
+    if (e.key === "Escape") { $("gsearch").value = ""; gsRender(); return; }
     if (e.key !== "Enter") return;
-    const q = $("gsearch").value.trim().toLowerCase();
-    if (!findProd(q)) {
-      // Tolérant aux accents, aux pluriels et à la ponctuation : « clementine », « pommes », « chataignes »
-      const key = (s) => normH(s).replace(/[^a-z0-9]+/g, " ").trim().split(" ").map((w) => (w.length > 3 ? w.replace(/[sx]$/, "") : w)).join(" ");
-      const k = key(q);
-      const m = k && (PRODUITS.find((p) => key(p.nom) === k) || PRODUITS.find((p) => key(p.nom).startsWith(k)) || PRODUITS.find((p) => key(p.nom).includes(k)));
-      if (m) $("gsearch").value = m.nom;
-    }
-    searchGo();
+    e.preventDefault();
+    const p = GS.list[GS.cur >= 0 ? GS.cur : 0] || findProd($("gsearch").value);
+    if (p) gsOpen(p.nom);
   });
+  // pointerdown : choisi avant que le champ perde le focus (sinon la liste se ferme sous le doigt)
+  $("gs-sug").addEventListener("pointerdown", (e) => { const b = e.target.closest("[data-gs]"); if (b) { e.preventDefault(); gsOpen(b.dataset.gs); } });
+  $("gs-sug").addEventListener("click", (e) => { const b = e.target.closest("[data-gs]"); if (b) gsOpen(b.dataset.gs); });
   document.addEventListener("click", (e) => {
     if (e.target.closest("#fiche")) return;
     const mkg = e.target.closest("[data-mkgo]");
@@ -2424,7 +2480,30 @@
     ].filter(Boolean);
     box.innerHTML = `<div class="ph"><h3>En bref · semaine ${sem ? sem.split("-S")[1] : ""}</h3><span class="note push">cours réels, Commission européenne${all.some((x) => x.src === "user") ? " et vos prix" : ""}</span></div>` +
       `<ul class="mk-resume-list">${points.map((t) => `<li>${t}</li>`).join("")}</ul>` +
+      carotteRemarques(all) +
       `<details class="mk-resume-more"><summary>C'est quoi, un cours d'achat ?</summary>${intro}</details>`;
+    replayCarotte(box.querySelector(".carotte"));
+  }
+  // Remarques de la carotte : marge en danger, cours anormal, promo qui coûte plus cher, fin de saison
+  function carotteRemarques(all) {
+    const nm = (x) => `<button type="button" class="link" data-mk="${esc(x.nom)}">${esc(x.nom.toLowerCase())}</button>`;
+    const tva = parseFloat($("m-tva").value) || 5.5, cible = parseFloat($("m-cible").value) || 30, rq = [];
+    const marges = all.filter((x) => isFinite(x.p.pv)).map((x) => ({ x, m: calcMarge({ pa: lastOf(x.d), pv: x.p.pv, freinte: x.p.freinte, dem: x.p.dem, tva, cible }).tauxReel }))
+      .filter((y) => isFinite(y.m) && y.m < cible / 100).sort((a, b) => a.m - b.m);
+    if (marges.length) rq.push(`<b>Marge en danger :</b> au prix moyen en rayon, ${marges.slice(0, 2).map((y) => `${nm(y.x)} ne rapporte que ${pct(y.m, 0)}`).join(" et ")} (objectif ${cible} %). Revoyez le prix de vente ou négociez l'achat.`);
+    const ecart = all.map((x) => ({ x, r: lastOf(x.d) / maOf(x.d) - 1 })).filter((y) => isFinite(y.r));
+    const haut = ecart.filter((y) => y.r >= 0.15).sort((a, b) => b.r - a.r), bas = ecart.filter((y) => y.r <= -0.15).sort((a, b) => a.r - b.r);
+    if (haut.length) rq.push(`<b>Cours anormalement haut :</b> ${haut.slice(0, 2).map((y) => `${nm(y.x)} (+${Math.round(y.r * 100)} % par rapport à sa moyenne sur 8 semaines)`).join(", ")}. Évitez de ${pl(Math.min(2, haut.length), "le", "les")} mettre en promo maintenant.`);
+    if (bas.length) rq.push(`<b>Bonne affaire :</b> ${bas.slice(0, 2).map((y) => `${nm(y.x)} (−${Math.round(-y.r * 100)} % sous sa moyenne)`).join(", ")}. C'est le moment d'en faire une promo.`);
+    const hausse = new Map(all.filter((x) => x.ch >= 3).map((x) => [normH(x.nom), x]));
+    const opH = PROMOS.items.map((op) => ({ op, ...opDates(op) })).filter(({ e }) => daysUntil(e) >= 0).sort((a, b) => a.s - b.s)
+      .map(({ op }) => ({ op, l: (op.produits || []).map((l) => hausse.get(normH(l.nom))).find(Boolean) })).find((y) => y.l);
+    if (opH) rq.push(`<b>À vérifier :</b> votre opération « ${esc(opH.op.nom)} » contient ${nm(opH.l)}, dont le cours monte de ${Math.round(opH.l.ch)} %. Vérifiez que le prix promo reste rentable.`);
+    const fin = all.filter((x) => x.p.mois[now] === 2 && x.p.mois[(now + 1) % 12] < 2);
+    if (fin.length) rq.push(`<b>Fin de saison :</b> ${fin.slice(0, 3).map(nm).join(", ")} ${pl(fin.length, "sort", "sortent")} de pleine saison le mois prochain. Profitez-en encore ce mois-ci.`);
+    const say = rq.length ? `<p class="car-say"><b>Mes remarques sur la semaine :</b></p><ul class="car-list">${rq.slice(0, 4).map((t) => `<li>${t}</li>`).join("")}</ul>`
+      : `<p class="car-say"><b>Tout va bien cette semaine !</b> Pas de marge en danger ni de cours anormal sur vos produits cotés.</p>`;
+    return `<div class="carotte car-sm"><div class="car-fig">${CAR_SVG}</div><div class="car-bulle">${say}</div></div>`;
   }
   $("mk-resume").addEventListener("click", (e) => { const b = e.target.closest("[data-mk]"); if (b) { MK.cur = b.dataset.mk; renderMarket(); $("mk-chart").scrollIntoView({ behavior: "smooth", block: "start" }); } });
   function renderMarket() {
@@ -3866,25 +3945,12 @@
   });
 
   // ---------- Affiches promo ----------
-  const AF_FORMATS = { a4: [1240, 1754], carre: [1080, 1080], story: [1080, 1920], ecran: [1920, 1080] };
-  const AF_THEMES = {
-    marche: { bg1: "#ddeee3", bg2: "#fbf6e4", ink: "#14532d", sub: "#3d5a47", deco: "#6db33f", badge: "#1f7a4d", badgeInk: "#ffffff", price: "#e07a4d", priceInk: "#ffffff", old: "#5f7468" },
-    promo: { bg1: "#f29a6f", bg2: "#e07a4d", ink: "#ffffff", sub: "#fff1e8", deco: "#ffffff", badge: "#14532d", badgeInk: "#ffffff", price: "#ffd84d", priceInk: "#14532d", old: "#fff1e8" },
-    ardoise: { bg1: "#1f7a4d", bg2: "#123f26", ink: "#f4f8f2", sub: "#cfe3d4", deco: "#a8d58a", badge: "#a8d58a", badgeInk: "#14532d", price: "#f2b33d", priceInk: "#14532d", old: "#cfe3d4" },
+  const AF_FORMATS = { a4: "format portrait A4, à imprimer", carre: "format carré 1:1, pour les réseaux sociaux", story: "format vertical 9:16, pour une story ou un écran vertical", ecran: "format paysage 16:9, pour un écran en magasin" };
+  const AF_STYLES = {
+    marche: "ambiance marché frais : fond clair crème et vert tendre, cagettes en bois, quelques feuilles, lumière naturelle du matin",
+    promo: "ambiance promo énergique : fond corail et orange vif, formes dynamiques, étiquette de prix jaune très visible",
+    ardoise: "ambiance épicerie fine : fond vert très foncé façon ardoise, écritures à la craie, touches de vert clair et de jaune",
   };
-  const AF_FONT = '"Montserrat", "Segoe UI", system-ui, sans-serif';
-  const EMOJI_FONT = '"Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif';
-  function fitFont(ctx, text, maxW, size, weight, min) {
-    let s = size;
-    do { ctx.font = `${weight} ${s}px ${AF_FONT}`; if (ctx.measureText(text).width <= maxW) break; s -= 2; } while (s > min);
-    return s;
-  }
-  function roundRect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); }
-  function leaf(ctx, x, y, s, rot) {
-    ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.beginPath();
-    ctx.moveTo(0, s); ctx.bezierCurveTo(-s * 0.9, s * 0.2, -s * 0.5, -s * 0.8, 0, -s); ctx.bezierCurveTo(s * 0.5, -s * 0.8, s * 0.9, s * 0.2, 0, s);
-    ctx.fill(); ctx.restore();
-  }
   function posterOpts() {
     return {
       prod: $("af-prod").value.trim() || "Produit", prix: toNum($("af-prix").value), ancien: toNum($("af-ancien").value),
@@ -3892,102 +3958,28 @@
       dates: $("af-dates").value.trim(), format: $("af-format").value, theme: $("af-theme").value,
     };
   }
-  // Prix façon étiquette : euros en grand, centimes en exposant
-  function drawPrice(ctx, o, T, cx, cy, size) {
-    const p = isFinite(o.prix) ? o.prix : 0;
-    const eu = String(Math.floor(p)), ce = "," + String(Math.round((p - Math.floor(p)) * 100)).padStart(2, "0") + " €";
-    ctx.font = `800 ${size}px ${AF_FONT}`; const we = ctx.measureText(eu).width;
-    ctx.font = `800 ${size * 0.42}px ${AF_FONT}`; const wc = ctx.measureText(ce).width;
-    const w = we + wc + size * 0.04, x0 = cx - w / 2;
-    ctx.fillStyle = T.priceInk; ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
-    ctx.font = `800 ${size}px ${AF_FONT}`; ctx.fillText(eu, x0, cy + size * 0.36);
-    ctx.font = `800 ${size * 0.42}px ${AF_FONT}`; ctx.fillText(ce, x0 + we + size * 0.04, cy - size * 0.12);
-    ctx.font = `600 ${size * 0.2}px ${AF_FONT}`; ctx.fillText(o.unite, x0 + we + size * 0.06, cy + size * 0.34);
+  function posterPrompt() {
+    const o = posterOpts(), prix = isFinite(o.prix) && o.prix > 0, remise = prix && isFinite(o.ancien) && o.ancien > o.prix;
+    return [
+      `Crée une belle affiche publicitaire pour le rayon fruits et légumes d'un supermarché, en ${AF_FORMATS[o.format] || AF_FORMATS.a4}.`,
+      `Sujet : ${o.prod.toLowerCase()}${o.origine ? ` (origine ${o.origine})` : ""}, en photo réaliste très appétissante au premier plan : produits frais, brillants, présentés en abondance, avec un exemplaire coupé si cela s'y prête.`,
+      `Style : ${AF_STYLES[o.theme] || AF_STYLES.marche}. Mise en page simple et lisible de loin, typographie moderne en gras, aucun logo de marque.`,
+      "",
+      "Textes à écrire exactement, en français, sans faute d'orthographe :",
+      `- Titre en très grand : « ${o.prod.toUpperCase()} »`,
+      o.badge && `- Bandeau en haut : « ${o.badge} »`,
+      o.accroche && `- Accroche sous le titre : « ${o.accroche} »`,
+      prix && `- Prix, très grand, dans une étiquette bien visible : « ${f2(o.prix)} € ${o.unite} »`,
+      remise && `- Ancien prix barré, plus petit, à côté : « ${f2(o.ancien)} € »`,
+      remise && `- Pastille de réduction : « −${Math.round((1 - o.prix / o.ancien) * 100)} % »`,
+      o.dates && `- En bas : « ${o.dates} »`,
+      "- Petite mention tout en bas : « Prix TTC. Dans la limite des stocks disponibles. »",
+      "",
+      "N'ajoute aucun autre texte sur l'affiche.",
+    ].filter((x) => typeof x === "string").join("\n");
   }
-  // Dessin du produit en image pour l'affiche (chargé une fois, l'affiche est redessinée dès qu'il est prêt)
-  const PICO_IMG = {};
-  function picoImg(nom) {
-    if (!PICO_SVG[nom]) return null;
-    if (!PICO_IMG[nom]) {
-      const im = new Image();
-      im.onload = () => { try { drawPoster(); } catch {} };
-      im.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="512" height="512">${PICO_SVG[nom]}</svg>`);
-      PICO_IMG[nom] = im;
-    }
-    return PICO_IMG[nom];
-  }
-  function drawPoster() {
-    const c = $("af-canvas"), o = posterOpts(), T = AF_THEMES[o.theme] || AF_THEMES.marche;
-    const [W, H] = AF_FORMATS[o.format] || AF_FORMATS.a4;
-    c.width = W; c.height = H;
-    const ctx = c.getContext("2d"), u = Math.min(W, H) / 100, wide = W > H;
-    const g = ctx.createLinearGradient(0, 0, W * 0.4, H); g.addColorStop(0, T.bg1); g.addColorStop(1, T.bg2);
-    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = T.deco; ctx.globalAlpha = 0.14;
-    leaf(ctx, W * 0.9, H * 0.1, u * 30, 0.7); leaf(ctx, W * 0.08, H * 0.88, u * 24, -0.5); leaf(ctx, W * 0.97, H * 0.62, u * 14, 2.4);
-    ctx.globalAlpha = 1;
-    const p = findProd(o.prod);
-    const icon = p && p.icon ? p.icon : "", art = p ? picoImg(p.nom) : null;
-    // Zone texte et zone prix
-    const colW = wide ? W * 0.56 : W, cx = wide ? W * 0.3 : W / 2, pad = u * 7;
-    let y = wide ? H * 0.14 : u * 9;
-    // Bandeau
-    ctx.font = `800 ${u * 3.6}px ${AF_FONT}`;
-    const bt = o.badge.toUpperCase(), bw = ctx.measureText(bt).width + u * 6, bh = u * 7.2;
-    ctx.fillStyle = T.badge; roundRect(ctx, cx - bw / 2, y, bw, bh, bh / 2); ctx.fill();
-    ctx.fillStyle = T.badgeInk; ctx.textAlign = "center"; ctx.textBaseline = "middle"; ctx.fillText(bt, cx, y + bh / 2 + u * 0.2);
-    y += bh + u * (wide ? 4 : 5);
-    // Icône
-    const isz = u * (wide ? 22 : 24);
-    if (art && art.complete && art.naturalWidth) ctx.drawImage(art, cx - isz / 2, y, isz, isz);
-    else if (icon) { ctx.font = `${isz}px ${EMOJI_FONT}`; ctx.textBaseline = "top"; ctx.fillText(icon, cx, y); }
-    else { ctx.fillStyle = T.badge; ctx.beginPath(); ctx.arc(cx, y + isz / 2, isz / 2, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = T.badgeInk; ctx.font = `800 ${isz * 0.4}px ${AF_FONT}`; ctx.textBaseline = "middle"; ctx.fillText(o.prod.slice(0, 2).toUpperCase(), cx, y + isz / 2); }
-    y += isz * 1.12;
-    // Nom du produit (une ou deux lignes)
-    ctx.fillStyle = T.ink; ctx.textBaseline = "top";
-    const name = o.prod.toUpperCase(), maxW = colW - pad * 2;
-    let fs = fitFont(ctx, name, maxW, u * 13, 800, u * 8);
-    const words = name.split(" ");
-    if (ctx.measureText(name).width > maxW && words.length > 1) {
-      const half = Math.ceil(words.length / 2), l1 = words.slice(0, half).join(" "), l2 = words.slice(half).join(" ");
-      fs = Math.min(fitFont(ctx, l1, maxW, u * 11, 800, u * 6), fitFont(ctx, l2, maxW, u * 11, 800, u * 6));
-      ctx.font = `800 ${fs}px ${AF_FONT}`; ctx.fillText(l1, cx, y); ctx.fillText(l2, cx, y + fs * 1.05); y += fs * 2.15;
-    } else { ctx.font = `800 ${fs}px ${AF_FONT}`; ctx.fillText(name, cx, y); y += fs * 1.15; }
-    // Origine et accroche
-    if (o.origine) { ctx.fillStyle = T.sub; ctx.font = `600 ${u * 3.8}px ${AF_FONT}`; ctx.fillText(`Origine ${o.origine}`, cx, y); y += u * 5.6; }
-    if (o.accroche) { ctx.fillStyle = T.sub; const as = fitFont(ctx, o.accroche, maxW, u * 4, 500, u * 2.6); ctx.font = `italic 500 ${as}px ${AF_FONT}`; ctx.fillText(o.accroche, cx, y); y += u * 6; }
-    // Pastille prix : placée entre le texte et le pied de page, réduite si la place manque
-    const hasOld = isFinite(o.ancien) && o.ancien > (o.prix || 0);
-    const footTop = H - u * (o.dates ? 13 : 8);           // haut du pied de page
-    const oldH = hasOld ? u * 7 : 0;                     // place pour « au lieu de »
-    let pr, pcx, pcy;
-    if (wide) { pr = Math.min(u * 26, (footTop - oldH - H * 0.12) / 2); pcx = W * 0.77; pcy = H * 0.12 + pr; }
-    else {
-      const room = footTop - oldH - y - u * 2;
-      pr = Math.max(u * 14, Math.min(u * 24, room / 2));
-      pcx = W / 2; pcy = Math.min(y + u * 1 + pr, footTop - oldH - pr);
-    }
-    ctx.fillStyle = "rgba(0,0,0,0.12)"; ctx.beginPath(); ctx.arc(pcx + u * 0.8, pcy + u * 1.4, pr, 0, Math.PI * 2); ctx.fill();
-    ctx.fillStyle = T.price; ctx.beginPath(); ctx.arc(pcx, pcy, pr, 0, Math.PI * 2); ctx.fill();
-    drawPrice(ctx, o, T, pcx, pcy, pr * 0.78);
-    if (hasOld) {
-      const yy = pcy + pr + u * 4;
-      const a = "au lieu de ", b = `${f2(o.ancien)} €`;
-      ctx.font = `600 ${u * 4}px ${AF_FONT}`; ctx.textBaseline = "middle"; ctx.textAlign = "left";
-      const wa = ctx.measureText(a).width, wb = ctx.measureText(b).width, x0 = pcx - (wa + wb) / 2;
-      ctx.fillStyle = T.old; ctx.fillText(a, x0, yy); ctx.fillText(b, x0 + wa, yy);
-      ctx.strokeStyle = T.old; ctx.lineWidth = u * 0.4; ctx.beginPath(); ctx.moveTo(x0 + wa - u * 0.4, yy); ctx.lineTo(x0 + wa + wb + u * 0.4, yy); ctx.stroke();
-      const rem = `−${Math.round((1 - o.prix / o.ancien) * 100)} %`;
-      ctx.textAlign = "center"; ctx.font = `800 ${u * 4.6}px ${AF_FONT}`; const rw = ctx.measureText(rem).width + u * 4;
-      ctx.fillStyle = T.badge; roundRect(ctx, pcx + pr * 0.45, pcy - pr - u * 2, rw, u * 8, u * 4); ctx.fill();
-      ctx.fillStyle = T.badgeInk; ctx.fillText(rem, pcx + pr * 0.45 + rw / 2, pcy - pr + u * 2.1);
-    }
-    // Pied
-    ctx.fillStyle = T.ink; ctx.textAlign = "center"; ctx.textBaseline = "alphabetic";
-    if (o.dates) { ctx.font = `700 ${u * 4}px ${AF_FONT}`; ctx.fillText(o.dates, W / 2, H - u * 8); }
-    ctx.fillStyle = T.sub; ctx.font = `500 ${u * 2.4}px ${AF_FONT}`;
-    ctx.fillText("Prix TTC. Dans la limite des stocks disponibles.", W / 2, H - u * 3.6);
-  }
+  function drawPoster() { $("af-prompt").textContent = posterPrompt(); }
+  $("af-copy").addEventListener("click", (e) => copyText(posterPrompt(), e.currentTarget));
   function fillOps() {
     const ops = PROMOS.items.slice().sort((a, b) => String(a.debut).localeCompare(String(b.debut)));
     const opts = [`<option value="">Saisie libre</option>`];
@@ -4016,30 +4008,10 @@
     const p = findProd($("af-prod").value);
     if (p) { $("af-origine").value = p.mois[now] > 0 ? "France" : p.origine.split(",")[0]; drawPoster(); }
   });
-  $("af-save").addEventListener("click", async () => {
-    const c = $("af-canvas"), o = posterOpts(), name = `affiche-${slug(o.prod) || "promo"}-${o.format}.png`, msg = $("af-msg");
-    if (window.AndroidBridge && window.AndroidBridge.saveImage) {
-      const r = window.AndroidBridge.saveImage(c.toDataURL("image/png"), name);
-      msg.textContent = r === "ok" ? "Affiche enregistrée dans la galerie du téléphone. Choisissez où la partager." : r === "perm" ? "Autorisez l'accès aux photos, puis appuyez de nouveau sur le bouton." : "L'affiche n'a pas pu être enregistrée sur ce téléphone.";
-      return;
-    }
-    if (window.claude && typeof window.claude.use === "function") {
-      const dl = await window.claude.use("downloads");
-      if (!dl) { msg.textContent = "Le téléchargement n'est pas disponible dans cet affichage."; return; }
-      const blob = await new Promise((r) => c.toBlob(r, "image/png"));
-      try { await dl.save({ filename: name, data: blob }); msg.textContent = "Affiche téléchargée."; }
-      catch (err) { msg.textContent = err && err.code === "declined" ? "Téléchargement annulé." : err && err.code === "rate_limited" ? "Un téléchargement est déjà en attente de confirmation." : "Le téléchargement n'a pas abouti. Réessayez."; }
-      return;
-    }
-    const a = document.createElement("a"); a.href = c.toDataURL("image/png"); a.download = name; a.click();
-    msg.textContent = "Affiche téléchargée.";
-  });
-
   function comOnShow() {
     if (!mlFilled) mailAuto();
     fillOps();
     drawPoster();
-    if (document.fonts && document.fonts.load) document.fonts.load(`800 40px Montserrat`).then(() => drawPoster()).catch(() => {});
   }
   $("af-dates").value = (() => { const s = addDays(todayDay, (8 - todayDay.getDay()) % 7 || 7), e = addDays(s, 6); return `Du ${s.toLocaleDateString("fr-FR", { day: "numeric", month: "long" })} au ${e.toLocaleDateString("fr-FR", { day: "numeric", month: "long" })}`; })();
 

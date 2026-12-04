@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "3.35",
+  "versionCode": 47,
+  "versionName": "3.36",
   "apk": "https://github.com/tristanderoquefeuil-tech/pilote-fl/releases/latest/download/PiloteFL.apk",
-  "notes": "Actualités de retour avec le bouton journal en haut, onglet Tendances en bas, et l'essentiel de Pilote IA en entier sur l'Accueil."
+  "notes": "Recherche rapide de produit, prompt pour créer une belle affiche, la carotte qui vous dit quoi faire sur l'Accueil et ses remarques dans En bref, bulles Tendances corrigées."
 }

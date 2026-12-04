@@ -4,6 +4,14 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.36 — 3 décembre 2026
+
+- **Recherche rapide.** La loupe du haut propose les produits dès les premières lettres (accents, pluriels et fautes de frappe tolérés), avec leur saison et leur cours ; un appui ouvre la fiche. La fiche montre désormais aussi les **promos** du produit : vos opérations qui le contiennent (dates, prix promo, état) et les temps forts où on l'attend, chacun ouvrant le Studio promo.
+- **Prompt d'affiche.** Dans l'Atelier com, l'onglet « Prompt d'affiche » remplace le dessin de l'affiche : à partir du produit, du prix, de l'accroche, du format et du style, l'appli rédige un prompt à copier dans un générateur d'images gratuit (ChatGPT, Gemini, Copilot…) pour obtenir une belle affiche.
+- **La carotte qui parle.** En haut de l'Accueil, juste sous la recherche, une carotte vous dit dans sa bulle ce que vous devez faire (étapes en retard, rendez-vous, temps forts à préparer). Elle remplace le bloc « À faire ».
+- **Ses remarques dans « En bref »** (onglet Prix) : à la fin du résumé, la carotte signale la marge en danger, les cours anormalement hauts ou bas, une opération dont un produit monte, et les fins de saison.
+- **Tendances : les bulles ne passent plus sur la barre de recherche** en faisant défiler. Sur téléphone, la barre du haut est désormais opaque et toujours au premier plan.
+
 ## 3.35 — 3 décembre 2026
 
 - **Actualités comme avant.** Le bouton journal revient en haut à gauche (avec sa pastille rouge des nouvelles actus) ; un second appui ramène à l'onglet précédent. L'onglet Veille et ses sous-onglets sont retirés : **Tendances** (bulles 3D) redevient un onglet de la barre du bas, qui garde 5 onglets sur téléphone (Accueil, Promo, Assortiment, Prix, Tendances).
