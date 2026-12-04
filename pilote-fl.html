@@ -1250,6 +1250,15 @@ body.mode-simple .x-expert:not(.force) { display: none !important; }
   .car-bulle .chips { gap: 6px; }
 }
 
+/* ===== 3.37 : une seule barre (produit ou question à Pilote IA) ===== */
+.tb-search { width: 360px; max-width: 40vw; }
+.gs-ia .ia-badge { flex: none; }
+.gs-ia b { color: var(--leaf); }
+.ia-ans { margin-bottom: 14px; }
+.ia-ans .ph { margin-bottom: 0; }
+.ia-ans .ia-rep { margin-top: 10px; }
+@media (max-width: 900px) { .tb-search { width: 100%; max-width: none; } }
+
 
 /* ===== Cours d'achat : même thème que le reste de l'appli (jetons de pro.css), clair ou sombre selon le système ===== */
 .mk { --mk-bg: var(--surface); --mk-card: var(--surface-2); --mk-line: var(--line); --mk-text: var(--text-2); --mk-mute: var(--muted); --mk-hi: var(--text); --mk-up: var(--bad-ink); --mk-dn: var(--good); --mk-amber: var(--chart-2); }
@@ -1384,7 +1393,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       <span class="logo-mark" aria-hidden="true"></span>
       <div class="tb-title"><h1 id="tb-title">Tableau de bord</h1><span id="tb-sub"></span></div>
       <span class="net-pill" id="net-pill" role="status" hidden title="Les cours et les mises à jour reprendront au retour du réseau"><i aria-hidden="true"></i>Hors ligne</span>
-      <label class="tb-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gsearch" type="search" placeholder="Rechercher un produit (ex. : fraise)" aria-label="Rechercher un produit" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="gs-sug" aria-autocomplete="list"><div class="gs-sug" id="gs-sug" role="listbox" aria-label="Produits trouvés" hidden></div></label>
+      <label class="tb-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="gsearch" type="search" placeholder="Rechercher un produit ou demander à Pilote…" aria-label="Rechercher un produit ou poser une question à Pilote IA" enterkeyhint="search" maxlength="400" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="gs-sug" aria-autocomplete="list"><div class="gs-sug" id="gs-sug" role="listbox" aria-label="Produits trouvés" hidden></div></label>
       <button type="button" class="primary tb-cta" data-go="analyse" aria-label="Analyser un export de ventes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg><span class="lbl">Analyser un export</span></button>
       <a href="#reglages" class="tb-icon" data-view="reglages" aria-label="Paramètres et guide" title="Paramètres et guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a>
     </header>
@@ -1393,6 +1402,12 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       <!-- ============ TABLEAU DE BORD ============ -->
       <section id="view-accueil" class="view">
         <div class="page">
+          <!-- Réponse de Pilote IA à la question posée dans la barre du haut -->
+          <div class="panel ia-ans" id="ia-box" hidden>
+            <div class="ph"><span class="ia-badge" aria-hidden="true">IA</span><h3>Pilote IA</h3><button type="button" class="ghost push" id="ia-close" aria-label="Fermer la réponse">Fermer</button></div>
+            <div class="ia-rep" id="ia-rep" aria-live="polite"></div>
+            <p class="note ia-mention" id="ia-quota" hidden>Réponses générées par IA à partir des actus, cours et prix du jour : vérifiez les sources. 10 questions par jour.</p>
+          </div>
           <!-- La carotte : ce qu'il y a à faire, dans sa bulle -->
           <div class="carotte" id="h-car">
             <div class="car-fig" data-car></div>
@@ -1402,16 +1417,6 @@ details.mk-panel:not([open]) { padding-block: 12px; }
               <div class="todo-next" id="h-ev"></div>
             </div>
           </div>
-          <!-- Barre « Demande à Pilote », puis l'essentiel de Pilote IA -->
-          <form class="pilote-bar" id="ia-ask" autocomplete="off">
-            <div class="pb-row">
-              <span class="ia-badge" aria-hidden="true">IA</span>
-              <input id="ia-q" type="text" maxlength="400" placeholder="Demande à Pilote… ex. : que mettre en avant cette semaine ?" aria-label="Votre question à Pilote IA" enterkeyhint="send">
-              <button type="submit" class="primary" id="ia-go">Demander</button>
-            </div>
-            <div class="ia-rep" id="ia-rep" aria-live="polite" hidden></div>
-            <p class="note ia-mention" id="ia-quota" hidden>Réponses générées par IA à partir des actus, cours et prix du jour : vérifiez les sources. 10 questions par jour.</p>
-          </form>
           <div class="panel ia-panel" id="ia-home" hidden></div>
           <span id="h-date" hidden></span>
           <div class="mk-hits" id="h-px"></div>
@@ -1810,7 +1815,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
                 <div class="field"><label for="st-dem">Démarque moyenne (%)</label><input id="st-dem" inputmode="decimal" placeholder="0"><span class="hint">Produits jetés ou soldés, selon vos chiffres de démarque.</span></div>
               </div>
               <div class="field"><label for="st-ville">Ville pour la météo</label><input id="st-ville" placeholder="Lyon"><span class="hint">Prévisions automatiques dans l'appli Android.</span></div>
-              <div class="field"><label for="st-ia">Adresse du relais Pilote IA</label><input id="st-ia" type="url" inputmode="url" placeholder="https://pilote-ia.votre-nom.workers.dev" spellcheck="false"><span class="hint">Pour poser vos questions à Pilote IA (gratuit, voir « Demande à Pilote »). Laissez vide si vous ne l'avez pas installé.</span></div>
+              <div class="field"><label for="st-ia">Adresse du relais Pilote IA</label><input id="st-ia" type="url" inputmode="url" placeholder="https://pilote-ia.votre-nom.workers.dev" spellcheck="false"><span class="hint">Pour poser vos questions à Pilote IA dans la barre du haut (gratuit). Laissez vide si vous ne l'avez pas installé.</span></div>
               <div class="actions"><button type="button" class="ghost" id="st-onb">Refaire la mise en route</button></div>
               <div class="field" id="st-notif-box" hidden><label class="ck-inline"><input type="checkbox" id="st-notif"> Notifications sur le téléphone</label><span class="hint" id="st-notif-hint"></span><button type="button" class="ghost" id="st-notif-open" hidden>Ouvrir les réglages Android</button></div>
               <p class="note" id="st-msg" role="status"></p>
@@ -1858,7 +1863,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.36</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.37</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -2960,6 +2965,9 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   // Recherche rapide : suggestions dès la première lettre (accents, pluriels et fautes de frappe tolérés), puis la fiche du produit
   const gsKey = (x) => normH(x).replace(/[^a-z0-9]+/g, " ").trim().split(" ").map((w) => (w.length > 3 ? w.replace(/[sx]$/, "") : w)).join(" ");
   const GS = { list: [], cur: -1 };
+  // Ça ressemble à une question ? (point d'interrogation, mot interrogatif, ou phrase de plusieurs mots)
+  const IA_QMOTS = /^(que|qu|quoi|quel|quelle|quels|quelles|comment|pourquoi|combien|quand|ou|qui|est ce|est-ce|faut il|faut-il|dois je|dois-je|peut on|peut-on|puis je|puis-je|donne|propose|conseille|explique|aide|liste|resume)\b/;
+  const gsQuestion = (q) => { const t = normH(q).replace(/['’]/g, " ").trim(); return /\?/.test(q) || IA_QMOTS.test(t) || t.split(/\s+/).filter(Boolean).length >= 3; };
   function gsMatches(q) {
     const k = gsKey(q);
     if (!k) return [];
@@ -2968,17 +2976,21 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   }
   function gsRender() {
     const box = $("gs-sug"), q = $("gsearch").value;
-    GS.list = gsMatches(q);
+    const prods = gsMatches(q).map((p) => ({ p })), qt = q.trim(), ia = qt.length >= 3 ? [{ ia: qt }] : [];
+    GS.list = gsQuestion(qt) || !prods.length ? ia.concat(prods) : prods.concat(ia);
     if (GS.cur >= GS.list.length) GS.cur = GS.list.length - 1;
-    if (!q.trim()) { box.hidden = true; $("gsearch").setAttribute("aria-expanded", "false"); return; }
-    box.innerHTML = GS.list.length ? GS.list.map((p, i) => {
+    if (!qt) { box.hidden = true; $("gsearch").setAttribute("aria-expanded", "false"); return; }
+    box.innerHTML = GS.list.length ? GS.list.map(({ p, ia: iq }, i) => {
+      if (iq) return `<button type="button" class="gs-row gs-ia" role="option" id="gs-o${i}" aria-selected="${i === GS.cur}" data-gsia="1"><span class="ia-badge" aria-hidden="true">IA</span><span class="grow"><b>Demander à Pilote IA</b><small>« ${esc(iq)} »</small></span></button>`;
       const sd = seriesOf(p.nom).data, ch = chgOf(sd), info = [SAISON_LABEL[p.mois[now]], sd.length && `${f2(lastOf(sd))} € HT/kg${isFinite(ch) ? ` (${sgn(ch, 0)} %)` : ""}`].filter(Boolean).join(" · ");
       return `<button type="button" class="gs-row" role="option" id="gs-o${i}" aria-selected="${i === GS.cur}" data-gs="${esc(p.nom)}">${pico(p.nom, "sm")}<span class="grow"><b>${esc(p.nom)}</b><small>${esc(info)}</small></span></button>`;
-    }).join("") : `<p class="note gs-none">Aucun produit trouvé pour « ${esc(q.trim())} ».</p>`;
+    }).join("") : `<p class="note gs-none">Tapez au moins 3 lettres.</p>`;
     box.hidden = false; $("gsearch").setAttribute("aria-expanded", "true");
     if (GS.cur >= 0) $("gsearch").setAttribute("aria-activedescendant", "gs-o" + GS.cur); else $("gsearch").removeAttribute("aria-activedescendant");
   }
   function gsOpen(nom) { $("gsearch").value = ""; GS.cur = -1; gsRender(); $("gsearch").blur(); openFiche(nom); }
+  function gsAsk() { const q = $("gsearch").value.trim(); if (q.length < 3) return; $("gsearch").value = ""; GS.cur = -1; gsRender(); $("gsearch").blur(); iaAsk(q); }
+  const gsPick = (it) => { if (!it) return; if (it.ia) gsAsk(); else gsOpen(it.p.nom); };
   $("gsearch").addEventListener("input", () => { GS.cur = -1; gsRender(); });
   $("gsearch").addEventListener("focus", gsRender);
   $("gsearch").addEventListener("blur", () => setTimeout(() => { $("gs-sug").hidden = true; $("gsearch").setAttribute("aria-expanded", "false"); }, 150));
@@ -2987,12 +2999,14 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     if (e.key === "Escape") { $("gsearch").value = ""; gsRender(); return; }
     if (e.key !== "Enter") return;
     e.preventDefault();
-    const p = GS.list[GS.cur >= 0 ? GS.cur : 0] || findProd($("gsearch").value);
-    if (p) gsOpen(p.nom);
+    const exact = findProd($("gsearch").value);
+    if (GS.cur < 0 && exact && !gsQuestion($("gsearch").value)) { gsOpen(exact.nom); return; }
+    gsPick(GS.list[GS.cur >= 0 ? GS.cur : 0]);
   });
   // pointerdown : choisi avant que le champ perde le focus (sinon la liste se ferme sous le doigt)
-  $("gs-sug").addEventListener("pointerdown", (e) => { const b = e.target.closest("[data-gs]"); if (b) { e.preventDefault(); gsOpen(b.dataset.gs); } });
-  $("gs-sug").addEventListener("click", (e) => { const b = e.target.closest("[data-gs]"); if (b) gsOpen(b.dataset.gs); });
+  const gsHit = (e) => { const b = e.target.closest("[data-gs], [data-gsia]"); if (!b) return false; if (b.dataset.gsia) gsAsk(); else gsOpen(b.dataset.gs); return true; };
+  $("gs-sug").addEventListener("pointerdown", (e) => { if (e.target.closest("[data-gs], [data-gsia]")) { e.preventDefault(); gsHit(e); } });
+  $("gs-sug").addEventListener("click", gsHit);
   document.addEventListener("click", (e) => {
     if (e.target.closest("#fiche")) return;
     const mkg = e.target.closest("[data-mkgo]");
@@ -3254,7 +3268,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
   const iaAppareil = local.get("pfl-ia-id", "") || (() => { const id = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2) + Date.now()); local.set("pfl-ia-id", id); return id; })();
   // Pas encore de relais : guide pas à pas pour créer le compte Cloudflare gratuit (le reste de l'appli fonctionne sans)
   function iaGuide(rep) {
-    rep.hidden = false; rep.className = "ia-rep guide";
+    rep.className = "ia-rep guide";
     rep.innerHTML = `<p><b>Pilote IA n'est pas encore branché pour les questions.</b> Le résumé du matin, l'Accueil et la Veille fonctionnent déjà. Pour poser vos questions, il faut un relais gratuit chez Cloudflare (offre gratuite, sans carte bancaire, environ 10 minutes, une seule fois) :</p>
       <ol class="pb-guide">
         <li>Créez un compte gratuit sur <a href="https://dash.cloudflare.com/sign-up" target="_blank" rel="noopener">dash.cloudflare.com/sign-up</a> et validez l'e-mail reçu. Si Cloudflare propose un site ou une offre payante, passez : rien n'est nécessaire.</li>
@@ -3269,14 +3283,13 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     u = String(u || "").trim();
     if (u && !IA_OK(u)) { if (msgEl) { msgEl.textContent = "Adresse non reconnue : elle doit ressembler à https://pilote-ia.votre-nom.workers.dev"; } return false; }
     local.set("pfl-ia-url", u.replace(/\/$/, ""));
-    if (!u) $("ia-rep").hidden = true;
+    if (!u) $("ia-box").hidden = true;
     iaBarState();
     return true;
   }
   function iaBarState() {
     const on = !!iaUrl();
     $("ia-quota").hidden = !on;
-    $("ia-ask").classList.toggle("off", !on);
     if ($("st-ia") && document.activeElement !== $("st-ia")) $("st-ia").value = local.get("pfl-ia-url", "");
   }
   iaBarState();
@@ -3285,28 +3298,28 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     const rep = $("ia-rep"), u = $("ia-url").value;
     if (!u.trim()) { $("ia-url").focus(); return; }
     const p = rep.querySelector(".pb-msg") || rep.appendChild(Object.assign(document.createElement("p"), { className: "note pb-msg" }));
-    if (iaSetUrl(u, p)) { rep.className = "ia-rep"; rep.innerHTML = "<p>Pilote IA est branché. Posez votre question ci-dessus.</p>"; $("ia-q").focus(); }
+    if (iaSetUrl(u, p)) { rep.className = "ia-rep"; rep.innerHTML = "<p>Pilote IA est branché. Posez votre question dans la barre du haut.</p>"; $("gsearch").focus(); }
   });
-  {
-    $("ia-ask").addEventListener("submit", async (e) => {
-      e.preventDefault();
-      const q = $("ia-q").value.trim(), rep = $("ia-rep");
-      const IA_URL = iaUrl();
-      if (!IA_URL) { iaGuide(rep); return; }
-      if (q.length < 3) { $("ia-q").focus(); return; }
-      if (navigator.onLine === false) { rep.hidden = false; rep.className = "ia-rep err"; rep.textContent = "Pas de connexion : Pilote IA a besoin d'Internet pour répondre."; return; }
-      $("ia-go").disabled = true; rep.hidden = false; rep.className = "ia-rep wait"; rep.textContent = "Pilote IA réfléchit…";
-      try {
-        const r = await fetch(IA_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q, appareil: iaAppareil }) });
-        const j = await r.json().catch(() => ({}));
-        if (!r.ok || !j.reponse) throw new Error(j.erreur || "Pilote IA ne peut pas répondre pour le moment.");
-        rep.className = "ia-rep";
-        rep.innerHTML = `<p class="ia-q">${esc(q)}</p>${j.reponse.split(/\n+/).filter(Boolean).map((p) => `<p>${esc(p.replace(/\*\*/g, ""))}</p>`).join("")}`;
-      } catch (err) {
-        rep.className = "ia-rep err"; rep.textContent = navigator.onLine === false ? "Pas de connexion." : err instanceof TypeError ? "Pilote IA est injoignable pour le moment. Réessayez plus tard." : err.message;
-      }
-      $("ia-go").disabled = false;
-    });
+  // Question posée dans la barre du haut : la réponse s'affiche en haut de l'Accueil
+  let iaBusy = false;
+  $("ia-close").addEventListener("click", () => { $("ia-box").hidden = true; });
+  async function iaAsk(q) {
+    const box = $("ia-box"), rep = $("ia-rep"), IA_URL = iaUrl();
+    if (iaBusy) return;
+    go("accueil"); box.hidden = false; window.scrollTo({ top: 0, behavior: "smooth" });
+    if (!IA_URL) { iaGuide(rep); return; }
+    if (navigator.onLine === false) { rep.className = "ia-rep err"; rep.textContent = "Pas de connexion : Pilote IA a besoin d'Internet pour répondre."; return; }
+    iaBusy = true; rep.className = "ia-rep wait"; rep.innerHTML = `<p class="ia-q">${esc(q)}</p><p>Pilote IA réfléchit…</p>`;
+    try {
+      const r = await fetch(IA_URL, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: q, appareil: iaAppareil }) });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.reponse) throw new Error(j.erreur || "Pilote IA ne peut pas répondre pour le moment.");
+      rep.className = "ia-rep";
+      rep.innerHTML = `<p class="ia-q">${esc(q)}</p>${j.reponse.split(/\n+/).filter(Boolean).map((p) => `<p>${esc(p.replace(/\*\*/g, ""))}</p>`).join("")}`;
+    } catch (err) {
+      rep.className = "ia-rep err"; rep.textContent = navigator.onLine === false ? "Pas de connexion." : err instanceof TypeError ? "Pilote IA est injoignable pour le moment. Réessayez plus tard." : err.message;
+    }
+    iaBusy = false;
   }
   // ---------- Affichage Simple (par défaut) ou Expert : en Simple, les outils avancés sont masqués, rien n'est supprimé ----------
   const AFF_HINT = { simple: "Simple : l'essentiel, pour aller vite. Les outils avancés sont masqués, rien n'est supprimé.", expert: "Expert : tous les outils (chandeliers, comparaison de produits, import d'historique, colonnes détectées de l'Analyse, TVA, blocs détaillés de l'Accueil)." };

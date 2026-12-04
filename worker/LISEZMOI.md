@@ -44,7 +44,7 @@ Copiez l'`id` affiché et collez-le à la place de `A_REMPLACER` dans `worker/wr
 npx wrangler deploy
 ```
 
-L'adresse du relais s'affiche, du type `https://pilote-ia.<votre-nom>.workers.dev`. Collez-la dans l'appli : barre « Demande à Pilote » (en haut de l'Accueil) › bouton **Brancher**, ou **Paramètres › Adresse du relais Pilote IA**. Pas besoin de nouvelle version.
+L'adresse du relais s'affiche, du type `https://pilote-ia.<votre-nom>.workers.dev`. Collez-la dans l'appli : tapez une question dans la barre du haut, choisissez « Demander à Pilote IA » › bouton **Brancher**, ou **Paramètres › Adresse du relais Pilote IA**. Pas besoin de nouvelle version.
 
 **Sans `wrangler`** : tableau de bord Cloudflare › **Workers & Pages › Create › Create Worker** (nom `pilote-ia`) › **Deploy** › **Edit code** : collez le contenu de `worker/pilote-ia.js` › **Deploy**. Puis **Settings › Bindings** : ajoutez **Workers AI** (nom `AI`) et un **KV namespace** créé dans **Storage & Databases › KV** (nom `LIMITES`).
 
