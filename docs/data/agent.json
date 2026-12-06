@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T13:58:20.614Z",
+ "maj": "2026-12-06T14:09:11.469Z",
  "mois": "décembre",
  "mode": "regles",
  "essentiel": [
@@ -28,29 +28,29 @@
    "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
   },
   {
+   "titre": "Fruits et légumes vietnamiens : optimiser les coûts, renforcer la compétitivité.",
+   "source": "Vietnam.vn",
+   "lien": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNS2xfRExFQnNsODl5R2xJSFBqODJrdWpzU1JpdUtjOEtxT2F5Z3daVlNoX1hMZG5ld0NTLTZCQnVXNXJtNjROTjNpTWxxamNaZTVBZFhGQkdZMVVVeXpaZkptcVRSS0NfSklUMVVBU3VvYnVETi04Q05sRXlmYjVoRjBhWQ?oc=5",
+   "date": "2026-12-05T05:29:19.000Z",
+   "theme": "Prix et cours",
+   "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
+  },
+  {
    "titre": "Les thrips et le mildiou, principaux défis de la production de cébettes en Allemagne",
    "source": "FreshPlaza",
    "lien": "https://www.freshplaza.fr/article/9896461/les-thrips-et-le-mildiou-principaux-defis-de-la-production-de-cebettes-en-allemagne/",
    "date": "2026-12-04T14:01:00.000Z",
    "theme": "Météo et récoltes",
    "pourquoi": "Météo ou récolte : les volumes et la qualité disponibles peuvent changer dans les semaines qui viennent."
-  },
-  {
-   "titre": "Nouveau biocontrôle contre la Tuta absoluta approuvé en France",
-   "source": "FreshPlaza",
-   "lien": "https://www.freshplaza.fr/article/9897835/nouveau-biocontrole-contre-la-tuta-absoluta-approuve-en-france/",
-   "date": "2026-12-04T14:01:00.000Z",
-   "theme": "Prix et cours",
-   "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
   }
  ],
  "actions": [
   {
-   "texte": "Vérifier en magasin les produits concernés par le rappel : « Ces raviolis vendus chez Intermarché contiennent de la listeria: ne les mangez pas ».",
-   "source": "RMC"
+   "texte": "Vérifier en magasin les produits concernés par le rappel : « Ce fromage vendu chez Carrefour rappelé dans toute la France pour listeria ».",
+   "source": "20 Minutes"
   },
   {
-   "texte": "Profiter de l'intérêt pour « framboise » (8 messages sur les réseaux cette semaine contre 3) : mise en avant ou idée recette en rayon.",
+   "texte": "Profiter de l'intérêt pour « clémentine » (7 messages sur les réseaux cette semaine contre 0) : mise en avant ou idée recette en rayon.",
    "source": "Bluesky et Mastodon"
   },
   {
@@ -60,32 +60,32 @@
  ],
  "tendances": [
   {
+   "sujet": "clémentine",
+   "signal": "7 messages cette semaine sur les réseaux (0 la semaine d'avant)",
+   "idee": "Mettre « clémentine » en tête de rayon avec une idée recette : produit en pleine saison.",
+   "source": "Bluesky et Mastodon",
+   "lien": "https://bsky.app/search?q=cl%C3%A9mentine"
+  },
+  {
    "sujet": "framboise",
-   "signal": "8 messages cette semaine sur les réseaux (3 la semaine d'avant)",
+   "signal": "9 messages cette semaine sur les réseaux (3 la semaine d'avant)",
    "idee": "Rendre « framboise » plus visible en rayon (bout de gondole, idée recette).",
    "source": "Bluesky et Mastodon",
    "lien": "https://bsky.app/search?q=framboise"
   },
   {
    "sujet": "brocoli",
-   "signal": "5 messages cette semaine sur les réseaux (1 la semaine d'avant)",
+   "signal": "6 messages cette semaine sur les réseaux (1 la semaine d'avant)",
    "idee": "Rendre « brocoli » plus visible en rayon (bout de gondole, idée recette).",
    "source": "Bluesky et Mastodon",
    "lien": "https://bsky.app/search?q=brocoli"
   },
   {
-   "sujet": "tartiflette",
-   "signal": "5 messages cette semaine sur les réseaux (1 la semaine d'avant)",
-   "idee": "Implantation croisée « tartiflette » : regrouper les fruits et légumes de la recette avec une fiche recette.",
+   "sujet": "pommes",
+   "signal": "50 messages cette semaine sur les réseaux (33 la semaine d'avant)",
+   "idee": "Mettre « pommes » en tête de rayon avec une idée recette : produit en pleine saison.",
    "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=tartiflette"
-  },
-  {
-   "sujet": "champignon",
-   "signal": "8 messages cette semaine sur les réseaux (4 la semaine d'avant)",
-   "idee": "Rendre « champignon » plus visible en rayon (bout de gondole, idée recette).",
-   "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=champignon"
+   "lien": "https://bsky.app/search?q=pommes"
   }
  ],
  "reseaux": [
@@ -93,10 +93,10 @@
    "terme": "soupe",
    "type": "recette",
    "saison": false,
-   "semaine": 98,
+   "semaine": 99,
    "avant": 93,
-   "bluesky": 91,
-   "mastodon": 7,
+   "bluesky": 93,
+   "mastodon": 6,
    "exemples": [
     {
      "texte": "Le froid est là, et avec lui viennent aussi les soupes ! J'adore en cuisiner et consommer, mais force est de constater qu'à part mon sempiternel velouté au poti",
@@ -104,8 +104,8 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "Un coup de mixer plongeur (à soupe) Et hop!",
-     "lien": "https://bsky.app/profile/lucykitsune.bsky.social/post/3n3wdrfn4722u",
+     "texte": "De toutes façons je trouve le doute lancé un peu comme un cheveu sur la soupe, le sujet en vrai c'est la dialectique pas le doute, parce que le doute existe dan",
+     "lien": "https://bsky.app/profile/romeggo.bsky.social/post/3n3yyai45s22k",
      "reseau": "Bluesky"
     }
    ]
@@ -115,18 +115,18 @@
    "type": "légume",
    "saison": false,
    "semaine": 83,
-   "avant": 90,
+   "avant": 92,
    "bluesky": 83,
    "mastodon": 0,
    "exemples": [
     {
-     "texte": "#Photography #Photographie #UnJourUnePhoto #Photocember 05/12 : Damier Un damier gourmand pour revisiter la salade estivale en un jeu de cubes colorés. 🟥🟩🟧🟥",
-     "lien": "https://bsky.app/profile/prolettres.bsky.social/post/3n3vejz4kfc2n",
+     "texte": "Tortellinis au boeuf sauce rosée, salade jardinière, vin. Et ce n’est pas moi qui fait à souper.",
+     "lien": "https://bsky.app/profile/lablondehermine.bsky.social/post/3n3xcff6f5c2l",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Resto ... Soupe aux pois Salade grec Fish ans Chip Et là Retour à la maison Smirnoff Ice Bonne appétit et bonne soirée",
-     "lien": "https://bsky.app/profile/jbergeron363.bsky.social/post/3n3uxoddfec2k",
+     "texte": "300 ## $a Dépliant, papier gras : papier d'emballage, 1 f. 327 ## $a Pain pita ; viande de kebab ; salade ; tomates ; oignons ; frites ; ketchup ; mayonnaise 33",
+     "lien": "https://bsky.app/profile/sudocgenyco.bsky.social/post/3n3wzhnu2h22y",
      "reseau": "Bluesky"
     }
    ]
@@ -135,14 +135,14 @@
    "terme": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 43,
-   "avant": 35,
-   "bluesky": 42,
-   "mastodon": 1,
+   "semaine": 50,
+   "avant": 33,
+   "bluesky": 47,
+   "mastodon": 3,
    "exemples": [
     {
-     "texte": "#RecetteDuJour #Pommes 5 décembre Dessert www.regal.fr/recettes/des...",
-     "lien": "https://bsky.app/profile/marie-anne86.bsky.social/post/3n3w7a7nkws2o",
+     "texte": "Purée saucisse, gratins de pommes terre façon raclette et gâteau et yaourt nature 😉",
+     "lien": "https://bsky.app/profile/pepez.bsky.social/post/3n3yyier3ks2w",
      "reseau": "Bluesky"
     }
    ]
@@ -151,19 +151,19 @@
    "terme": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 23,
-   "avant": 21,
-   "bluesky": 23,
+   "semaine": 27,
+   "avant": 19,
+   "bluesky": 27,
    "mastodon": 0,
    "exemples": [
     {
-     "texte": "Kink-december Jour 2 : Chisato et le gâteau Elle n'a pas pu résister à cette petite cerise aussi colorée que ses yeux et ses joues quand elle te la vole avec do",
-     "lien": "https://bsky.app/profile/jaxpomni07.bsky.social/post/3n3pebign422n",
+     "texte": "Mince ! Mais pas de débat sur \"la cerise, c'est pas la recette d'origine \" ou \"la crème pâtissière c'est trop sucrée\". Flûte.",
+     "lien": "https://bsky.app/profile/chatnoirfrbe.be/post/3n3x6ximf6k2c",
      "reseau": "Bluesky"
     },
     {
-     "texte": "« Je vous propose une petite cerise sur ce gros tas de merde. Attention, si vous mangez pas tout ce bel étron vous serez privé de cerise. »",
-     "lien": "https://bsky.app/profile/adrien-kwikwaju.bsky.social/post/3n3wgtuivhc2b",
+     "texte": "Kink-december Jour 2 : Chisato et le gâteau Elle n'a pas pu résister à cette petite cerise aussi colorée que ses yeux et ses joues quand elle te la vole avec do",
+     "lien": "https://bsky.app/profile/jaxpomni07.bsky.social/post/3n3pebign422n",
      "reseau": "Bluesky"
     }
    ]
@@ -172,40 +172,14 @@
    "terme": "raclette",
    "type": "recette",
    "saison": false,
-   "semaine": 13,
-   "avant": 15,
-   "bluesky": 13,
+   "semaine": 17,
+   "avant": 14,
+   "bluesky": 17,
    "mastodon": 0,
    "exemples": [
     {
-     "texte": "Pour nous avoir donné la *vraie* recette de la raclette, tout est pardonné.",
-     "lien": "https://bsky.app/profile/christopheml.fr/post/3n3meeg6xx22u",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Je propose le couscasschouclette, une recette à base de couscous, cassoulet, choucroute et raclette. Léa et Raphaël n'ont qu'à le goûter avant de le proposer av",
-     "lien": "https://bsky.app/profile/danyfab.bsky.social/post/3n3m3yhhljs22",
-     "reseau": "Bluesky"
-    }
-   ]
-  },
-  {
-   "terme": "poire",
-   "type": "fruit",
-   "saison": true,
-   "semaine": 11,
-   "avant": 10,
-   "bluesky": 11,
-   "mastodon": 0,
-   "exemples": [
-    {
-     "texte": "#Gazouillisdetwhuitheure : À Poiroux, le poivrot vendeur de poivrons mange la poire au poireau poivré arrosée de poiré, au désespoir de sa femme la poissonnière",
-     "lien": "https://bsky.app/profile/arielstraboni.bsky.social/post/3n3t7teuzac22",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Un petit sandwich saumon avocat, tout seul... et la tarte poire chocolat bien sûr. #gayfr",
-     "lien": "https://bsky.app/profile/barbapulpe.gayfr.social.ap.brid.gy/post/3n3opmzissn22",
+     "texte": "Soupe à l'oignon à la raclette est-ce que je suis pas la plus grosse kiffeuse de France",
+     "lien": "https://bsky.app/profile/luleean.bsky.social/post/3n3wzjug4b22o",
      "reseau": "Bluesky"
     }
    ]
@@ -214,9 +188,9 @@
    "terme": "compote",
    "type": "recette",
    "saison": false,
-   "semaine": 11,
-   "avant": 20,
-   "bluesky": 11,
+   "semaine": 15,
+   "avant": 18,
+   "bluesky": 15,
    "mastodon": 0,
    "exemples": [
     {
@@ -225,8 +199,29 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Après 1 an et demie d'école, on commence à manquer d'imagination pour le dessins sur le pot de compote ¯\\_(ツ)_/¯",
-     "lien": "https://bsky.app/profile/olivier.gopyrate.com/post/3n3troisi7c2d",
+     "texte": "On peut aussi en mettre dans la compote si elle est trop acide. Le bicarbonate est l'un des principaux ingrédients des médicaments anti reflux comme le maalox.",
+     "lien": "https://bsky.app/profile/filledimbecile.eurosky.social/post/3n3yv4pi3s22w",
+     "reseau": "Bluesky"
+    }
+   ]
+  },
+  {
+   "terme": "poire",
+   "type": "fruit",
+   "saison": true,
+   "semaine": 12,
+   "avant": 10,
+   "bluesky": 12,
+   "mastodon": 0,
+   "exemples": [
+    {
+     "texte": "C’est faux vous avez deux types de dessert, le dessert qu’on va dire cuisinier une poire caramélisée avec un sorbet a une liqueur de poire ou même la tarte tati",
+     "lien": "https://bsky.app/profile/julien-lapalus.bsky.social/post/3n3y74lfia22b",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "#Gazouillisdetwhuitheure : À Poiroux, le poivrot vendeur de poivrons mange la poire au poireau poivré arrosée de poiré, au désespoir de sa femme la poissonnière",
+     "lien": "https://bsky.app/profile/arielstraboni.bsky.social/post/3n3t7teuzac22",
      "reseau": "Bluesky"
     }
    ]
@@ -235,35 +230,77 @@
    "terme": "framboise",
    "type": "fruit",
    "saison": false,
-   "semaine": 8,
+   "semaine": 9,
    "avant": 3,
    "bluesky": 8,
-   "mastodon": 0,
+   "mastodon": 1,
    "exemples": [
+    {
+     "texte": "Découvrez notre sélection : \"Bûches de Noël maison : roulées, fruitées ou au chocolat\" - Bûche roulée chocolat au lait sésame noir et yuzu, par LesPetitesChouqu",
+     "lien": "https://mastodon.social/@chefsimon/117734073815431128",
+     "reseau": "Mastodon"
+    },
     {
      "texte": "On a commencé par un déjeuner coréen chez Sam Chic. On s'est fait plaisir avec du vin de framboise noire et des desserts mais sinon leur formule du midi est car",
      "lien": "https://bsky.app/profile/poissonfa.bsky.social/post/3n3uilcmud22c",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Tu me considères traîtresse pour une chanson ?!? C'est contre tes valeurs Framboise, ressaisis toi sinon je t'envoie une tarte 🫵 (aux fruits des bois)",
-     "lien": "https://bsky.app/profile/lise-l.bsky.social/post/3n3idifqlks2o",
      "reseau": "Bluesky"
     }
    ]
   },
   {
-   "terme": "champignon",
+   "terme": "fraise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 8,
+   "avant": 6,
+   "bluesky": 8,
+   "mastodon": 0,
+   "exemples": [
+    {
+     "texte": "La tarte à la fraise est vraiment le voigt-kampf de la vraie vie.",
+     "lien": "https://bsky.app/profile/djonne.eurosky.social/post/3n3vzzqsz4c2d",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Daïquiri à la fraise — ingrédients : Rhum blanc, jus de citron vert frais, sirop de sucre, fraise. L'abus d'alcool est dangereux pour la santé. À consommer avec",
+     "lien": "https://bsky.app/profile/youcocktail.com/post/3n3rsthbijt2s",
+     "reseau": "Bluesky"
+    }
+   ]
+  },
+  {
+   "terme": "patate douce",
+   "type": "légume",
+   "saison": false,
+   "semaine": 8,
+   "avant": 3,
+   "bluesky": 7,
+   "mastodon": 1,
+   "exemples": [
+    {
+     "texte": "Gaufres à la patate douce Des gaufres sympa pour un repas salé. # vegetarien https:// cuisine.social/dmathieu/r/gauf res-a-la-patate-douce",
+     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Mais quelle horreur 😱. Voir ça pendant que clapote sous mes yeux une poêlée pomme de terres, oignons et patate douce accompagnée d'un filet de poulet au lait d",
+     "lien": "https://bsky.app/profile/citoyen63.bsky.social/post/3n3ykrrlf422n",
+     "reseau": "Bluesky"
+    }
+   ]
+  },
+  {
+   "terme": "potimarron",
    "type": "légume",
    "saison": false,
    "semaine": 8,
    "avant": 4,
-   "bluesky": 3,
-   "mastodon": 5,
+   "bluesky": 5,
+   "mastodon": 3,
    "exemples": [
     {
-     "texte": "Comme de la crème de champignon ou une tarte au potiron ahah (oui c'était super bon)",
-     "lien": "https://bsky.app/profile/yohansauvage.eurosky.social/post/3n3jjjfl4z22j",
+     "texte": "Découvrez notre article : \"Menu : nos recettes pour la semaine du 7 au 11 décembre 2026\" - Les meilleures lasagnes bolognaise de maman, par Cuisine et Création ",
+     "lien": "https://bsky.app/profile/chefsimon.bsky.social/post/3n3ynumchhc7u",
      "reseau": "Bluesky"
     }
    ]
@@ -288,48 +325,6 @@
      "reseau": "Bluesky"
     }
    ]
-  },
-  {
-   "terme": "fraise",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 7,
-   "avant": 7,
-   "bluesky": 7,
-   "mastodon": 0,
-   "exemples": [
-    {
-     "texte": "La tarte à la fraise est vraiment le voigt-kampf de la vraie vie.",
-     "lien": "https://bsky.app/profile/djonne.eurosky.social/post/3n3vzzqsz4c2d",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Daïquiri à la fraise — ingrédients : Rhum blanc, jus de citron vert frais, sirop de sucre, fraise. L'abus d'alcool est dangereux pour la santé. À consommer avec",
-     "lien": "https://bsky.app/profile/youcocktail.com/post/3n3rsthbijt2s",
-     "reseau": "Bluesky"
-    }
-   ]
-  },
-  {
-   "terme": "patate douce",
-   "type": "légume",
-   "saison": false,
-   "semaine": 6,
-   "avant": 4,
-   "bluesky": 5,
-   "mastodon": 1,
-   "exemples": [
-    {
-     "texte": "Gaufres à la patate douce Des gaufres sympa pour un repas salé. # vegetarien https:// cuisine.social/dmathieu/r/gauf res-a-la-patate-douce",
-     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Bêta-carotène : la patate douce arrive devant la carotte dans le classement, avec 21 000 µg par assiette de 200 g. Les légumes colorés offrent plusieurs autres ",
-     "lien": "https://bsky.app/profile/docteurfitness.bsky.social/post/3n3ucfcu3c72h",
-     "reseau": "Bluesky"
-    }
-   ]
   }
  ],
  "sources": {
@@ -342,20 +337,20 @@
    "sujet": "soupe",
    "type": "recette",
    "saison": false,
-   "semaine": 98,
+   "semaine": 99,
    "avant": 93,
    "sens": "stable",
-   "evolution": 5,
+   "evolution": 6,
    "force": 100,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 91,
+     "n": 93,
      "lien": "https://bsky.app/search?q=soupe"
     },
     {
      "nom": "Mastodon",
-     "n": 7,
+     "n": 6,
      "lien": "https://piaille.fr/@lalangoustine/117727776634119415"
     }
    ],
@@ -366,12 +361,12 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "Un coup de mixer plongeur (à soupe) Et hop!",
-     "lien": "https://bsky.app/profile/lucykitsune.bsky.social/post/3n3wdrfn4722u",
+     "texte": "De toutes façons je trouve le doute lancé un peu comme un cheveu sur la soupe, le sujet en vrai c'est la dialectique pas le doute, parce que le doute existe dan",
+     "lien": "https://bsky.app/profile/romeggo.bsky.social/post/3n3yyai45s22k",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "98 messages cette semaine sur les réseaux (93 la semaine d'avant)",
+   "signal": "99 messages cette semaine sur les réseaux (93 la semaine d'avant)",
    "resume": "On en parle autant que la semaine dernière.",
    "idee": "Implantation croisée « soupe » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
@@ -382,9 +377,9 @@
    "type": "légume",
    "saison": false,
    "semaine": 83,
-   "avant": 90,
+   "avant": 92,
    "sens": "stable",
-   "evolution": -8,
+   "evolution": -10,
    "force": 92,
    "sources": [
     {
@@ -395,17 +390,17 @@
    ],
    "exemples": [
     {
-     "texte": "#Photography #Photographie #UnJourUnePhoto #Photocember 05/12 : Damier Un damier gourmand pour revisiter la salade estivale en un jeu de cubes colorés. 🟥🟩🟧🟥",
-     "lien": "https://bsky.app/profile/prolettres.bsky.social/post/3n3vejz4kfc2n",
+     "texte": "Tortellinis au boeuf sauce rosée, salade jardinière, vin. Et ce n’est pas moi qui fait à souper.",
+     "lien": "https://bsky.app/profile/lablondehermine.bsky.social/post/3n3xcff6f5c2l",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Resto ... Soupe aux pois Salade grec Fish ans Chip Et là Retour à la maison Smirnoff Ice Bonne appétit et bonne soirée",
-     "lien": "https://bsky.app/profile/jbergeron363.bsky.social/post/3n3uxoddfec2k",
+     "texte": "300 ## $a Dépliant, papier gras : papier d'emballage, 1 f. 327 ## $a Pain pita ; viande de kebab ; salade ; tomates ; oignons ; frites ; ketchup ; mayonnaise 33",
+     "lien": "https://bsky.app/profile/sudocgenyco.bsky.social/post/3n3wzhnu2h22y",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "83 messages cette semaine sur les réseaux (90 la semaine d'avant)",
+   "signal": "83 messages cette semaine sur les réseaux (92 la semaine d'avant)",
    "resume": "On en parle autant que la semaine dernière.",
    "idee": "Rendre « salade » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
@@ -415,31 +410,31 @@
    "sujet": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 43,
-   "avant": 35,
+   "semaine": 50,
+   "avant": 33,
    "sens": "hausse",
-   "evolution": 23,
-   "force": 66,
+   "evolution": 52,
+   "force": 71,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 42,
+     "n": 47,
      "lien": "https://bsky.app/search?q=pommes"
     },
     {
      "nom": "Mastodon",
-     "n": 1,
+     "n": 3,
      "lien": ""
     }
    ],
    "exemples": [
     {
-     "texte": "#RecetteDuJour #Pommes 5 décembre Dessert www.regal.fr/recettes/des...",
-     "lien": "https://bsky.app/profile/marie-anne86.bsky.social/post/3n3w7a7nkws2o",
+     "texte": "Purée saucisse, gratins de pommes terre façon raclette et gâteau et yaourt nature 😉",
+     "lien": "https://bsky.app/profile/pepez.bsky.social/post/3n3yyier3ks2w",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "43 messages cette semaine sur les réseaux (35 la semaine d'avant)",
+   "signal": "50 messages cette semaine sur les réseaux (33 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Mettre « pommes » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
@@ -449,32 +444,32 @@
    "sujet": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 23,
-   "avant": 21,
-   "sens": "stable",
-   "evolution": 10,
-   "force": 48,
+   "semaine": 27,
+   "avant": 19,
+   "sens": "hausse",
+   "evolution": 42,
+   "force": 52,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 23,
+     "n": 27,
      "lien": "https://bsky.app/search?q=cerise"
     }
    ],
    "exemples": [
     {
-     "texte": "Kink-december Jour 2 : Chisato et le gâteau Elle n'a pas pu résister à cette petite cerise aussi colorée que ses yeux et ses joues quand elle te la vole avec do",
-     "lien": "https://bsky.app/profile/jaxpomni07.bsky.social/post/3n3pebign422n",
+     "texte": "Mince ! Mais pas de débat sur \"la cerise, c'est pas la recette d'origine \" ou \"la crème pâtissière c'est trop sucrée\". Flûte.",
+     "lien": "https://bsky.app/profile/chatnoirfrbe.be/post/3n3x6ximf6k2c",
      "reseau": "Bluesky"
     },
     {
-     "texte": "« Je vous propose une petite cerise sur ce gros tas de merde. Attention, si vous mangez pas tout ce bel étron vous serez privé de cerise. »",
-     "lien": "https://bsky.app/profile/adrien-kwikwaju.bsky.social/post/3n3wgtuivhc2b",
+     "texte": "Kink-december Jour 2 : Chisato et le gâteau Elle n'a pas pu résister à cette petite cerise aussi colorée que ses yeux et ses joues quand elle te la vole avec do",
+     "lien": "https://bsky.app/profile/jaxpomni07.bsky.social/post/3n3pebign422n",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "23 messages cette semaine sur les réseaux (21 la semaine d'avant)",
-   "resume": "On en parle autant que la semaine dernière.",
+   "signal": "27 messages cette semaine sur les réseaux (19 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Rendre « cerise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
@@ -483,83 +478,44 @@
    "sujet": "raclette",
    "type": "recette",
    "saison": false,
-   "semaine": 13,
-   "avant": 15,
-   "sens": "baisse",
-   "evolution": -13,
-   "force": 36,
+   "semaine": 17,
+   "avant": 14,
+   "sens": "hausse",
+   "evolution": 21,
+   "force": 41,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 13,
+     "n": 17,
      "lien": "https://bsky.app/search?q=raclette"
     }
    ],
    "exemples": [
     {
-     "texte": "Pour nous avoir donné la *vraie* recette de la raclette, tout est pardonné.",
-     "lien": "https://bsky.app/profile/christopheml.fr/post/3n3meeg6xx22u",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Je propose le couscasschouclette, une recette à base de couscous, cassoulet, choucroute et raclette. Léa et Raphaël n'ont qu'à le goûter avant de le proposer av",
-     "lien": "https://bsky.app/profile/danyfab.bsky.social/post/3n3m3yhhljs22",
+     "texte": "Soupe à l'oignon à la raclette est-ce que je suis pas la plus grosse kiffeuse de France",
+     "lien": "https://bsky.app/profile/luleean.bsky.social/post/3n3wzjug4b22o",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "13 messages cette semaine sur les réseaux (15 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
+   "signal": "17 messages cette semaine sur les réseaux (14 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Implantation croisée « raclette » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
   },
   {
    "id": "B6",
-   "sujet": "poire",
-   "type": "fruit",
-   "saison": true,
-   "semaine": 11,
-   "avant": 10,
-   "sens": "hausse",
-   "evolution": 10,
-   "force": 34,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 11,
-     "lien": "https://bsky.app/search?q=poire"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "#Gazouillisdetwhuitheure : À Poiroux, le poivrot vendeur de poivrons mange la poire au poireau poivré arrosée de poiré, au désespoir de sa femme la poissonnière",
-     "lien": "https://bsky.app/profile/arielstraboni.bsky.social/post/3n3t7teuzac22",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Un petit sandwich saumon avocat, tout seul... et la tarte poire chocolat bien sûr. #gayfr",
-     "lien": "https://bsky.app/profile/barbapulpe.gayfr.social.ap.brid.gy/post/3n3opmzissn22",
-     "reseau": "Bluesky"
-    }
-   ],
-   "signal": "11 messages cette semaine sur les réseaux (10 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Mettre « poire » en tête de rayon avec une idée recette : produit en pleine saison.",
-   "ia": false
-  },
-  {
-   "id": "B7",
    "sujet": "compote",
    "type": "recette",
    "saison": false,
-   "semaine": 11,
-   "avant": 20,
+   "semaine": 15,
+   "avant": 18,
    "sens": "baisse",
-   "evolution": -45,
-   "force": 34,
+   "evolution": -17,
+   "force": 39,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 11,
+     "n": 15,
      "lien": "https://bsky.app/search?q=compote"
     }
    ],
@@ -570,14 +526,48 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Après 1 an et demie d'école, on commence à manquer d'imagination pour le dessins sur le pot de compote ¯\\_(ツ)_/¯",
-     "lien": "https://bsky.app/profile/olivier.gopyrate.com/post/3n3troisi7c2d",
+     "texte": "On peut aussi en mettre dans la compote si elle est trop acide. Le bicarbonate est l'un des principaux ingrédients des médicaments anti reflux comme le maalox.",
+     "lien": "https://bsky.app/profile/filledimbecile.eurosky.social/post/3n3yv4pi3s22w",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "11 messages cette semaine sur les réseaux (20 la semaine d'avant)",
+   "signal": "15 messages cette semaine sur les réseaux (18 la semaine d'avant)",
    "resume": "On en parle moins que la semaine dernière.",
    "idee": "Implantation croisée « compote » : regrouper les fruits et légumes de la recette avec une fiche recette.",
+   "ia": false
+  },
+  {
+   "id": "B7",
+   "sujet": "poire",
+   "type": "fruit",
+   "saison": true,
+   "semaine": 12,
+   "avant": 10,
+   "sens": "hausse",
+   "evolution": 20,
+   "force": 35,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 12,
+     "lien": "https://bsky.app/search?q=poire"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "C’est faux vous avez deux types de dessert, le dessert qu’on va dire cuisinier une poire caramélisée avec un sorbet a une liqueur de poire ou même la tarte tati",
+     "lien": "https://bsky.app/profile/julien-lapalus.bsky.social/post/3n3y74lfia22b",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "#Gazouillisdetwhuitheure : À Poiroux, le poivrot vendeur de poivrons mange la poire au poireau poivré arrosée de poiré, au désespoir de sa femme la poissonnière",
+     "lien": "https://bsky.app/profile/arielstraboni.bsky.social/post/3n3t7teuzac22",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "12 messages cette semaine sur les réseaux (10 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Mettre « poire » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
   },
   {
@@ -585,71 +575,149 @@
    "sujet": "framboise",
    "type": "fruit",
    "saison": false,
-   "semaine": 8,
+   "semaine": 9,
    "avant": 3,
    "sens": "hausse",
-   "evolution": 167,
-   "force": 29,
+   "evolution": 200,
+   "force": 30,
    "sources": [
     {
      "nom": "Bluesky",
      "n": 8,
      "lien": "https://bsky.app/search?q=framboise"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://mastodon.social/@chefsimon/117734073815431128"
     }
    ],
    "exemples": [
     {
+     "texte": "Découvrez notre sélection : \"Bûches de Noël maison : roulées, fruitées ou au chocolat\" - Bûche roulée chocolat au lait sésame noir et yuzu, par LesPetitesChouqu",
+     "lien": "https://mastodon.social/@chefsimon/117734073815431128",
+     "reseau": "Mastodon"
+    },
+    {
      "texte": "On a commencé par un déjeuner coréen chez Sam Chic. On s'est fait plaisir avec du vin de framboise noire et des desserts mais sinon leur formule du midi est car",
      "lien": "https://bsky.app/profile/poissonfa.bsky.social/post/3n3uilcmud22c",
      "reseau": "Bluesky"
-    },
-    {
-     "texte": "Tu me considères traîtresse pour une chanson ?!? C'est contre tes valeurs Framboise, ressaisis toi sinon je t'envoie une tarte 🫵 (aux fruits des bois)",
-     "lien": "https://bsky.app/profile/lise-l.bsky.social/post/3n3idifqlks2o",
-     "reseau": "Bluesky"
     }
    ],
-   "signal": "8 messages cette semaine sur les réseaux (3 la semaine d'avant)",
+   "signal": "9 messages cette semaine sur les réseaux (3 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Rendre « framboise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
    "id": "B9",
-   "sujet": "champignon",
+   "sujet": "fraise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 8,
+   "avant": 6,
+   "sens": "hausse",
+   "evolution": 33,
+   "force": 28,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 8,
+     "lien": "https://bsky.app/search?q=fraise"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "La tarte à la fraise est vraiment le voigt-kampf de la vraie vie.",
+     "lien": "https://bsky.app/profile/djonne.eurosky.social/post/3n3vzzqsz4c2d",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Daïquiri à la fraise — ingrédients : Rhum blanc, jus de citron vert frais, sirop de sucre, fraise. L'abus d'alcool est dangereux pour la santé. À consommer avec",
+     "lien": "https://bsky.app/profile/youcocktail.com/post/3n3rsthbijt2s",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "8 messages cette semaine sur les réseaux (6 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « fraise » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B10",
+   "sujet": "patate douce",
+   "type": "légume",
+   "saison": false,
+   "semaine": 8,
+   "avant": 3,
+   "sens": "hausse",
+   "evolution": 167,
+   "force": 28,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 7,
+     "lien": "https://bsky.app/search?q=patate%20douce"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Gaufres à la patate douce Des gaufres sympa pour un repas salé. # vegetarien https:// cuisine.social/dmathieu/r/gauf res-a-la-patate-douce",
+     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Mais quelle horreur 😱. Voir ça pendant que clapote sous mes yeux une poêlée pomme de terres, oignons et patate douce accompagnée d'un filet de poulet au lait d",
+     "lien": "https://bsky.app/profile/citoyen63.bsky.social/post/3n3ykrrlf422n",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "8 messages cette semaine sur les réseaux (3 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « patate douce » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B11",
+   "sujet": "potimarron",
    "type": "légume",
    "saison": false,
    "semaine": 8,
    "avant": 4,
    "sens": "hausse",
    "evolution": 100,
-   "force": 29,
+   "force": 28,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 3,
-     "lien": "https://bsky.app/search?q=champignon"
+     "n": 5,
+     "lien": "https://bsky.app/search?q=potimarron"
     },
     {
      "nom": "Mastodon",
-     "n": 5,
+     "n": 3,
      "lien": ""
     }
    ],
    "exemples": [
     {
-     "texte": "Comme de la crème de champignon ou une tarte au potiron ahah (oui c'était super bon)",
-     "lien": "https://bsky.app/profile/yohansauvage.eurosky.social/post/3n3jjjfl4z22j",
+     "texte": "Découvrez notre article : \"Menu : nos recettes pour la semaine du 7 au 11 décembre 2026\" - Les meilleures lasagnes bolognaise de maman, par Cuisine et Création ",
+     "lien": "https://bsky.app/profile/chefsimon.bsky.social/post/3n3ynumchhc7u",
      "reseau": "Bluesky"
     }
    ],
    "signal": "8 messages cette semaine sur les réseaux (4 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « champignon » plus visible en rayon (bout de gondole, idée recette).",
+   "idee": "Rendre « potimarron » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
-   "id": "B10",
+   "id": "B12",
    "sujet": "tomate",
    "type": "légume",
    "saison": false,
@@ -683,122 +751,122 @@
    "ia": false
   },
   {
-   "id": "B11",
-   "sujet": "fraise",
+   "id": "B13",
+   "sujet": "clémentine",
    "type": "fruit",
-   "saison": false,
+   "saison": true,
    "semaine": 7,
-   "avant": 7,
-   "sens": "stable",
-   "evolution": 0,
+   "avant": 0,
+   "sens": "nouveau",
+   "evolution": null,
    "force": 27,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 7,
-     "lien": "https://bsky.app/search?q=fraise"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "La tarte à la fraise est vraiment le voigt-kampf de la vraie vie.",
-     "lien": "https://bsky.app/profile/djonne.eurosky.social/post/3n3vzzqsz4c2d",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Daïquiri à la fraise — ingrédients : Rhum blanc, jus de citron vert frais, sirop de sucre, fraise. L'abus d'alcool est dangereux pour la santé. À consommer avec",
-     "lien": "https://bsky.app/profile/youcocktail.com/post/3n3rsthbijt2s",
-     "reseau": "Bluesky"
-    }
-   ],
-   "signal": "7 messages cette semaine sur les réseaux (7 la semaine d'avant)",
-   "resume": "On en parle autant que la semaine dernière.",
-   "idee": "Rendre « fraise » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B12",
-   "sujet": "patate douce",
-   "type": "légume",
-   "saison": false,
-   "semaine": 6,
-   "avant": 4,
-   "sens": "hausse",
-   "evolution": 50,
-   "force": 25,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 5,
-     "lien": "https://bsky.app/search?q=patate%20douce"
+     "n": 6,
+     "lien": "https://bsky.app/search?q=cl%C3%A9mentine"
     },
     {
      "nom": "Mastodon",
      "n": 1,
-     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce"
+     "lien": "https://pixelfed.fr/p/Saint_GlinGlin/1035156933611738727"
     }
    ],
    "exemples": [
     {
-     "texte": "Gaufres à la patate douce Des gaufres sympa pour un repas salé. # vegetarien https:// cuisine.social/dmathieu/r/gauf res-a-la-patate-douce",
-     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce",
+     "texte": "Fantine aime les clémentines ! Elle les adore. Elle les aime tellement qu'elle pourrait en manger à longueur de journées. Elle rêve d'être une petite souris: el",
+     "lien": "https://pixelfed.fr/p/Saint_GlinGlin/1035156933611738727",
      "reseau": "Mastodon"
     },
     {
-     "texte": "Bêta-carotène : la patate douce arrive devant la carotte dans le classement, avec 21 000 µg par assiette de 200 g. Les légumes colorés offrent plusieurs autres ",
-     "lien": "https://bsky.app/profile/docteurfitness.bsky.social/post/3n3ucfcu3c72h",
+     "texte": "Hello par ici ♥ Voici un petit Dilomentine (dilophosaure x Clémentine) Il est maintenant dispo' à l'adoption (enfin depuis lundi) #art #dessin #drawing #artwork",
+     "lien": "https://bsky.app/profile/kokolat.bsky.social/post/3n3pb5naf7s2j",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "6 messages cette semaine sur les réseaux (4 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « patate douce » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B13",
-   "sujet": "carotte",
-   "type": "légume",
-   "saison": false,
-   "semaine": 5,
-   "avant": 7,
-   "sens": "baisse",
-   "evolution": -29,
-   "force": 23,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 4,
-     "lien": "https://bsky.app/search?q=carotte"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://piaille.fr/@ferme_eclache/117728947428482985"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Panier Amapoêle Mardi 8 décembre : Carotte, Chicorée ou Laitue, Navet, Poireau, Pomme de terre # légumes # bio # amap # agriculture_biologique # paysan # maraîc",
-     "lien": "https://piaille.fr/@ferme_eclache/117728947428482985",
-     "reseau": "Mastodon"
-    }
-   ],
-   "signal": "5 messages cette semaine sur les réseaux (7 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
-   "idee": "Rendre « carotte » plus visible en rayon (bout de gondole, idée recette).",
+   "signal": "7 messages cette semaine sur les réseaux (0 la semaine d'avant)",
+   "resume": "Ce produit apparaît dans les conversations cette semaine.",
+   "idee": "Mettre « clémentine » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
   },
   {
    "id": "B14",
+   "sujet": "champignon",
+   "type": "légume",
+   "saison": false,
+   "semaine": 7,
+   "avant": 5,
+   "sens": "hausse",
+   "evolution": 40,
+   "force": 27,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 2,
+     "lien": "https://bsky.app/search?q=champignon"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 5,
+     "lien": ""
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Comme de la crème de champignon ou une tarte au potiron ahah (oui c'était super bon)",
+     "lien": "https://bsky.app/profile/yohansauvage.eurosky.social/post/3n3jjjfl4z22j",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "7 messages cette semaine sur les réseaux (5 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « champignon » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B15",
+   "sujet": "velouté",
+   "type": "recette",
+   "saison": false,
+   "semaine": 7,
+   "avant": 11,
+   "sens": "baisse",
+   "evolution": -36,
+   "force": 27,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 6,
+     "lien": "https://bsky.app/search?q=velout%C3%A9"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": ""
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Le #GroovePick : Hip-Hop 🎤 De La Soul ( #DeLaSoul). \"Cabin in the Sky\" en double vinyle couleur : boom bap élégant, groove jazzy velouté et casting d'anthologi",
+     "lien": "https://bsky.app/profile/groovepick.bsky.social/post/3n3xbaiauik23",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "7 messages cette semaine sur les réseaux (11 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
+   "idee": "Implantation croisée « velouté » : regrouper les fruits et légumes de la recette avec une fiche recette.",
+   "ia": false
+  },
+  {
+   "id": "B16",
    "sujet": "brocoli",
    "type": "légume",
    "saison": false,
-   "semaine": 5,
+   "semaine": 6,
    "avant": 1,
    "sens": "hausse",
-   "evolution": 400,
-   "force": 23,
+   "evolution": 500,
+   "force": 25,
    "sources": [
     {
      "nom": "Bluesky",
@@ -807,14 +875,14 @@
     },
     {
      "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://lagaziniere850fcs.wordpress.com/2026/12/01/bouillon-brocoli-citron-confit-et-noisettes/"
+     "n": 2,
+     "lien": "https://piaille.fr/@SousleCatalpa/117738937910260853"
     }
    ],
    "exemples": [
     {
-     "texte": "Bouillon brocoli, citron confit et noisettes Les températures diminuent, les villes se parent de lumières et c’est le moment où tout le monde ouvre la première ",
-     "lien": "https://lagaziniere850fcs.wordpress.com/2026/12/01/bouillon-brocoli-citron-confit-et-noisettes/",
+     "texte": "# Cuisine Matinée productive : Galettes de potimarron brocolis curry Falafels Chou rouge aux pommes Truffade On est parés pour la semaine !",
+     "lien": "https://piaille.fr/@SousleCatalpa/117738937910260853",
      "reseau": "Mastodon"
     },
     {
@@ -823,77 +891,9 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "5 messages cette semaine sur les réseaux (1 la semaine d'avant)",
+   "signal": "6 messages cette semaine sur les réseaux (1 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Rendre « brocoli » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B15",
-   "sujet": "melon",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 5,
-   "avant": 2,
-   "sens": "hausse",
-   "evolution": 150,
-   "force": 23,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 5,
-     "lien": "https://bsky.app/search?q=melon"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Après le melon... Mathieu Laine en mission levée de fonds pour le compte de David #Lisnard (Le président d’#Altermind organise des dîners de levée de fonds conf",
-     "lien": "https://bsky.app/profile/christinahell.bsky.social/post/3n3opdlvxzs2f",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Le melon a été divisé en tranches par la nature afin d'être mangé en famille. La citrouille étant plus grosse peut-être mangée avec les voisins. #Taillanmédoc #",
-     "lien": "https://bsky.app/profile/cuisine85.bsky.social/post/3n3iintgc4s2t",
-     "reseau": "Bluesky"
-    }
-   ],
-   "signal": "5 messages cette semaine sur les réseaux (2 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « melon » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B16",
-   "sujet": "clémentine",
-   "type": "fruit",
-   "saison": true,
-   "semaine": 5,
-   "avant": 2,
-   "sens": "hausse",
-   "evolution": 150,
-   "force": 23,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 5,
-     "lien": "https://bsky.app/search?q=cl%C3%A9mentine"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Hello par ici ♥ Voici un petit Dilomentine (dilophosaure x Clémentine) Il est maintenant dispo' à l'adoption (enfin depuis lundi) #art #dessin #drawing #artwork",
-     "lien": "https://bsky.app/profile/kokolat.bsky.social/post/3n3pb5naf7s2j",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "On n’a jamais été aussi proche de #décembre !! Petit #gateau express (dédoublé) à la #clementine #gourmand",
-     "lien": "https://bsky.app/profile/g27marco.bsky.social/post/3n3k2za4wuk22",
-     "reseau": "Bluesky"
-    }
-   ],
-   "signal": "5 messages cette semaine sur les réseaux (2 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Mettre « clémentine » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
   }
  ]
