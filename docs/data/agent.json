@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T09:44:54.886Z",
+ "maj": "2026-12-08T10:00:44.701Z",
  "mois": "décembre",
  "mode": "regles",
  "essentiel": [
@@ -81,11 +81,11 @@
    "lien": "https://bsky.app/search?q=raisin"
   },
   {
-   "sujet": "pastèque",
-   "signal": "8 messages cette semaine sur les réseaux (4 la semaine d'avant)",
-   "idee": "Rendre « pastèque » plus visible en rayon (bout de gondole, idée recette).",
+   "sujet": "fraise",
+   "signal": "18 messages cette semaine sur les réseaux (12 la semaine d'avant)",
+   "idee": "Rendre « fraise » plus visible en rayon (bout de gondole, idée recette).",
    "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=past%C3%A8que"
+   "lien": "https://bsky.app/search?q=fraise"
   }
  ],
  "reseaux": [
@@ -149,7 +149,7 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Rouler de pommes de terre 🥔 (Jeremlaura_, 210 318 vues)",
+     "texte": "Rouler de pommes de terre 🥔 (Jeremlaura_, 210 407 vues)",
      "lien": "https://www.youtube.com/watch?v=Nco6vg3UoCI",
      "reseau": "YouTube"
     }
@@ -205,6 +205,33 @@
    ]
   },
   {
+   "terme": "fraise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 18,
+   "avant": 12,
+   "bluesky": 10,
+   "mastodon": 0,
+   "youtube": 8,
+   "exemples": [
+    {
+     "texte": "🔥 Moulin à café Manuel 1Zpresso J Platine avec assemblage Fraise conique en acier inoxydable (Vendeur Tiers) 111.20 € #BonPlan #BonPlanCourses #Promo",
+     "lien": "https://bsky.app/profile/chasseurdedeals.bsky.social/post/3n44657rfyz26",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "#aventkry Oh là là aujourd'hui c'est apparemment le jour de chance : c'était la plus grande case du calendrier et j'ai eu un long bâton de fruitella et deux min",
+     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n43jaumy7k27",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu ! (Cookrate - Gâteaux, 10 019 vues)",
+     "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
+     "reseau": "YouTube"
+    }
+   ]
+  },
+  {
    "terme": "butternut",
    "type": "légume",
    "saison": false,
@@ -225,35 +252,8 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Butternut Squash Mille-Feuille with Fig & Walnut Cheese 🧡✨ #butternut #butternutsquash (Charlie ma Vie, 101 708 vues)",
+     "texte": "Butternut Squash Mille-Feuille with Fig & Walnut Cheese 🧡✨ #butternut #butternutsquash (Charlie ma Vie, 101 854 vues)",
      "lien": "https://www.youtube.com/watch?v=oHbGQ2X4AUQ",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
-   "terme": "fraise",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 16,
-   "avant": 12,
-   "bluesky": 10,
-   "mastodon": 0,
-   "youtube": 6,
-   "exemples": [
-    {
-     "texte": "🔥 Moulin à café Manuel 1Zpresso J Platine avec assemblage Fraise conique en acier inoxydable (Vendeur Tiers) 111.20 € #BonPlan #BonPlanCourses #Promo",
-     "lien": "https://bsky.app/profile/chasseurdedeals.bsky.social/post/3n44657rfyz26",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "#aventkry Oh là là aujourd'hui c'est apparemment le jour de chance : c'était la plus grande case du calendrier et j'ai eu un long bâton de fruitella et deux min",
-     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n43jaumy7k27",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu ! (Cookrate - Gâteaux, 10 012 vues)",
-     "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
      "reseau": "YouTube"
     }
    ]
@@ -328,8 +328,8 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Recette de BÛCHE DE NOËL NOISETTE & CLÉMENTINE 🍊 | Gourmande, fondante et croustillante ! 🎄 (JustInCooking, 22 686 vues)",
-     "lien": "https://www.youtube.com/watch?v=E8n0afiRvvk",
+     "texte": "SAINT JACQUES AUX CLÉMENTINES 🍊🎄 (Leah, 54 874 vues)",
+     "lien": "https://www.youtube.com/watch?v=FZoWma0aYto",
      "reseau": "YouTube"
     }
    ]
@@ -350,7 +350,7 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "PIZZA 4 QUESOS CON O SIN TOMATE? 🍕🧀 #chefroberta #recetas #pizza (Chef Roberta Official, 74 766 vues)",
+     "texte": "PIZZA 4 QUESOS CON O SIN TOMATE? 🍕🧀 #chefroberta #recetas #pizza (Chef Roberta Official, 74 796 vues)",
      "lien": "https://www.youtube.com/watch?v=UneaUK1UvGs",
      "reseau": "YouTube"
     }
@@ -415,10 +415,479 @@
   ],
   "pinterest": []
  },
+ "recettes": {
+  "Tomate": [
+   {
+    "titre": "Du concentré de tomate sans aucune cuisson 🍅 #shorts",
+    "chaine": "Symbole",
+    "vues": 45562,
+    "lien": "https://www.youtube.com/watch?v=6Fq1c5VNeGs",
+    "image": "https://i.ytimg.com/vi/6Fq1c5VNeGs/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Courgette": [
+   {
+    "titre": "Soupe de courgettes à la crème légère 🍵",
+    "chaine": "Jima fit fat ",
+    "vues": 4227,
+    "lien": "https://www.youtube.com/watch?v=CMGs_o246_w",
+    "image": "https://i.ytimg.com/vi/CMGs_o246_w/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Velouté de courgettes | Nonna Lalla x SILVERCREST",
+    "chaine": "SILVERCREST FR",
+    "vues": 2581,
+    "lien": "https://www.youtube.com/watch?v=4OOUP2OQc6c",
+    "image": "https://i.ytimg.com/vi/4OOUP2OQc6c/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Recette de Bricks Fêta Courgette ✨ Arrêtez de manger des bricks grasses pour le Ramadan",
+    "chaine": "Nessy Food",
+    "vues": 1313,
+    "lien": "https://www.youtube.com/watch?v=IWl6uBEshfw",
+    "image": "https://i.ytimg.com/vi/IWl6uBEshfw/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Aubergine": [
+   {
+    "titre": "IDÉE DE RECETTE A BASE D’AUBERGINES POUR LES FÊTES DE DÉCEMBRE ",
+    "chaine": "Yao Raissa",
+    "vues": 5101,
+    "lien": "https://www.youtube.com/watch?v=-nhNT3BQReg",
+    "image": "https://i.ytimg.com/vi/-nhNT3BQReg/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Poivron": [
+   {
+    "titre": "Tartine Poivron 🌶️ #recette  #noel #apéritif",
+    "chaine": "By Hilarie",
+    "vues": 1235,
+    "lien": "https://www.youtube.com/watch?v=Ql9_PaRz8d8",
+    "image": "https://i.ytimg.com/vi/Ql9_PaRz8d8/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Délicieuse recette de viande en sauce aux oignons, poivrons et carottes ! #food  😋",
+    "chaine": "Les saveurs du Monde",
+    "vues": 638,
+    "lien": "https://www.youtube.com/watch?v=3Xa142VJIpk",
+    "image": "https://i.ytimg.com/vi/3Xa142VJIpk/mqdefault.jpg",
+    "avec": [
+     "Carotte"
+    ]
+   },
+   {
+    "titre": "Feuilleté aux 3 poivrons : une recette facile, croustillante et pleine de saveurs",
+    "chaine": "La Table d'Amel",
+    "vues": 547,
+    "lien": "https://www.youtube.com/watch?v=S8sr06QZqcY",
+    "image": "https://i.ytimg.com/vi/S8sr06QZqcY/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Concombre": [
+   {
+    "titre": "Recette de salade de concombre",
+    "chaine": "kfkfoodandgrill",
+    "vues": 1117,
+    "lien": "https://www.youtube.com/watch?v=SY8bN3FB680",
+    "image": "https://i.ytimg.com/vi/SY8bN3FB680/mqdefault.jpg",
+    "avec": [
+     "Salade"
+    ]
+   }
+  ],
+  "Carotte": [
+   {
+    "titre": "Carotte cake healthy protéiné sans whey ! (parfait pour les fringales)",
+    "chaine": "Sananas",
+    "vues": 32286,
+    "lien": "https://www.youtube.com/watch?v=afpmDDuL8aE",
+    "image": "https://i.ytimg.com/vi/afpmDDuL8aE/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "La recette simple et rapide du gâteau à la carotte moelleux",
+    "chaine": "Les Délices d'Élise",
+    "vues": 3801,
+    "lien": "https://www.youtube.com/watch?v=768WG-IzQ2Q",
+    "image": "https://i.ytimg.com/vi/768WG-IzQ2Q/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Le hachis parmentier bœuf carottes bien gratiné de maman!  #cuisine #bonnecuisine #youtubefood",
+    "chaine": "Les recettes de Meghy",
+    "vues": 2722,
+    "lien": "https://www.youtube.com/watch?v=a5oQO_A_iEo",
+    "image": "https://i.ytimg.com/vi/a5oQO_A_iEo/mqdefault.jpg",
+    "avec": [
+     "Pomme"
+    ]
+   }
+  ],
+  "Pomme de terre": [
+   {
+    "titre": "Mille-feuille de pomme de terre",
+    "chaine": "Geoffrey Cornet",
+    "vues": 289904,
+    "lien": "https://www.youtube.com/watch?v=5uaZObbfRtA",
+    "image": "https://i.ytimg.com/vi/5uaZObbfRtA/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Endive": [
+   {
+    "titre": "ENDIVES BRAISÉES AUX OIGNONS, Recette végétarienne facile",
+    "chaine": "POPOTE et POTAGER",
+    "vues": 5355,
+    "lien": "https://www.youtube.com/watch?v=Js9uB3q5pX0",
+    "image": "https://i.ytimg.com/vi/Js9uB3q5pX0/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Salade d'endive délicieuse",
+    "chaine": "Noémie",
+    "vues": 1246,
+    "lien": "https://www.youtube.com/watch?v=aiih-2eXijs",
+    "image": "https://i.ytimg.com/vi/aiih-2eXijs/mqdefault.jpg",
+    "avec": [
+     "Salade"
+    ]
+   },
+   {
+    "titre": "Snack healthy en 5 minutes : des barquettes d’endives riches en protéines ! #shorts",
+    "chaine": "Perle Du Nord",
+    "vues": 973,
+    "lien": "https://www.youtube.com/watch?v=de5-I3-txMg",
+    "image": "https://i.ytimg.com/vi/de5-I3-txMg/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Épinard": [
+   {
+    "titre": "Tourte aux épinards: les coulisses",
+    "chaine": "Manger Mieux pour aller Bien - by Sarah ",
+    "vues": 2804,
+    "lien": "https://www.youtube.com/watch?v=zYLJ2l5yu8U",
+    "image": "https://i.ytimg.com/vi/zYLJ2l5yu8U/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "ONE POT POULET CRÉMEUX AUX TOMATES SÉCHÉES ET ÉPINARDS 🥘  #recette #recettefacile #recetterapide",
+    "chaine": "Demotivateur Food",
+    "vues": 1786,
+    "lien": "https://www.youtube.com/watch?v=c7iB-W4nTHc",
+    "image": "https://i.ytimg.com/vi/c7iB-W4nTHc/mqdefault.jpg",
+    "avec": [
+     "Tomate"
+    ]
+   },
+   {
+    "titre": "Épinards + lardons. Un bol de riz simple et gourmand !  #recettefacile #cuisinecoreenne #kfood #시금치",
+    "chaine": "À Table, la Corée !",
+    "vues": 1222,
+    "lien": "https://www.youtube.com/watch?v=u1j1XSwqfek",
+    "image": "https://i.ytimg.com/vi/u1j1XSwqfek/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Radis": [
+   {
+    "titre": "Recette facile Carpaccio de radis 🫜 #fyp #kitchen #cooking #pourtoi",
+    "chaine": "I&M",
+    "vues": 638,
+    "lien": "https://www.youtube.com/watch?v=PmN4-ldKMUs",
+    "image": "https://i.ytimg.com/vi/PmN4-ldKMUs/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Betterave": [
+   {
+    "titre": "MÉLANGEZ L’HUILE D’OLIVE AVEC DE LA BETTERAVE ! 😱 SHEIKH ASSIM AL HAKEEM : UNE RECETTE QUE TOUTES",
+    "chaine": "Parole Du Coran",
+    "vues": 1980,
+    "lien": "https://www.youtube.com/watch?v=EQkl5D8BBY0",
+    "image": "https://i.ytimg.com/vi/EQkl5D8BBY0/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "6/24 Patate douce et tartare de betterave #betterave #bouchées #recette #aperitif #noël",
+    "chaine": "Maison Arquéon",
+    "vues": 1415,
+    "lien": "https://www.youtube.com/watch?v=LA8RD3sZBRY",
+    "image": "https://i.ytimg.com/vi/LA8RD3sZBRY/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Fraise": [
+   {
+    "titre": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu !",
+    "chaine": "Cookrate - Gâteaux",
+    "vues": 10019,
+    "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
+    "image": "https://i.ytimg.com/vi/TzddZOQSnB0/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Recette de gâteau à la fraise  #recette",
+    "chaine": "C'est Meh !",
+    "vues": 6006,
+    "lien": "https://www.youtube.com/watch?v=UT-aKK1QZTE",
+    "image": "https://i.ytimg.com/vi/UT-aKK1QZTE/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Bûche de Noël aux fraises (sans cuisson)",
+    "chaine": "Trois fois par jour (par Marilou)",
+    "vues": 2851,
+    "lien": "https://www.youtube.com/watch?v=ndpdSOVQZh0",
+    "image": "https://i.ytimg.com/vi/ndpdSOVQZh0/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Framboise": [
+   {
+    "titre": "Ma bûche framboise-pistache SIMPLE et inratable 🎄✨🍴  #recettenoel #noel",
+    "chaine": "Ysaline",
+    "vues": 13171,
+    "lien": "https://www.youtube.com/watch?v=OEgD2xed96g",
+    "image": "https://i.ytimg.com/vi/OEgD2xed96g/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Buche de Noël chocolat framboise ⭐️🍫🎄",
+    "chaine": "Axelle - Les petits délices",
+    "vues": 1893,
+    "lien": "https://www.youtube.com/watch?v=ZxWsTLBiHr4",
+    "image": "https://i.ytimg.com/vi/ZxWsTLBiHr4/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Buche de noël framboise citron 💕",
+    "chaine": "Axelle - Les petits délices",
+    "vues": 1645,
+    "lien": "https://www.youtube.com/watch?v=U6HeZGpjlZw",
+    "image": "https://i.ytimg.com/vi/U6HeZGpjlZw/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Myrtille": [
+   {
+    "titre": "Gâteau Citron & Myrtille SANS CUISSON - Trop Facile et Trop Bon !",
+    "chaine": "Batailles 4€ ",
+    "vues": 315,
+    "lien": "https://www.youtube.com/watch?v=EhGK_sPeGc0",
+    "image": "https://i.ytimg.com/vi/EhGK_sPeGc0/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Recette Facile TARTE aux MYRTILLES 🥧🫐🥥",
+    "chaine": "Mes Recettes Préférées &+",
+    "vues": 253,
+    "lien": "https://www.youtube.com/watch?v=_jIxOco4rf8",
+    "image": "https://i.ytimg.com/vi/_jIxOco4rf8/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Smoothie myrtille-kefirIngrédients : myrtilles, kefir. #smoothie #gouter #recette",
+    "chaine": "Elisée",
+    "vues": 193,
+    "lien": "https://www.youtube.com/watch?v=Ss-OkEnRsZY",
+    "image": "https://i.ytimg.com/vi/Ss-OkEnRsZY/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Cerise": [
+   {
+    "titre": "🍝 PÂTES À LA FETA ET AUX TOMATES CERISES | Recette facile et gourmande !",
+    "chaine": "Oh là là, Clacla ! 🥑",
+    "vues": 2029,
+    "lien": "https://www.youtube.com/watch?v=KLZimkLXQCo",
+    "image": "https://i.ytimg.com/vi/KLZimkLXQCo/mqdefault.jpg",
+    "avec": [
+     "Tomate"
+    ]
+   },
+   {
+    "titre": "Overnight oats chocolat-cerise protéiné 🍒🍫 prêt en 5 min la veille",
+    "chaine": "Eric Favre Sport",
+    "vues": 1283,
+    "lien": "https://www.youtube.com/watch?v=tzoOeqGgN98",
+    "image": "https://i.ytimg.com/vi/tzoOeqGgN98/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Clafoutis aux Cerises Dénoyautées 🍒 | Recette Facile et Moelleuse",
+    "chaine": "  Ma Petite Cuisine",
+    "vues": 1011,
+    "lien": "https://www.youtube.com/watch?v=jEOoeZgxtjA",
+    "image": "https://i.ytimg.com/vi/jEOoeZgxtjA/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Abricot": [
+   {
+    "titre": "Smoothie crémeux au melon, pêche, banane et abricot sec #smoothie #recettesimple #recettefacile",
+    "chaine": "Goût Minute",
+    "vues": 922,
+    "lien": "https://www.youtube.com/watch?v=njHP6WLVVXE",
+    "image": "https://i.ytimg.com/vi/njHP6WLVVXE/mqdefault.jpg",
+    "avec": [
+     "Pêche / nectarine",
+     "Melon"
+    ]
+   }
+  ],
+  "Pastèque": [
+   {
+    "titre": "La recette de pastèque fermentée #cultureshock #recettefacile #pickles #watermelon",
+    "chaine": "Paula Bolduratu",
+    "vues": 1514,
+    "lien": "https://www.youtube.com/watch?v=xUW8g5UZTPE",
+    "image": "https://i.ytimg.com/vi/xUW8g5UZTPE/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Salade de Pastèque au Citron Vert et à la Menthe de 33 Calories en 5 Minutes 🍉 Sucrée, Fraîche",
+    "chaine": "Under 50 Calories in 5 Minutes",
+    "vues": 3,
+    "lien": "https://www.youtube.com/watch?v=u_iw1AtNgms",
+    "image": "https://i.ytimg.com/vi/u_iw1AtNgms/mqdefault.jpg",
+    "avec": [
+     "Salade"
+    ]
+   }
+  ],
+  "Prune": [
+   {
+    "titre": "Plantain et prunes braisés : le goût du village à la maison 🇨🇲",
+    "chaine": "Le Cameroun dans l’assiette de Nancy ",
+    "vues": 11073,
+    "lien": "https://www.youtube.com/watch?v=pAOUSZB8JS0",
+    "image": "https://i.ytimg.com/vi/pAOUSZB8JS0/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Figue": [
+   {
+    "titre": "🐐ROLL CHÈVRE FIGUE OIGNONS CARAMÉLISÉS ET NOIX🐐 #recette #fig #chevre #cinnamoroll #fromage",
+    "chaine": "Nouraz cake",
+    "vues": 1939,
+    "lien": "https://www.youtube.com/watch?v=bGjeO-xKF0w",
+    "image": "https://i.ytimg.com/vi/bGjeO-xKF0w/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Figues rôties au chèvre, miel et pistaches : fondant express ! 🧀🍯 #Shorts #Recette #Apero",
+    "chaine": "Yumchei",
+    "vues": 1229,
+    "lien": "https://www.youtube.com/watch?v=kxwS4jMGqso",
+    "image": "https://i.ytimg.com/vi/kxwS4jMGqso/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Croustillants de camembert à la confiture de figue 🧀#calendrierdelavent #recettedenoel",
+    "chaine": "Cook&chill",
+    "vues": 1091,
+    "lien": "https://www.youtube.com/watch?v=-UVXfBe3WHk",
+    "image": "https://i.ytimg.com/vi/-UVXfBe3WHk/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Pomme": [
+   {
+    "titre": "2 pommes et 1 pâte feuilletée 🍎 Un dessert festif et croustillant, prêt en 5 minutes !",
+    "chaine": "Atelier du Délice",
+    "vues": 96700,
+    "lien": "https://www.youtube.com/watch?v=R6-o6d5Larg",
+    "image": "https://i.ytimg.com/vi/R6-o6d5Larg/mqdefault.jpg",
+    "avec": [
+     "Raisin"
+    ]
+   },
+   {
+    "titre": "2 pommes de terre et 1 boîte de thon ! Une recette facile et rapide qui régale toute la famille",
+    "chaine": "Atelier du Délice",
+    "vues": 64503,
+    "lien": "https://www.youtube.com/watch?v=KRz3MmsHYdI",
+    "image": "https://i.ytimg.com/vi/KRz3MmsHYdI/mqdefault.jpg",
+    "avec": [
+     "Pomme de terre"
+    ]
+   },
+   {
+    "titre": "recette gâteau aux pommes 🍎",
+    "chaine": "apricotmaxine",
+    "vues": 45184,
+    "lien": "https://www.youtube.com/watch?v=LVaB44oa3GA",
+    "image": "https://i.ytimg.com/vi/LVaB44oa3GA/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Poire": [
+   {
+    "titre": "CRUMBLETTE :  la Raclette rencontre le Crumble ✨ | Recette Crumble Pomme, Poire ou Banane sans Four",
+    "chaine": "William's Kitchen",
+    "vues": 5997,
+    "lien": "https://www.youtube.com/watch?v=GkFSyLdaKRE",
+    "image": "https://i.ytimg.com/vi/GkFSyLdaKRE/mqdefault.jpg",
+    "avec": [
+     "Pomme"
+    ]
+   },
+   {
+    "titre": "Bûche glacée poire chocolat 🍫 🍐#noel #buche #recette",
+    "chaine": "Il était une fois la pâtisserie",
+    "vues": 4948,
+    "lien": "https://www.youtube.com/watch?v=v7AgkQn-wlA",
+    "image": "https://i.ytimg.com/vi/v7AgkQn-wlA/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "TARTE POIRE CHOCOLAT : ultra fondante, facile et ganache express !",
+    "chaine": "Chef Alfons :  L' art de bien manger",
+    "vues": 4759,
+    "lien": "https://www.youtube.com/watch?v=RID1cQiyLT0",
+    "image": "https://i.ytimg.com/vi/RID1cQiyLT0/mqdefault.jpg",
+    "avec": []
+   }
+  ],
+  "Clémentine": [
+   {
+    "titre": "SAINT JACQUES AUX CLÉMENTINES 🍊🎄",
+    "chaine": "Leah",
+    "vues": 54874,
+    "lien": "https://www.youtube.com/watch?v=FZoWma0aYto",
+    "image": "https://i.ytimg.com/vi/FZoWma0aYto/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Recette de BÛCHE DE NOËL NOISETTE & CLÉMENTINE 🍊 | Gourmande, fondante et croustillante ! 🎄",
+    "chaine": "JustInCooking",
+    "vues": 22712,
+    "lien": "https://www.youtube.com/watch?v=E8n0afiRvvk",
+    "image": "https://i.ytimg.com/vi/E8n0afiRvvk/mqdefault.jpg",
+    "avec": []
+   },
+   {
+    "titre": "Bûche vanille, clémentine et pain d'épices #cuisine #recette #buchedenoel #noel #entremet",
+    "chaine": "Casserole et Chocolat",
+    "vues": 2669,
+    "lien": "https://www.youtube.com/watch?v=BcZe5bgfNBM",
+    "image": "https://i.ytimg.com/vi/BcZe5bgfNBM/mqdefault.jpg",
+    "avec": []
+   }
+  ]
+ },
  "youtubeTermes": {
   "pomme de terre": {
    "n": 1,
-   "vues": 289784
+   "vues": 289904
   },
   "poireau": {
    "n": 1,
@@ -426,11 +895,11 @@
   },
   "chou-fleur": {
    "n": 1,
-   "vues": 42336
+   "vues": 42353
   },
   "endive": {
    "n": 6,
-   "vues": 9988
+   "vues": 10074
   },
   "courge / potiron": {
    "n": 0,
@@ -438,7 +907,7 @@
   },
   "betterave": {
    "n": 5,
-   "vues": 7735
+   "vues": 7729
   },
   "navet": {
    "n": 0,
@@ -450,31 +919,31 @@
   },
   "pommes": {
    "n": 5,
-   "vues": 451672
+   "vues": 452011
   },
   "poire": {
    "n": 8,
-   "vues": 27165
+   "vues": 27189
   },
   "kiwi": {
    "n": 6,
-   "vues": 727039
+   "vues": 727609
   },
   "clémentine": {
    "n": 9,
-   "vues": 42298
+   "vues": 95286
   },
   "tomate": {
    "n": 4,
-   "vues": 203361
+   "vues": 203432
   },
   "courgette": {
    "n": 7,
-   "vues": 213538
+   "vues": 213586
   },
   "aubergine": {
    "n": 5,
-   "vues": 82529
+   "vues": 82961
   },
   "poivron": {
    "n": 7,
@@ -490,15 +959,15 @@
   },
   "carotte": {
    "n": 7,
-   "vues": 48394
+   "vues": 48425
   },
   "brocoli": {
    "n": 3,
-   "vues": 694388
+   "vues": 695155
   },
   "épinard": {
-   "n": 6,
-   "vues": 83602
+   "n": 7,
+   "vues": 83367
   },
   "asperge": {
    "n": 1,
@@ -513,16 +982,16 @@
    "vues": 7704
   },
   "fraise": {
-   "n": 6,
-   "vues": 24556
+   "n": 8,
+   "vues": 26967
   },
   "framboise": {
    "n": 5,
-   "vues": 31696
+   "vues": 31971
   },
   "myrtille": {
    "n": 9,
-   "vues": 1278
+   "vues": 1286
   },
   "cerise": {
    "n": 4,
@@ -538,7 +1007,7 @@
   },
   "melon": {
    "n": 4,
-   "vues": 212544
+   "vues": 212615
   },
   "pastèque": {
    "n": 3,
@@ -546,7 +1015,7 @@
   },
   "prune": {
    "n": 7,
-   "vues": 24352
+   "vues": 17902
   },
   "figue": {
    "n": 10,
@@ -554,11 +1023,11 @@
   },
   "raisin": {
    "n": 5,
-   "vues": 99210
+   "vues": 100508
   },
   "châtaigne": {
    "n": 4,
-   "vues": 5310
+   "vues": 5907
   },
   "rhubarbe": {
    "n": 2,
@@ -566,7 +1035,7 @@
   },
   "patate douce": {
    "n": 1,
-   "vues": 102277
+   "vues": 102514
   },
   "potimarron": {
    "n": 8,
@@ -574,11 +1043,11 @@
   },
   "butternut": {
    "n": 10,
-   "vues": 249140
+   "vues": 249496
   },
   "grenade": {
    "n": 5,
-   "vues": 3003
+   "vues": 3082
   },
   "mangue": {
    "n": 0,
@@ -694,7 +1163,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "5 vidéos, 451 672 vues",
+     "n": "5 vidéos, 452 011 vues",
      "lien": "https://www.youtube.com/results?search_query=pommes%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -705,7 +1174,7 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Rouler de pommes de terre 🥔 (Jeremlaura_, 210 318 vues)",
+     "texte": "Rouler de pommes de terre 🥔 (Jeremlaura_, 210 407 vues)",
      "lien": "https://www.youtube.com/watch?v=Nco6vg3UoCI",
      "reseau": "YouTube"
     }
@@ -800,6 +1269,50 @@
   },
   {
    "id": "B6",
+   "sujet": "fraise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 18,
+   "avant": 12,
+   "sens": "hausse",
+   "evolution": 50,
+   "force": 43,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 10,
+     "lien": "https://bsky.app/search?q=fraise"
+    },
+    {
+     "nom": "YouTube",
+     "n": "8 vidéos, 26 967 vues",
+     "lien": "https://www.youtube.com/results?search_query=fraise%20recette&sp=EgIIAw%253D%253D"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "🔥 Moulin à café Manuel 1Zpresso J Platine avec assemblage Fraise conique en acier inoxydable (Vendeur Tiers) 111.20 € #BonPlan #BonPlanCourses #Promo",
+     "lien": "https://bsky.app/profile/chasseurdedeals.bsky.social/post/3n44657rfyz26",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "#aventkry Oh là là aujourd'hui c'est apparemment le jour de chance : c'était la plus grande case du calendrier et j'ai eu un long bâton de fruitella et deux min",
+     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n43jaumy7k27",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu ! (Cookrate - Gâteaux, 10 019 vues)",
+     "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
+     "reseau": "YouTube"
+    }
+   ],
+   "signal": "18 publications cette semaine sur les réseaux (12 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « fraise » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B7",
    "sujet": "butternut",
    "type": "légume",
    "saison": false,
@@ -816,7 +1329,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "10 vidéos, 249 140 vues",
+     "n": "10 vidéos, 249 496 vues",
      "lien": "https://www.youtube.com/results?search_query=butternut%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -832,7 +1345,7 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Butternut Squash Mille-Feuille with Fig & Walnut Cheese 🧡✨ #butternut #butternutsquash (Charlie ma Vie, 101 708 vues)",
+     "texte": "Butternut Squash Mille-Feuille with Fig & Walnut Cheese 🧡✨ #butternut #butternutsquash (Charlie ma Vie, 101 854 vues)",
      "lien": "https://www.youtube.com/watch?v=oHbGQ2X4AUQ",
      "reseau": "YouTube"
     }
@@ -840,50 +1353,6 @@
    "signal": "17 publications cette semaine sur les réseaux (21 la semaine d'avant)",
    "resume": "On en parle moins que la semaine dernière.",
    "idee": "Rendre « butternut » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B7",
-   "sujet": "fraise",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 16,
-   "avant": 12,
-   "sens": "hausse",
-   "evolution": 33,
-   "force": 41,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 10,
-     "lien": "https://bsky.app/search?q=fraise"
-    },
-    {
-     "nom": "YouTube",
-     "n": "6 vidéos, 24 556 vues",
-     "lien": "https://www.youtube.com/results?search_query=fraise%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "🔥 Moulin à café Manuel 1Zpresso J Platine avec assemblage Fraise conique en acier inoxydable (Vendeur Tiers) 111.20 € #BonPlan #BonPlanCourses #Promo",
-     "lien": "https://bsky.app/profile/chasseurdedeals.bsky.social/post/3n44657rfyz26",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "#aventkry Oh là là aujourd'hui c'est apparemment le jour de chance : c'était la plus grande case du calendrier et j'ai eu un long bâton de fruitella et deux min",
-     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n43jaumy7k27",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu ! (Cookrate - Gâteaux, 10 012 vues)",
-     "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "16 publications cette semaine sur les réseaux (12 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « fraise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
@@ -909,7 +1378,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "8 vidéos, 27 165 vues",
+     "n": "8 vidéos, 27 189 vues",
      "lien": "https://www.youtube.com/results?search_query=poire%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1002,7 +1471,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "9 vidéos, 42 298 vues",
+     "n": "9 vidéos, 95 286 vues",
      "lien": "https://www.youtube.com/results?search_query=cl%C3%A9mentine%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1018,8 +1487,8 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Recette de BÛCHE DE NOËL NOISETTE & CLÉMENTINE 🍊 | Gourmande, fondante et croustillante ! 🎄 (JustInCooking, 22 686 vues)",
-     "lien": "https://www.youtube.com/watch?v=E8n0afiRvvk",
+     "texte": "SAINT JACQUES AUX CLÉMENTINES 🍊🎄 (Leah, 54 874 vues)",
+     "lien": "https://www.youtube.com/watch?v=FZoWma0aYto",
      "reseau": "YouTube"
     }
    ],
@@ -1051,7 +1520,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "4 vidéos, 203 361 vues",
+     "n": "4 vidéos, 203 432 vues",
      "lien": "https://www.youtube.com/results?search_query=tomate%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1062,7 +1531,7 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "PIZZA 4 QUESOS CON O SIN TOMATE? 🍕🧀 #chefroberta #recetas #pizza (Chef Roberta Official, 74 766 vues)",
+     "texte": "PIZZA 4 QUESOS CON O SIN TOMATE? 🍕🧀 #chefroberta #recetas #pizza (Chef Roberta Official, 74 796 vues)",
      "lien": "https://www.youtube.com/watch?v=UneaUK1UvGs",
      "reseau": "YouTube"
     }
@@ -1129,7 +1598,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "5 vidéos, 31 696 vues",
+     "n": "5 vidéos, 31 971 vues",
      "lien": "https://www.youtube.com/results?search_query=framboise%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1145,7 +1614,7 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Ma bûche framboise-pistache SIMPLE et inratable 🎄✨🍴  #recettenoel #noel (Ysaline, 12 914 vues)",
+     "texte": "Ma bûche framboise-pistache SIMPLE et inratable 🎄✨🍴  #recettenoel #noel (Ysaline, 13 171 vues)",
      "lien": "https://www.youtube.com/watch?v=OEgD2xed96g",
      "reseau": "YouTube"
     }
@@ -1222,7 +1691,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "7 vidéos, 48 394 vues",
+     "n": "7 vidéos, 48 425 vues",
      "lien": "https://www.youtube.com/results?search_query=carotte%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1238,7 +1707,7 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Carotte cake healthy protéiné sans whey ! (parfait pour les fringales) (Sananas, 32 269 vues)",
+     "texte": "Carotte cake healthy protéiné sans whey ! (parfait pour les fringales) (Sananas, 32 286 vues)",
      "lien": "https://www.youtube.com/watch?v=afpmDDuL8aE",
      "reseau": "YouTube"
     }
@@ -1266,7 +1735,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "9 vidéos, 1 278 vues",
+     "n": "9 vidéos, 1 286 vues",
      "lien": "https://www.youtube.com/results?search_query=myrtille%20recette&sp=EgIIAw%253D%253D"
     }
    ],
