@@ -435,7 +435,9 @@ const NOMS_PRODUIT = PRODUITS.map((p) => ({ nom: p.nom, mots: [...new Set([...p.
 const produitsCites = (texte) => {
   let t = " " + norm(texte).replace(/[^a-z]+/g, " ") + " ";
   const trouves = [];
+  t = t.replace(/ pommes? de ?$/, " "); // description coupée juste avant « terre »
   if (/ pommes? de terre /.test(t)) { trouves.push("Pomme de terre"); t = t.replace(/ pommes? de terre /g, " "); }
+  if (/ tomates? cerises? /.test(t)) { trouves.push("Tomate"); t = t.replace(/ tomates? cerises? /g, " "); }
   for (const p of NOMS_PRODUIT) if (p.nom !== "Pomme de terre" && p.mots.some((m) => new RegExp(" " + m.replace(/[^a-z]+/g, " ").trim() + "(s|x)? ").test(t))) trouves.push(p.nom);
   return trouves;
 };
@@ -444,7 +446,7 @@ const recettes = {};
 for (const t of TERMES) {
   const y = ytT && ytT[t.terme], nom = (PRODUITS.find((p) => p.nom === t.produit) || {}).nom;
   if (!y || !nom || !y.videos.length) continue;
-  const liste = y.videos.filter((v) => v.vues > 0 && FRANCAIS.test(norm(v.titre)) && CUISINE.test(norm(v.titre + " " + v.desc))).slice(0, 3)
+  const liste = y.videos.filter((v) => v.vues > 0 && produitsCites(v.titre).includes(nom) && FRANCAIS.test(norm(v.titre)) && CUISINE.test(norm(v.titre + " " + v.desc))).slice(0, 3)
     .map((v) => ({ titre: v.titre, chaine: v.chaine, vues: v.vues, lien: "https://www.youtube.com/watch?v=" + v.id, image: v.image, avec: produitsCites(v.titre + " " + v.desc).filter((n) => n !== nom).slice(0, 4) }));
   if (liste.length) recettes[nom] = liste;
 }
