@@ -447,12 +447,19 @@ for (const t of TERMES) {
   const y = ytT && ytT[t.terme], nom = (PRODUITS.find((p) => p.nom === t.produit) || {}).nom;
   if (!y || !nom || !y.videos.length) continue;
   const liste = y.videos.filter((v) => v.vues > 0 && produitsCites(v.titre).includes(nom) && FRANCAIS.test(norm(v.titre)) && CUISINE.test(norm(v.titre + " " + v.desc))).slice(0, 3)
-    .map((v) => ({ titre: v.titre, chaine: v.chaine, vues: v.vues, lien: "https://www.youtube.com/watch?v=" + v.id, image: v.image, avec: produitsCites(v.titre + " " + v.desc).filter((n) => n !== nom).slice(0, 4) }));
+    .map((v) => ({ titre: v.titre, chaine: v.chaine, vues: v.vues, lien: "https://www.youtube.com/watch?v=" + v.id, image: v.image, le: now.toISOString().slice(0, 10), avec: produitsCites(v.titre + " " + v.desc).filter((n) => n !== nom).slice(0, 4) }));
   if (liste.length) recettes[nom] = liste;
 }
-// Si YouTube n'a pas répondu ce matin, on garde celles du passage précédent (moins de 8 jours)
-const recGarde = Object.keys(recettes).length ? recettes : (ancien && ancien.recettes && (now - new Date(ancien.maj)) / 864e5 < 8 ? ancien.recettes : null);
-if (recGarde) { sortie.recettes = recGarde; console.log(`Recettes : ${Object.keys(recGarde).length} produits avec des vidéos de la semaine`); }
+// Produits que YouTube n'a pas pu rechercher ce matin (quota épuisé, panne) : on garde leurs recettes du passage précédent
+// tant qu'elles ont moins de 8 jours (relevé du « le »), sans jamais inventer de vidéo.
+const recAvant = (ancien && ancien.recettes) || {};
+for (const [k, l] of Object.entries(recAvant)) {
+  const t = TERMES.find((x) => x.produit === k);
+  if (recettes[k] || (t && ytT && ytT[t.terme]) || !Array.isArray(l)) continue;
+  const garde = l.filter((v) => v && v.titre && (now - new Date(v.le || (ancien && ancien.maj) || 0)) / 864e5 < 8 && produitsCites(v.titre).includes(k));
+  if (garde.length) recettes[k] = garde.map((v) => ({ ...v, le: v.le || String((ancien && ancien.maj) || "").slice(0, 10) }));
+}
+if (Object.keys(recettes).length) { sortie.recettes = recettes; console.log(`Recettes : ${Object.keys(recettes).length} produits avec des vidéos de la semaine`); }
 // Vidéos YouTube par sujet, gardées pour la comparaison du prochain passage (celles d'avant si YouTube n'a pas répondu)
 const ytGarde = Object.keys(ytT || {}).length ? Object.fromEntries(Object.entries(ytT).map(([k, v]) => [k, { n: v.n, vues: v.vues }])) : ytAvant;
 if (Object.keys(ytGarde).length) sortie.youtubeTermes = ytGarde;

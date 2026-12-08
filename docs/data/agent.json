@@ -387,6 +387,17 @@
   "pinterest": []
  },
  "recettes": {
+  "Tomate": [
+   {
+    "titre": "Du concentré de tomate sans aucune cuisson 🍅 #shorts",
+    "chaine": "Symbole",
+    "vues": 45562,
+    "lien": "https://www.youtube.com/watch?v=6Fq1c5VNeGs",
+    "image": "https://i.ytimg.com/vi/6Fq1c5VNeGs/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
   "Courgette": [
    {
     "titre": "Soupe de courgettes à la crème légère 🍵",
@@ -394,7 +405,8 @@
     "vues": 4202,
     "lien": "https://www.youtube.com/watch?v=CMGs_o246_w",
     "image": "https://i.ytimg.com/vi/CMGs_o246_w/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
    },
    {
     "titre": "Velouté de courgettes | Nonna Lalla x SILVERCREST",
@@ -402,7 +414,8 @@
     "vues": 2581,
     "lien": "https://www.youtube.com/watch?v=4OOUP2OQc6c",
     "image": "https://i.ytimg.com/vi/4OOUP2OQc6c/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
    },
    {
     "titre": "Recette de Bricks Fêta Courgette ✨ Arrêtez de manger des bricks grasses pour le Ramadan",
@@ -410,7 +423,19 @@
     "vues": 1318,
     "lien": "https://www.youtube.com/watch?v=IWl6uBEshfw",
     "image": "https://i.ytimg.com/vi/IWl6uBEshfw/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Aubergine": [
+   {
+    "titre": "IDÉE DE RECETTE A BASE D’AUBERGINES POUR LES FÊTES DE DÉCEMBRE ",
+    "chaine": "Yao Raissa",
+    "vues": 5101,
+    "lien": "https://www.youtube.com/watch?v=-nhNT3BQReg",
+    "image": "https://i.ytimg.com/vi/-nhNT3BQReg/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
    }
   ],
   "Poivron": [
@@ -420,7 +445,8 @@
     "vues": 1235,
     "lien": "https://www.youtube.com/watch?v=Ql9_PaRz8d8",
     "image": "https://i.ytimg.com/vi/Ql9_PaRz8d8/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
    },
    {
     "titre": "Délicieuse recette de viande en sauce aux oignons, poivrons et carottes ! #food  😋",
@@ -430,7 +456,8 @@
     "image": "https://i.ytimg.com/vi/3Xa142VJIpk/mqdefault.jpg",
     "avec": [
      "Carotte"
-    ]
+    ],
+    "le": "2026-12-08"
    },
    {
     "titre": "Feuilleté aux 3 poivrons : une recette facile, croustillante et pleine de saveurs",
@@ -438,7 +465,52 @@
     "vues": 547,
     "lien": "https://www.youtube.com/watch?v=S8sr06QZqcY",
     "image": "https://i.ytimg.com/vi/S8sr06QZqcY/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Concombre": [
+   {
+    "titre": "Recette de salade de concombre",
+    "chaine": "kfkfoodandgrill",
+    "vues": 1117,
+    "lien": "https://www.youtube.com/watch?v=SY8bN3FB680",
+    "image": "https://i.ytimg.com/vi/SY8bN3FB680/mqdefault.jpg",
+    "avec": [
+     "Salade"
+    ],
+    "le": "2026-12-08"
+   }
+  ],
+  "Carotte": [
+   {
+    "titre": "Carotte cake healthy protéiné sans whey ! (parfait pour les fringales)",
+    "chaine": "Sananas",
+    "vues": 32286,
+    "lien": "https://www.youtube.com/watch?v=afpmDDuL8aE",
+    "image": "https://i.ytimg.com/vi/afpmDDuL8aE/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "La recette simple et rapide du gâteau à la carotte moelleux",
+    "chaine": "Les Délices d'Élise",
+    "vues": 3801,
+    "lien": "https://www.youtube.com/watch?v=768WG-IzQ2Q",
+    "image": "https://i.ytimg.com/vi/768WG-IzQ2Q/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Le hachis parmentier bœuf carottes bien gratiné de maman!  #cuisine #bonnecuisine #youtubefood",
+    "chaine": "Les recettes de Meghy",
+    "vues": 2722,
+    "lien": "https://www.youtube.com/watch?v=a5oQO_A_iEo",
+    "image": "https://i.ytimg.com/vi/a5oQO_A_iEo/mqdefault.jpg",
+    "avec": [
+     "Pomme"
+    ],
+    "le": "2026-12-08"
    }
   ],
   "Pomme de terre": [
@@ -448,7 +520,159 @@
     "vues": 289904,
     "lien": "https://www.youtube.com/watch?v=5uaZObbfRtA",
     "image": "https://i.ytimg.com/vi/5uaZObbfRtA/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Endive": [
+   {
+    "titre": "ENDIVES BRAISÉES AUX OIGNONS, Recette végétarienne facile",
+    "chaine": "POPOTE et POTAGER",
+    "vues": 5355,
+    "lien": "https://www.youtube.com/watch?v=Js9uB3q5pX0",
+    "image": "https://i.ytimg.com/vi/Js9uB3q5pX0/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Salade d'endive délicieuse",
+    "chaine": "Noémie",
+    "vues": 1246,
+    "lien": "https://www.youtube.com/watch?v=aiih-2eXijs",
+    "image": "https://i.ytimg.com/vi/aiih-2eXijs/mqdefault.jpg",
+    "avec": [
+     "Salade"
+    ],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Snack healthy en 5 minutes : des barquettes d’endives riches en protéines ! #shorts",
+    "chaine": "Perle Du Nord",
+    "vues": 973,
+    "lien": "https://www.youtube.com/watch?v=de5-I3-txMg",
+    "image": "https://i.ytimg.com/vi/de5-I3-txMg/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Épinard": [
+   {
+    "titre": "Tourte aux épinards: les coulisses",
+    "chaine": "Manger Mieux pour aller Bien - by Sarah ",
+    "vues": 2804,
+    "lien": "https://www.youtube.com/watch?v=zYLJ2l5yu8U",
+    "image": "https://i.ytimg.com/vi/zYLJ2l5yu8U/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "ONE POT POULET CRÉMEUX AUX TOMATES SÉCHÉES ET ÉPINARDS 🥘  #recette #recettefacile #recetterapide",
+    "chaine": "Demotivateur Food",
+    "vues": 1786,
+    "lien": "https://www.youtube.com/watch?v=c7iB-W4nTHc",
+    "image": "https://i.ytimg.com/vi/c7iB-W4nTHc/mqdefault.jpg",
+    "avec": [
+     "Tomate"
+    ],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Épinards + lardons. Un bol de riz simple et gourmand !  #recettefacile #cuisinecoreenne #kfood #시금치",
+    "chaine": "À Table, la Corée !",
+    "vues": 1222,
+    "lien": "https://www.youtube.com/watch?v=u1j1XSwqfek",
+    "image": "https://i.ytimg.com/vi/u1j1XSwqfek/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Radis": [
+   {
+    "titre": "Recette facile Carpaccio de radis 🫜 #fyp #kitchen #cooking #pourtoi",
+    "chaine": "I&M",
+    "vues": 638,
+    "lien": "https://www.youtube.com/watch?v=PmN4-ldKMUs",
+    "image": "https://i.ytimg.com/vi/PmN4-ldKMUs/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Betterave": [
+   {
+    "titre": "MÉLANGEZ L’HUILE D’OLIVE AVEC DE LA BETTERAVE ! 😱 SHEIKH ASSIM AL HAKEEM : UNE RECETTE QUE TOUTES",
+    "chaine": "Parole Du Coran",
+    "vues": 1980,
+    "lien": "https://www.youtube.com/watch?v=EQkl5D8BBY0",
+    "image": "https://i.ytimg.com/vi/EQkl5D8BBY0/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "6/24 Patate douce et tartare de betterave #betterave #bouchées #recette #aperitif #noël",
+    "chaine": "Maison Arquéon",
+    "vues": 1415,
+    "lien": "https://www.youtube.com/watch?v=LA8RD3sZBRY",
+    "image": "https://i.ytimg.com/vi/LA8RD3sZBRY/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Fraise": [
+   {
+    "titre": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu !",
+    "chaine": "Cookrate - Gâteaux",
+    "vues": 10019,
+    "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
+    "image": "https://i.ytimg.com/vi/TzddZOQSnB0/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Recette de gâteau à la fraise  #recette",
+    "chaine": "C'est Meh !",
+    "vues": 6006,
+    "lien": "https://www.youtube.com/watch?v=UT-aKK1QZTE",
+    "image": "https://i.ytimg.com/vi/UT-aKK1QZTE/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Bûche de Noël aux fraises (sans cuisson)",
+    "chaine": "Trois fois par jour (par Marilou)",
+    "vues": 2851,
+    "lien": "https://www.youtube.com/watch?v=ndpdSOVQZh0",
+    "image": "https://i.ytimg.com/vi/ndpdSOVQZh0/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Framboise": [
+   {
+    "titre": "Ma bûche framboise-pistache SIMPLE et inratable 🎄✨🍴  #recettenoel #noel",
+    "chaine": "Ysaline",
+    "vues": 13171,
+    "lien": "https://www.youtube.com/watch?v=OEgD2xed96g",
+    "image": "https://i.ytimg.com/vi/OEgD2xed96g/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Buche de Noël chocolat framboise ⭐️🍫🎄",
+    "chaine": "Axelle - Les petits délices",
+    "vues": 1893,
+    "lien": "https://www.youtube.com/watch?v=ZxWsTLBiHr4",
+    "image": "https://i.ytimg.com/vi/ZxWsTLBiHr4/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Buche de noël framboise citron 💕",
+    "chaine": "Axelle - Les petits délices",
+    "vues": 1645,
+    "lien": "https://www.youtube.com/watch?v=U6HeZGpjlZw",
+    "image": "https://i.ytimg.com/vi/U6HeZGpjlZw/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
    }
   ],
   "Myrtille": [
@@ -458,7 +682,8 @@
     "vues": 315,
     "lien": "https://www.youtube.com/watch?v=EhGK_sPeGc0",
     "image": "https://i.ytimg.com/vi/EhGK_sPeGc0/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
    },
    {
     "titre": "Recette Facile TARTE aux MYRTILLES 🥧🫐🥥",
@@ -466,7 +691,8 @@
     "vues": 253,
     "lien": "https://www.youtube.com/watch?v=_jIxOco4rf8",
     "image": "https://i.ytimg.com/vi/_jIxOco4rf8/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
    },
    {
     "titre": "Smoothie myrtille-kefirIngrédients : myrtilles, kefir. #smoothie #gouter #recette",
@@ -474,7 +700,186 @@
     "vues": 193,
     "lien": "https://www.youtube.com/watch?v=Ss-OkEnRsZY",
     "image": "https://i.ytimg.com/vi/Ss-OkEnRsZY/mqdefault.jpg",
-    "avec": []
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Cerise": [
+   {
+    "titre": "Overnight oats chocolat-cerise protéiné 🍒🍫 prêt en 5 min la veille",
+    "chaine": "Eric Favre Sport",
+    "vues": 1283,
+    "lien": "https://www.youtube.com/watch?v=tzoOeqGgN98",
+    "image": "https://i.ytimg.com/vi/tzoOeqGgN98/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Clafoutis aux Cerises Dénoyautées 🍒 | Recette Facile et Moelleuse",
+    "chaine": "  Ma Petite Cuisine",
+    "vues": 1011,
+    "lien": "https://www.youtube.com/watch?v=jEOoeZgxtjA",
+    "image": "https://i.ytimg.com/vi/jEOoeZgxtjA/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Abricot": [
+   {
+    "titre": "Smoothie crémeux au melon, pêche, banane et abricot sec #smoothie #recettesimple #recettefacile",
+    "chaine": "Goût Minute",
+    "vues": 922,
+    "lien": "https://www.youtube.com/watch?v=njHP6WLVVXE",
+    "image": "https://i.ytimg.com/vi/njHP6WLVVXE/mqdefault.jpg",
+    "avec": [
+     "Pêche / nectarine",
+     "Melon"
+    ],
+    "le": "2026-12-08"
+   }
+  ],
+  "Pastèque": [
+   {
+    "titre": "La recette de pastèque fermentée #cultureshock #recettefacile #pickles #watermelon",
+    "chaine": "Paula Bolduratu",
+    "vues": 1514,
+    "lien": "https://www.youtube.com/watch?v=xUW8g5UZTPE",
+    "image": "https://i.ytimg.com/vi/xUW8g5UZTPE/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Salade de Pastèque au Citron Vert et à la Menthe de 33 Calories en 5 Minutes 🍉 Sucrée, Fraîche",
+    "chaine": "Under 50 Calories in 5 Minutes",
+    "vues": 3,
+    "lien": "https://www.youtube.com/watch?v=u_iw1AtNgms",
+    "image": "https://i.ytimg.com/vi/u_iw1AtNgms/mqdefault.jpg",
+    "avec": [
+     "Salade"
+    ],
+    "le": "2026-12-08"
+   }
+  ],
+  "Prune": [
+   {
+    "titre": "Plantain et prunes braisés : le goût du village à la maison 🇨🇲",
+    "chaine": "Le Cameroun dans l’assiette de Nancy ",
+    "vues": 11073,
+    "lien": "https://www.youtube.com/watch?v=pAOUSZB8JS0",
+    "image": "https://i.ytimg.com/vi/pAOUSZB8JS0/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Figue": [
+   {
+    "titre": "🐐ROLL CHÈVRE FIGUE OIGNONS CARAMÉLISÉS ET NOIX🐐 #recette #fig #chevre #cinnamoroll #fromage",
+    "chaine": "Nouraz cake",
+    "vues": 1939,
+    "lien": "https://www.youtube.com/watch?v=bGjeO-xKF0w",
+    "image": "https://i.ytimg.com/vi/bGjeO-xKF0w/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Figues rôties au chèvre, miel et pistaches : fondant express ! 🧀🍯 #Shorts #Recette #Apero",
+    "chaine": "Yumchei",
+    "vues": 1229,
+    "lien": "https://www.youtube.com/watch?v=kxwS4jMGqso",
+    "image": "https://i.ytimg.com/vi/kxwS4jMGqso/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Croustillants de camembert à la confiture de figue 🧀#calendrierdelavent #recettedenoel",
+    "chaine": "Cook&chill",
+    "vues": 1091,
+    "lien": "https://www.youtube.com/watch?v=-UVXfBe3WHk",
+    "image": "https://i.ytimg.com/vi/-UVXfBe3WHk/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Pomme": [
+   {
+    "titre": "2 pommes et 1 pâte feuilletée 🍎 Un dessert festif et croustillant, prêt en 5 minutes !",
+    "chaine": "Atelier du Délice",
+    "vues": 96700,
+    "lien": "https://www.youtube.com/watch?v=R6-o6d5Larg",
+    "image": "https://i.ytimg.com/vi/R6-o6d5Larg/mqdefault.jpg",
+    "avec": [
+     "Raisin"
+    ],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "recette gâteau aux pommes 🍎",
+    "chaine": "apricotmaxine",
+    "vues": 45184,
+    "lien": "https://www.youtube.com/watch?v=LVaB44oa3GA",
+    "image": "https://i.ytimg.com/vi/LVaB44oa3GA/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Poire": [
+   {
+    "titre": "CRUMBLETTE :  la Raclette rencontre le Crumble ✨ | Recette Crumble Pomme, Poire ou Banane sans Four",
+    "chaine": "William's Kitchen",
+    "vues": 5997,
+    "lien": "https://www.youtube.com/watch?v=GkFSyLdaKRE",
+    "image": "https://i.ytimg.com/vi/GkFSyLdaKRE/mqdefault.jpg",
+    "avec": [
+     "Pomme"
+    ],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Bûche glacée poire chocolat 🍫 🍐#noel #buche #recette",
+    "chaine": "Il était une fois la pâtisserie",
+    "vues": 4948,
+    "lien": "https://www.youtube.com/watch?v=v7AgkQn-wlA",
+    "image": "https://i.ytimg.com/vi/v7AgkQn-wlA/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "TARTE POIRE CHOCOLAT : ultra fondante, facile et ganache express !",
+    "chaine": "Chef Alfons :  L' art de bien manger",
+    "vues": 4759,
+    "lien": "https://www.youtube.com/watch?v=RID1cQiyLT0",
+    "image": "https://i.ytimg.com/vi/RID1cQiyLT0/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   }
+  ],
+  "Clémentine": [
+   {
+    "titre": "SAINT JACQUES AUX CLÉMENTINES 🍊🎄",
+    "chaine": "Leah",
+    "vues": 54874,
+    "lien": "https://www.youtube.com/watch?v=FZoWma0aYto",
+    "image": "https://i.ytimg.com/vi/FZoWma0aYto/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Recette de BÛCHE DE NOËL NOISETTE & CLÉMENTINE 🍊 | Gourmande, fondante et croustillante ! 🎄",
+    "chaine": "JustInCooking",
+    "vues": 22712,
+    "lien": "https://www.youtube.com/watch?v=E8n0afiRvvk",
+    "image": "https://i.ytimg.com/vi/E8n0afiRvvk/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
+   },
+   {
+    "titre": "Bûche vanille, clémentine et pain d'épices #cuisine #recette #buchedenoel #noel #entremet",
+    "chaine": "Casserole et Chocolat",
+    "vues": 2669,
+    "lien": "https://www.youtube.com/watch?v=BcZe5bgfNBM",
+    "image": "https://i.ytimg.com/vi/BcZe5bgfNBM/mqdefault.jpg",
+    "avec": [],
+    "le": "2026-12-08"
    }
   ]
  },
