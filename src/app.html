@@ -421,7 +421,7 @@
               </div>
               <span class="note push" id="tr-maj"></span>
             </div>
-            <div class="tr-legend" aria-hidden="true"><span><i class="tr-c fruit"></i>Fruit</span><span><i class="tr-c légume"></i>Légume</span><span><i class="tr-c recette"></i>Recette</span><span><i class="tr-c recherche"></i>Recherche Google</span><span class="tr-legend-size">Plus la bulle est grande, plus on en parle</span></div>
+            <div class="tr-legend" aria-hidden="true"><span><i class="tr-c fruit"></i>Fruit</span><span><i class="tr-c légume"></i>Légume</span><span><i class="tr-c recette"></i>Recette</span><span><i class="tr-c recherche"></i>Recherche Google ou Pinterest</span><span class="tr-legend-size">Plus la bulle est grande, plus on en parle</span></div>
             <div class="tr-bulles" id="tr-bulles" role="list" aria-label="Bulles de tendances"></div>
             <div class="tr-detail" id="tr-detail" aria-live="polite" hidden></div>
             <p class="note ia-mention" id="tr-note"></p>
@@ -513,7 +513,7 @@
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.38</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.39</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -1891,10 +1891,10 @@
     };
     const ex = full ? r.flatMap((x) => (x.exemples || []).slice(0, 1).map((e) => ({ ...e, terme: x.terme }))).slice(0, 3) : [];
     return `<div class="sub-h">Sur les réseaux cette semaine</div>
-      <div class="ia-rs">${r.map((x) => `<a class="ia-rs-i" href="https://bsky.app/search?q=${encodeURIComponent(x.terme)}" target="_blank" rel="noopener noreferrer" title="${x.bluesky || 0} sur Bluesky, ${x.mastodon || 0} sur Mastodon ; ${x.avant} la semaine d'avant">
-        <b>${esc(x.terme)}</b><span class="ia-rs-n">${x.semaine} message${x.semaine > 1 ? "s" : ""}</span>${evo(x)}<small>${x.type === "recette" ? "recette" : x.saison ? "de saison" : esc(x.type || "")}</small></a>`).join("")}</div>
+      <div class="ia-rs">${r.map((x) => `<a class="ia-rs-i" href="https://bsky.app/search?q=${encodeURIComponent(x.terme)}" target="_blank" rel="noopener noreferrer" title="${x.bluesky || 0} sur Bluesky, ${x.mastodon || 0} sur Mastodon${x.youtube ? `, ${x.youtube} vidéo${x.youtube > 1 ? "s" : ""} YouTube` : ""} ; ${x.avant} la semaine d'avant">
+        <b>${esc(x.terme)}</b><span class="ia-rs-n">${x.semaine} publication${x.semaine > 1 ? "s" : ""}</span>${evo(x)}<small>${x.type === "recette" ? "recette" : x.saison ? "de saison" : esc(x.type || "")}</small></a>`).join("")}</div>
       ${ex.length ? `<div class="ia-quotes">${ex.map((e) => `<a href="${esc(e.lien)}" target="_blank" rel="noopener noreferrer">« ${esc(e.texte)}${e.texte.length >= 160 ? "…" : ""} »<small>${esc(e.reseau || "")} · ${esc(e.terme)}</small></a>`).join("")}</div>` : ""}
-      <p class="note ia-rs-src">Messages publics en français sur Bluesky et Mastodon qui citent le produit dans un contexte cuisine, comparés à la semaine d'avant.</p>`;
+      <p class="note ia-rs-src">Messages publics en français sur Bluesky et Mastodon qui citent le produit dans un contexte cuisine${(agent.reseaux || []).some((x) => x.youtube) ? ", et vidéos recettes YouTube de la semaine" : ""}, comparés à la semaine d'avant.</p>`;
   }
   function renderAgent() {
     ["ia-home"].forEach((id) => {
@@ -2043,7 +2043,7 @@
 
   // ---------- Page Tendances : bulles (taille = force du signal, couleur = type, flèche = sens) ----------
   let trType = "tout", trSel = "";
-  const TR_TYPE = { fruit: "Fruit", "légume": "Légume", recette: "Recette", recherche: "Recherche Google", produit: "Produit" };
+  const TR_TYPE = { fruit: "Fruit", "légume": "Légume", recette: "Recette", recherche: "Recherche (Google ou Pinterest)", produit: "Produit" };
   const trSens = (b) => b.sens === "hausse" ? `▲${b.evolution != null ? " " + b.evolution + " %" : ""}` : b.sens === "baisse" ? `▼ ${Math.abs(b.evolution)} %` : b.sens === "nouveau" ? "nouveau" : "stable";
   // Placement des bulles : chacune vient se coller aux bulles déjà posées, au plus près du centre, sans chevauchement
   function placer(items, W) {
@@ -2073,7 +2073,10 @@
     const box = $("tr-bulles"), det = $("tr-detail");
     const all = (agent && Array.isArray(agent.bulles)) ? agent.bulles : [];
     $("tr-maj").textContent = agent && agent.maj ? "Mis à jour " + newsAgo(agent.maj) : "";
-    $("tr-note").textContent = all.some((b) => b.ia) ? "Résumés et idées rédigés par IA à partir des messages publics (Bluesky, Mastodon) et des recherches Google : vérifiez les sources." : "Sélection automatique à partir des messages publics (Bluesky, Mastodon) et des recherches Google, vérifiez les sources.";
+    // Réseaux réellement lus par le robot ce matin
+    const srcs = ["Bluesky", "Mastodon"].concat(all.some((b) => (b.sources || []).some((x) => x.nom === "YouTube")) ? ["YouTube"] : [], all.some((b) => (b.sources || []).some((x) => x.nom === "Pinterest")) ? ["Pinterest"] : []);
+    const lus = `publications publiques (${srcs.filter((x) => x !== "Pinterest").join(", ")}) et des recherches ${srcs.includes("Pinterest") ? "Google et Pinterest" : "Google"}`;
+    $("tr-note").textContent = all.some((b) => b.ia) ? `Résumés et idées rédigés par IA à partir des ${lus} : vérifiez les sources.` : `Sélection automatique à partir des ${lus}, vérifiez les sources.`;
     const list = all.filter((b) => trType === "tout" || b.type === trType || (trType === "légume" && b.type === "produit"));
     if (!list.length) {
       box.style.height = "";

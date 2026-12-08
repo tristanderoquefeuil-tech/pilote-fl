@@ -4,7 +4,7 @@
 # - Toutes les 3 heures de 9 h à 21 h : actualités seulement.
 # Sources : flux RSS publics (actus), Commission européenne Agri-food Data Portal (cours), INSEE et Open Prices (prix),
 # Google Trends, Bluesky et Mastodon (tendances). IA : Cloudflare Workers AI (offre gratuite) si les secrets
-# CF_ACCOUNT_ID et CF_API_TOKEN existent, sinon sélection automatique par mots-clés. YouTube en option : secret YT_API_KEY.
+# CF_ACCOUNT_ID et CF_API_TOKEN existent, sinon sélection automatique par mots-clés. YouTube en option : secret YT_API_KEY ; Pinterest en option : secret PINTEREST_TOKEN (ou PINTEREST_APP_ID, PINTEREST_APP_SECRET et PINTEREST_REFRESH_TOKEN).
 # Si une source est en panne, les autres sont quand même publiées et le robot se signale en échec à la fin.
 name: Robot du matin
 
@@ -64,6 +64,10 @@ jobs:
           CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
           CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          PINTEREST_TOKEN: ${{ secrets.PINTEREST_TOKEN }}
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
         run: node tools/agent.mjs docs/data/agent.json
 
       - name: Publier s'il y a du nouveau

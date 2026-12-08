@@ -2,7 +2,8 @@
 // Usage : node tools/agent.mjs docs/data/agent.json
 // Exécuté par GitHub Actions (.github/workflows/agent.yml). Entièrement gratuit :
 //  - données du site : docs/data/news.json, cours.json, prix.json et le calendrier des saisons (src/app.html) ;
-//  - tendances : Google Trends France (flux public), Bluesky (API publique sans clé), YouTube en option (clé gratuite) ;
+//  - tendances : Google Trends France (flux public), Bluesky et Mastodon (API publiques sans clé), YouTube en option
+//    (clé gratuite, vidéos et Shorts recettes de la semaine par produit), Pinterest en option (recherches qui montent) ;
 //  - rédaction : Cloudflare Workers AI (offre gratuite, 10 000 « neurones » par jour) si les secrets
 //    CF_ACCOUNT_ID et CF_API_TOKEN existent ; sinon sélection automatique par mots-clés, sans IA.
 // Règles : aucun chiffre ni fait absent des données ; chaque point cite sa source ; si l'IA échoue, le fichier
@@ -14,7 +15,7 @@ import { fileURLToPath } from "node:url";
 const OUT = process.argv[2] || "docs/data/agent.json";
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATA = process.argv[3] || path.join(ROOT, "docs", "data"); // dossier des données du site
-const { CF_ACCOUNT_ID, CF_API_TOKEN, YT_API_KEY } = process.env;
+const { CF_ACCOUNT_ID, CF_API_TOKEN, YT_API_KEY, PINTEREST_TOKEN, PINTEREST_APP_ID, PINTEREST_APP_SECRET, PINTEREST_REFRESH_TOKEN } = process.env;
 const MODELES = ["@cf/mistralai/mistral-small-3.1-24b-instruct", "@cf/google/gemma-4-26b-a4b-it"]; // gratuits, bons en français
 const UA = "Mozilla/5.0 (compatible; PiloteFL-IA/1.0; +https://tristanderoquefeuil-tech.github.io/pilote-fl/)";
 const MOIS_LONG = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
@@ -180,12 +181,79 @@ async function youtube() {
   const j = JSON.parse(await getTexte(u));
   return (j.items || []).map((v) => ({ titre: v.snippet.title.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&"), chaine: v.snippet.channelTitle, lien: "https://www.youtube.com/watch?v=" + v.id.videoId })).slice(0, 6);
 }
+// YouTube par produit : vidéos et Shorts recettes publiés cette semaine en France qui citent le produit dans leur titre.
+// Quota gratuit : 10 000 unités par jour ; une recherche coûte 100 unités, d'où 45 recherches au plus (4 500 unités).
+const vuesTxt = (n) => n >= 1e6 ? (Math.round(n / 1e5) / 10).toString().replace(".", ",") + " M de vues" : n.toLocaleString("fr-FR").replace(/\s/g, " ") + " vue" + (n > 1 ? "s" : "");
+async function youtubeTermes() {
+  if (!YT_API_KEY) return {};
+  const apres = new Date(Date.now() - 7 * 864e5).toISOString(), out = {}, ids = [];
+  const liste = [...TERMES].sort((a, b) => (b.saison - a.saison) || ((a.type === "recette") - (b.type === "recette"))).slice(0, 45);
+  for (const t of liste) {
+    try {
+      const q = t.type === "recette" ? t.terme : t.terme + " recette";
+      const j = JSON.parse(await getTexte(`https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&q=${encodeURIComponent(q)}&regionCode=FR&relevanceLanguage=fr&order=viewCount&publishedAfter=${apres}&maxResults=10&key=${YT_API_KEY}`));
+      const mot = motExact(t.terme);
+      const v = (j.items || []).filter((x) => x.id && x.id.videoId && x.snippet && mot.test(norm(decode(x.snippet.title))) && !NON_ALIM.test(x.snippet.title))
+        .map((x) => ({ id: x.id.videoId, titre: decode(x.snippet.title), chaine: decode(x.snippet.channelTitle || "") }));
+      out[t.terme] = { n: v.length, vues: 0, videos: v };
+      v.forEach((x) => ids.push(x.id));
+      await pause(150);
+    } catch (e) { console.warn("YouTube", t.terme, e.message); if (/HTTP 40[03]/.test(e.message)) break; } // clé refusée ou quota épuisé : on s'arrête
+  }
+  // Nombre de vues : une requête (1 unité) pour 50 vidéos
+  const vues = {};
+  for (let i = 0; i < ids.length; i += 50) {
+    try {
+      const j = JSON.parse(await getTexte(`https://www.googleapis.com/youtube/v3/videos?part=statistics&id=${ids.slice(i, i + 50).join(",")}&key=${YT_API_KEY}`));
+      for (const x of j.items || []) vues[x.id] = +((x.statistics || {}).viewCount) || 0;
+    } catch (e) { console.warn("YouTube vues", e.message); }
+  }
+  for (const k of Object.keys(out)) {
+    out[k].videos.forEach((x) => { x.vues = vues[x.id] || 0; });
+    out[k].videos.sort((a, b) => b.vues - a.vues);
+    out[k].vues = out[k].videos.reduce((t, x) => t + x.vues, 0);
+  }
+  console.log(`YouTube : ${Object.values(out).reduce((t, x) => t + x.n, 0)} vidéos de la semaine sur ${Object.keys(out).length} sujets`);
+  return out;
+}
+// Pinterest : recherches qui montent en France (API officielle, application Pinterest validée nécessaire).
+// Jeton : PINTEREST_TOKEN, ou renouvelé à chaque passage avec PINTEREST_APP_ID, PINTEREST_APP_SECRET et PINTEREST_REFRESH_TOKEN.
+async function pinterestJeton() {
+  if (PINTEREST_APP_ID && PINTEREST_APP_SECRET && PINTEREST_REFRESH_TOKEN) {
+    try {
+      const r = await fetch("https://api.pinterest.com/v5/oauth/token", {
+        method: "POST", signal: AbortSignal.timeout(20000),
+        headers: { Authorization: "Basic " + Buffer.from(`${PINTEREST_APP_ID}:${PINTEREST_APP_SECRET}`).toString("base64"), "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({ grant_type: "refresh_token", refresh_token: PINTEREST_REFRESH_TOKEN }).toString(),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.access_token) return j.access_token;
+      console.warn("Pinterest : jeton non renouvelé (HTTP " + r.status + ")");
+    } catch (e) { console.warn("Pinterest : jeton non renouvelé,", e.message); }
+  }
+  return PINTEREST_TOKEN || "";
+}
+async function pinterest() {
+  const jeton = await pinterestJeton();
+  if (!jeton) return [];
+  const j = JSON.parse(await getTexte("https://api.pinterest.com/v5/trends/keywords/FR/top/growing?limit=50", { headers: { Authorization: "Bearer " + jeton } }));
+  const out = (j.trends || []).filter((t) => t.keyword && ALIM.test(norm(t.keyword)))
+    .map((t) => ({ mot: String(t.keyword).trim(), semaine: +t.pct_growth_wow || 0, mois: +t.pct_growth_mom || 0, an: +t.pct_growth_yoy || 0 })).slice(0, 12);
+  console.log(`Pinterest : ${out.length} recherches alimentaires qui montent`);
+  return out;
+}
 const sans = async (f, nom) => { try { return await f(); } catch (e) { console.warn(nom, "indisponible :", e.message); return []; } };
 const [trends, bs, ma, yt] = [await sans(googleTrends, "Google Trends"), await sans(bluesky, "Bluesky"), await sans(mastodon, "Mastodon"), await sans(youtube, "YouTube")];
-// Réseaux : mentions de la semaine (Bluesky + Mastodon) et comparaison avec la semaine d'avant
+const ytT = (await sans(youtubeTermes, "YouTube par produit")) || {}, pin = await sans(pinterest, "Pinterest");
+// Base de comparaison YouTube : le passage précédent (s'il n'y en a pas, pas de hausse inventée)
+const ytAvant = (ancien && ancien.youtubeTermes) || {};
+const pinDe = (terme) => { const m = motExact(terme); return pin.find((p) => m.test(norm(p.mot))); };
+// Réseaux : publications de la semaine (messages Bluesky + Mastodon, vidéos YouTube) et comparaison avec la semaine d'avant
 const reseaux = TERMES.map((t) => {
-  const b = bs[t.terme] || { s: 0, a: 0, ex: [] }, m = ma[t.terme] || { s: 0, a: 0, ex: [] };
-  return { ...t, semaine: b.s + m.s, avant: b.a + m.a, bluesky: b.s, mastodon: m.s, exemples: [...m.ex, ...b.ex].slice(0, 2) };
+  const b = bs[t.terme] || { s: 0, a: 0, ex: [] }, m = ma[t.terme] || { s: 0, a: 0, ex: [] }, y = (ytT && ytT[t.terme]) || { n: 0, vues: 0, videos: [] };
+  const ya = ytAvant[t.terme] ? +ytAvant[t.terme].n || 0 : y.n;
+  const exY = y.videos.slice(0, 1).map((v) => ({ texte: `${v.titre} (${v.chaine}${v.vues ? ", " + vuesTxt(v.vues) : ""})`, lien: "https://www.youtube.com/watch?v=" + v.id, reseau: "YouTube" }));
+  return { ...t, semaine: b.s + m.s + y.n, avant: b.a + m.a + ya, bluesky: b.s, mastodon: m.s, youtube: y.n, youtubeVues: y.vues, exemples: [...[...m.ex, ...b.ex].slice(0, 2), ...exY] };
 }).filter((r) => r.semaine > 0).sort((x, y) => y.semaine - x.semaine);
 // Un même message ne sert d'exemple qu'une fois
 const dejaVus = new Set();
@@ -206,8 +274,17 @@ const bullesBase = [
     sources: [
       r.bluesky ? { nom: "Bluesky", n: r.bluesky, lien: `https://bsky.app/search?q=${encodeURIComponent(r.terme)}` } : null,
       r.mastodon ? { nom: "Mastodon", n: r.mastodon, lien: (r.exemples.find((e) => e.reseau === "Mastodon") || {}).lien || "" } : null,
+      r.youtube ? { nom: "YouTube", n: `${r.youtube} vidéo${r.youtube > 1 ? "s" : ""}${r.youtubeVues ? ", " + vuesTxt(r.youtubeVues) : ""}`, lien: `https://www.youtube.com/results?search_query=${encodeURIComponent(r.type === "recette" ? r.terme : r.terme + " recette")}&sp=EgIIAw%253D%253D` } : null,
+      pinDe(r.terme) ? { nom: "Pinterest", n: `${pinDe(r.terme).mois > 0 ? "+" : ""}${Math.round(pinDe(r.terme).mois)} % de recherches sur un mois`, lien: "https://trends.pinterest.com/" } : null,
     ].filter(Boolean),
     exemples: r.exemples,
+  })),
+  // Pinterest : recherches qui montent, hors produits déjà en bulle
+  ...pin.filter((p) => !reseaux.filter((r) => r.semaine >= 3).slice(0, 16).some((r) => motExact(r.terme).test(norm(p.mot)))).slice(0, 3).map((p) => ({
+    sujet: p.mot, type: "recherche", saison: false, semaine: null, avant: null, sens: "hausse", evolution: p.mois > 0 ? Math.round(p.mois) : null,
+    force: Math.min(100, 30 + Math.round(Math.log10(Math.max(0, p.mois) + 1) * 20)),
+    sources: [{ nom: "Pinterest", n: `${p.mois > 0 ? "+" : ""}${Math.round(p.mois)} % sur un mois`, lien: "https://trends.pinterest.com/" }],
+    exemples: [],
   })),
   ...trends.slice(0, 4).map((t) => ({
     sujet: t.sujet, type: "recherche", saison: false, semaine: null, avant: null, sens: "hausse", evolution: null,
@@ -216,9 +293,9 @@ const bullesBase = [
     exemples: t.actu ? [{ texte: t.actu, lien: "", reseau: "Google Actualités" }] : [],
   })),
 ].map((b, i) => ({ id: "B" + (i + 1), ...b }));
-const signalDe = (b) => b.type === "recherche" ? `recherche en hausse sur Google en France (${b.sources[0].n})` : `${b.semaine} messages cette semaine sur les réseaux (${b.avant} la semaine d'avant)`;
+const signalDe = (b) => b.type === "recherche" ? `recherche en hausse sur ${b.sources[0].nom === "Pinterest" ? "Pinterest" : "Google"} en France (${b.sources[0].n})` : `${b.semaine} publications cette semaine sur les réseaux (${b.avant} la semaine d'avant)`;
 function resumeRegles(b) {
-  if (b.type === "recherche") return "Ce sujet fait partie des recherches qui montent sur Google aujourd'hui en France.";
+  if (b.type === "recherche") return b.sources[0].nom === "Pinterest" ? "Ce sujet fait partie des recherches qui montent sur Pinterest en France : les gens préparent leurs prochains repas." : "Ce sujet fait partie des recherches qui montent sur Google aujourd'hui en France.";
   const qui = b.type === "recette" ? "Cette recette" : "Ce produit";
   return { nouveau: `${qui} apparaît dans les conversations cette semaine.`, hausse: `On en parle de plus en plus sur les réseaux.`, baisse: `On en parle moins que la semaine dernière.`, stable: `On en parle autant que la semaine dernière.` }[b.sens];
 }
@@ -347,8 +424,11 @@ if (!sortie) {
   sortie = { ...base, mode: "regles", essentiel, actions: actionsRegles(), tendances: tendancesRegles() };
 }
 // Données brutes des tendances (affichées en détail et lues par le relais « Demander à Pilote IA »)
-sortie.reseaux = reseaux.slice(0, 12).map((r) => ({ terme: r.terme, type: r.type, saison: r.saison, semaine: r.semaine, avant: r.avant, bluesky: r.bluesky, mastodon: r.mastodon, exemples: r.exemples }));
-sortie.sources = { trends, youtube: yt };
+sortie.reseaux = reseaux.slice(0, 12).map((r) => ({ terme: r.terme, type: r.type, saison: r.saison, semaine: r.semaine, avant: r.avant, bluesky: r.bluesky, mastodon: r.mastodon, youtube: r.youtube, exemples: r.exemples }));
+sortie.sources = { trends, youtube: yt, pinterest: pin };
+// Vidéos YouTube par sujet, gardées pour la comparaison du prochain passage (celles d'avant si YouTube n'a pas répondu)
+const ytGarde = Object.keys(ytT || {}).length ? Object.fromEntries(Object.entries(ytT).map(([k, v]) => [k, { n: v.n, vues: v.vues }])) : ytAvant;
+if (Object.keys(ytGarde).length) sortie.youtubeTermes = ytGarde;
 sortie.bulles = bullesBase.filter((b) => !b.hors).map((b) => ({ ...b, signal: signalDe(b), resume: b.resume || resumeRegles(b), idee: b.idee || ideeRayon({ ...b, terme: b.sujet, produit: b.sujet }), ia: !!b.ia }));
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, JSON.stringify(sortie, null, 1) + "\n");
