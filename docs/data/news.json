@@ -1,6 +1,29 @@
 {
- "maj": "2026-12-08T16:08:28.142Z",
+ "maj": "2026-12-08T19:56:33.878Z",
  "articles": [
+  {
+   "titre": "« On vient pour les prix » : en Île-de-France, les petits épiciers sont devenus grands… et bousculent les supermarchés",
+   "source": "Le Parisien",
+   "date": "2026-12-08T17:28:39.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOQlJ1eUZ1eTJ3T01fbzF5QzlOV1FxYlFpcVN1VEJrQ2RqUWFLamFETS1yQ2pzUUtScDlFd2llbk4xTXZHU3FkV0gyaUdyMlphbkxacVNmT1hySWoyTFNXclRKVXdSNTFaTFkydjJfYXVyVTRHVzN0T0xHUzlhYi1DamVYd1BFc3hRUHZvQWRYMktxTkZYd3REQTh5dXppZy11V2FNczl6bHJ0ZlR4X055U25TWFhOVUk5VjN3UWZkM3YtR1dQOTZUNlRyMUdSM2Z6YWh0SEd1bVVVV2R5Vk95VEZCaTlJTE56WVNFd3VxRjhFZUpmRFFzVmI1UVIzTlpTWmZxQk94TVpOVGFfYzZHWjV6NU1kT3A2SlRpc0o5MklLZw?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Supermarchés : comment vérifier que les balances des fruits et légumes ne vous font pas payer trop cher ?",
+   "source": "RTL",
+   "date": "2026-12-08T16:32:43.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZUdxeXF2T2RsWnVXbm5sdFBCMHJTNnV5ZWdoQzktb3A0OWQ0QUpUcjVBWHZ2Y1FqbjdhZ1pIQUNoY0NWTlZIR3oxZ0FVZTZPSTZReDhtSURKMlRrQm10aGpPSzlCR0loV2gzeWFKcTBTSmFiUXotc1BQVlNhNlFGX2kzcE5QUk94aTNXWFh0Q3FubDlxMGNEU2lOQ1NkNzFjMlI1S2IxRHR1SDRKZllrdmg2SWxfT0FmN1ZVZ3VEaHkxSVctNDlPYVpJUUp2YjExb3ZoemF4cDE5SmM4aGlfR1VfVnc2VUQyelNPNlhJSQ?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl",
+    "gms"
+   ]
+  },
   {
    "titre": "Les exportations chinoises de raisins de table continuent de progresser",
    "source": "FreshPlaza",
@@ -322,17 +345,6 @@
    ]
   },
   {
-   "titre": "La nouvelle publicité de Noël d'Intermarché est tombée : un an après le phénomène, le loup n'est plus tout seul (et c'est encore plus émouvant)",
-   "source": "AlloCiné",
-   "date": "2026-12-07T09:58:39.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oQ0F2Z1V1M1VUdXM3eU1lNFhIT0pYYlhkU3k3R2Q4eU9ORWhONTMtc204cnViLUxwc29wZHUySlIwb0FQamh1UHJCaFVLdzFKRjJlSUc0d0xiMUtHR2NTTTZTc2tRVlFwVVBZZDNVWnY?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Les primeurs reconnus comme artisans",
    "source": "Végétable",
    "date": "2026-12-07T05:34:00.000Z",
@@ -359,17 +371,6 @@
    "source": "franceinfo",
    "date": "2026-12-06T10:43:32.000Z",
    "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcTBSLWRpMTY4Qi1SYVREQjRDTzlxTXgtUFREZFk3QVMxV0ZkU2NqQkR4WE9JREcwSnN1cGtucWJteFhvN0xTNks2cFdUR0JqX2wxV0dFUFJHYWRnRV9ILWJDU21LZkV5UkV6dTZjVlQ2WDh3N0JRb1BGWHZxMWl0Z0c5bDRxeXl6aTFIUHlDc25zTTdhVEhDeGRyTURlVEUtS3d3NWJaVlhDb0pmZk1XUFc3a1FDeDM1UkE?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Vosges. Une enseigne de produits à dates courtes va ouvrir dans l’ancien Vosges Market à Saint-Dié",
-   "source": "Vosges Matin",
-   "date": "2026-12-06T06:00:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdnYySzdFcFllV0VmMFQ3eFVnbjZjSjhMdzlZTWFmYnUyV3M3OW50NjlNTTVvdF91bWZRVFpUbFdoUWFwUEpsVjZlQVRUVUdEUFI3akdiS1hKSTQ3bmJXWEgtN283MVp3MjljMDYwMG1mSm0tVmE4aTdWUVNWMUMzT3JWWlUxZldteFNQOHg2UmhEUFdBcTRHa1Z3ZGlCRG1hXzJQdnFYblNaS0ltWFdVX1E1Y0xUa2h3cGhRNGZnTm5ETDh3cmFpc2ZxSGg3WFdTX1hR?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -411,7 +412,7 @@
   },
   {
    "titre": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
-   "source": "franceinfo",
+   "source": "Franceinfo",
    "date": "2026-12-05T19:56:36.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWRJVUxxaU5fZzRpNW9LczhiYzhJdlVBMlUydUxoQWEtQmhPZW5XSy1obGhyWGM0MGZzUy1VOUpYcUpncmNvODM1NE5nbTNveFVlR2tYTG9yMnF3Z2M5X2JlNDFZMHU1ellFZ2pnVnpPMmhCd3VITG5lMlZsejd5MURZUm9yVkJWS3ZhdEdXZTFBcTBMelR4SXB5MGZWZjlZdlVnMnJJeTZnRFkzakxSWHJaOTAtZENKU0pCRHJhWWpFaklLSHBDTHdId3o5S3N6?oc=5",
    "resume": "",
@@ -458,6 +459,17 @@
    "source": "Olivier Dauvers",
    "date": "2026-12-05T19:11:55.000Z",
    "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM2lvd2k4OWVyd0FZTVFOb0dkSndoSC1sVHBUSHozQkx0TGhBUXVzMzAzVThZZHh4Y0MwZnNyaUJ3blNTenY5RzFFNTlwMmRxZlR0ME1LUVVoNF9BVTBKaFNETVNxNTgza0hna25uWXpqN0tiWnhwa05aZm9hLTNoTmwtVV8wVXR2MnpyM25hdGJrekUxU05r?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Consommation. Le loup « mal-aimé » d’Intermarché fait son retour avec une nouvelle publicité diffusée ce samedi",
+   "source": "Le Dauphiné Libéré",
+   "date": "2026-12-05T17:32:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc0pxZXNuUkU4QXdXYUdQa0xBU2FUQkh2UTdFMGhCbEYtVUt2b2lWSElyLUpIbElPcjZ2dGNsdnl2OU5QVVpUWTNKeU1qeF9EUjBQdVg2eFJ0NUM0aks0S253Yk11OWR4bDlDTU54cnVhUUozZUZBMWhOQWFOUnJBZ1R5ZEFvLUV3WGYxYVRYa0ZmZFo5M3ZKaENlbU5wRTkzSlB6LXJJeUhyZllJdnBsMW9Sc2JXUHo5ZWpPY0ZKZm80UjBsWjdGYWRXNTZFajE1eVpN?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -696,28 +708,6 @@
    "img": "",
    "cats": [
     "fl",
-    "gms"
-   ]
-  },
-  {
-   "titre": "Top des entreprises 2026 : à la rencontre des derniers grossistes en fruits et légumes de Blois",
-   "source": "lanouvellerepublique.fr",
-   "date": "2026-12-01T17:14:07.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMHhSdEtEZGVQNUdTOUtOSHQ1bm9TRTdFclFZLWt6QUZPekUybkZncGVCLWtjZzdzY3Jua3RlTDVqbXh4RjNKUnY4MWxtYVJSZUZXVHpOdk15cEdySWJfdUMxTTdxaDBDNjFhMmlHdVFQZHcxcWQ5RGN0TmVQZVZka3JjdE1MSEhWT2pWZ3Z5MVNIbGlaZDcxdm5BSXhfQ1duX3BNR25kYlVVWVphbzd0WEFLekxFZWNMRlhNWWY0ZmhqalRrTGNscUFHbjlzWmdYY01hS2hXdEpfanlSRHpV?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
-   ]
-  },
-  {
-   "titre": "Début des négociations commerciales: une hausse estimée à 4%, voici les produits qui seront les plus impactés",
-   "source": "RMC",
-   "date": "2026-12-01T16:46:46.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQ2VhSmlhbzRPQTRtaGp4aXhkblhQTFZMQnZPZVJ6RXVXR2xGakJ6SllIQkZLZUhkOXJVcm9WRnNLbGFqRVdFSHRFTkpYQVoybXJ1NFhjaXE5d0E3dlJZOUpfamQyMGE2N09vRGlGZ3A2cmxTWGR2UzJyWjlHenI2U2JNQUJIckh0RFlNUkVvRnBnOGtLcTJWS0FHZ3ppMjNSR1VKWG1OcTQ0VHk4UERwWFJJS1NkS1hJdnY1N3M4YlM1dkdCaVZGVlVMb1RfZ0JqOGZlMTZWaXhaSTQ1eHlrc29OeUFQMmJlWWFCRGNOTktHNGRLenc1TnVfMU4?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
     "gms"
    ]
   },
