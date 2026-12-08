@@ -184,6 +184,8 @@ async function youtube() {
 // YouTube par produit : vidéos et Shorts recettes publiés cette semaine en France qui citent le produit dans leur titre.
 // Quota gratuit : 10 000 unités par jour ; une recherche coûte 100 unités, d'où 45 recherches au plus (4 500 unités).
 const vuesTxt = (n) => n >= 1e6 ? (Math.round(n / 1e5) / 10).toString().replace(".", ",") + " M de vues" : n.toLocaleString("fr-FR").replace(/\s/g, " ") + " vue" + (n > 1 ? "s" : "");
+// Miniature YouTube (uniquement i.ytimg.com, image moyenne 320×180)
+const miniature = (th) => { const u = ((th || {}).medium || (th || {}).high || (th || {}).default || {}).url || ""; return /^https:\/\/i\.ytimg\.com\//.test(u) ? u : ""; };
 async function youtubeTermes() {
   if (!YT_API_KEY) return {};
   const apres = new Date(Date.now() - 7 * 864e5).toISOString(), out = {}, ids = [];
@@ -194,7 +196,7 @@ async function youtubeTermes() {
       const j = JSON.parse(await getTexte(`https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&q=${encodeURIComponent(q)}&regionCode=FR&relevanceLanguage=fr&order=viewCount&publishedAfter=${apres}&maxResults=10&key=${YT_API_KEY}`));
       const mot = motExact(t.terme);
       const v = (j.items || []).filter((x) => x.id && x.id.videoId && x.snippet && mot.test(norm(decode(x.snippet.title))) && !NON_ALIM.test(x.snippet.title))
-        .map((x) => ({ id: x.id.videoId, titre: decode(x.snippet.title), chaine: decode(x.snippet.channelTitle || "") }));
+        .map((x) => ({ id: x.id.videoId, titre: decode(x.snippet.title), chaine: decode(x.snippet.channelTitle || ""), desc: decode(x.snippet.description || ""), image: miniature(x.snippet.thumbnails) }));
       out[t.terme] = { n: v.length, vues: 0, videos: v };
       v.forEach((x) => ids.push(x.id));
       await pause(150);
@@ -426,6 +428,29 @@ if (!sortie) {
 // Données brutes des tendances (affichées en détail et lues par le relais « Demander à Pilote IA »)
 sortie.reseaux = reseaux.slice(0, 12).map((r) => ({ terme: r.terme, type: r.type, saison: r.saison, semaine: r.semaine, avant: r.avant, bluesky: r.bluesky, mastodon: r.mastodon, youtube: r.youtube, exemples: r.exemples }));
 sortie.sources = { trends, youtube: yt, pinterest: pin };
+// Recettes de la fiche produit : pour chaque produit de l'appli, les 3 vidéos recettes françaises les plus vues de la semaine,
+// tirées des recherches YouTube déjà faites ci-dessus (aucune recherche en plus, donc rien de plus sur le quota).
+// « avec » = les autres produits de l'appli cités dans le titre ou la description (idée de vente associée du Studio promo).
+const NOMS_PRODUIT = PRODUITS.map((p) => ({ nom: p.nom, mots: [...new Set([...p.nom.split("/").map((x) => x.trim()), ...(p.nom === "Champignon de Paris" ? ["champignon"] : []), ...(p.nom === "Pêche / nectarine" ? ["brugnon"] : [])])].map(norm) }));
+const produitsCites = (texte) => {
+  let t = " " + norm(texte).replace(/[^a-z]+/g, " ") + " ";
+  const trouves = [];
+  if (/ pommes? de terre /.test(t)) { trouves.push("Pomme de terre"); t = t.replace(/ pommes? de terre /g, " "); }
+  for (const p of NOMS_PRODUIT) if (p.nom !== "Pomme de terre" && p.mots.some((m) => new RegExp(" " + m.replace(/[^a-z]+/g, " ").trim() + "(s|x)? ").test(t))) trouves.push(p.nom);
+  return trouves;
+};
+const FRANCAIS = /\b(recette|facile|rapide|maison|avec|pour|sans|soupe|veloute|gratin|tarte|poelee|salade|de|du|des|la|le|les|au|aux|et)\b/i; // texte déjà sans accents
+const recettes = {};
+for (const t of TERMES) {
+  const y = ytT && ytT[t.terme], nom = (PRODUITS.find((p) => p.nom === t.produit) || {}).nom;
+  if (!y || !nom || !y.videos.length) continue;
+  const liste = y.videos.filter((v) => v.vues > 0 && FRANCAIS.test(norm(v.titre)) && CUISINE.test(norm(v.titre + " " + v.desc))).slice(0, 3)
+    .map((v) => ({ titre: v.titre, chaine: v.chaine, vues: v.vues, lien: "https://www.youtube.com/watch?v=" + v.id, image: v.image, avec: produitsCites(v.titre + " " + v.desc).filter((n) => n !== nom).slice(0, 4) }));
+  if (liste.length) recettes[nom] = liste;
+}
+// Si YouTube n'a pas répondu ce matin, on garde celles du passage précédent (moins de 8 jours)
+const recGarde = Object.keys(recettes).length ? recettes : (ancien && ancien.recettes && (now - new Date(ancien.maj)) / 864e5 < 8 ? ancien.recettes : null);
+if (recGarde) { sortie.recettes = recGarde; console.log(`Recettes : ${Object.keys(recGarde).length} produits avec des vidéos de la semaine`); }
 // Vidéos YouTube par sujet, gardées pour la comparaison du prochain passage (celles d'avant si YouTube n'a pas répondu)
 const ytGarde = Object.keys(ytT || {}).length ? Object.fromEntries(Object.entries(ytT).map(([k, v]) => [k, { n: v.n, vues: v.vues }])) : ytAvant;
 if (Object.keys(ytGarde).length) sortie.youtubeTermes = ytGarde;

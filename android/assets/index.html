@@ -1279,6 +1279,19 @@ body.mode-simple .x-expert:not(.force) { display: none !important; }
 #h-car .todo-next { margin-top: 8px; padding-top: 8px; }
 .car-tout { display: block; margin: 6px 0 0 auto; min-height: 0; padding: 2px 0; border: 0; background: none; box-shadow: none; color: var(--leaf); font-size: 0.8rem; font-weight: 600; cursor: pointer; }
 
+/* ===== 3.40 : recettes YouTube (fiche produit) et idée de vente associée (Studio promo) ===== */
+.rec-list, .rec-idees { display: grid; gap: 8px; }
+.rec-row { display: flex; align-items: center; gap: 12px; padding: 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); text-decoration: none; min-width: 0; }
+.rec-row:hover { background: var(--surface-2); border-color: var(--line-strong); }
+.rec-row img { width: 112px; height: 63px; object-fit: cover; border-radius: 8px; flex: none; background: var(--import); }
+.rec-row .grow { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.rec-row b { font-weight: 600; font-size: 0.9rem; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.rec-row small { color: var(--muted); font-size: 0.78rem; }
+.rec-idee { display: grid; gap: 6px; }
+.rec-idee .chip { justify-self: start; white-space: normal; text-align: left; }
+.rec-idee .note { margin: 0; }
+@media (max-width: 520px) { .rec-row img { width: 88px; height: 50px; } .rec-row { gap: 10px; } }
+
 
 /* ===== Cours d'achat : même thème que le reste de l'appli (jetons de pro.css), clair ou sombre selon le système ===== */
 .mk { --mk-bg: var(--surface); --mk-card: var(--surface-2); --mk-line: var(--line); --mk-text: var(--text-2); --mk-mute: var(--muted); --mk-hi: var(--text); --mk-up: var(--bad-ink); --mk-dn: var(--good); --mk-amber: var(--chart-2); }
@@ -1884,7 +1897,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
             <div class="panel span-12">
               <div class="ph"><h3>À propos</h3></div>
               <div class="actions" id="st-update-box" style="margin-bottom:10px" hidden><button type="button" id="st-update">Vérifier les mises à jour</button><span class="note" id="st-update-msg" role="status"></span></div>
-              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.39</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
+              <p class="note" style="margin:0">Pilote F&amp;L · version <span id="st-version">3.40</span> · boîte à outils du category manager fruits et légumes. Données réelles et publiques : cours d'achat de la Commission européenne (Agri-food Data Portal), prix moyens de vente au détail de l'INSEE et relevés en magasin d'Open Prices (Open Food Facts, licence ODbL). Aucun chiffre inventé : sans donnée publique, l'appli vous invite à saisir la vôtre. Site et mises à jour : <a href="https://tristanderoquefeuil-tech.github.io/pilote-fl/" target="_blank" rel="noopener">tristanderoquefeuil-tech.github.io/pilote-fl</a>.</p>
             </div>
           </div>
         </div>
@@ -2857,6 +2870,32 @@ details.mk-panel:not([open]) { padding-block: 12px; }
 
   // ================= Fiche produit =================
   let ficheProd = null, lastFocus = null;
+  // Recettes YouTube de la semaine, par produit (agent.json, robot du matin) : 3 au plus, les plus vues d'abord
+  const vuesFr = (n) => !(n > 0) ? "" : n >= 1e6 ? (Math.round(n / 1e5) / 10).toString().replace(".", ",") + " M de vues" : Math.round(n).toLocaleString("fr-FR").replace(/\s/g, " ") + " vue" + (n > 1 ? "s" : "");
+  const ytImgOk = (u) => /^https:\/\/i\.ytimg\.com\/[\w\/.-]+$/.test(u || "");
+  function recettesDe(nom) {
+    let a = null;
+    try { a = agent; } catch { return []; } // agent.json pas encore lu
+    const r = a && a.recettes;
+    if (!r || typeof r !== "object") return [];
+    const p = findProd(nom), k = p ? p.nom : nom;
+    const l = r[k] || r[Object.keys(r).find((x) => normH(x) === normH(k))] || [];
+    return (Array.isArray(l) ? l : []).filter((v) => v && v.titre && /^https:\/\/www\.youtube\.com\/watch\?v=[\w-]+$/.test(v.lien)).slice(0, 3);
+  }
+  const recRow = (v, avant) => `<a class="rec-row" href="${esc(v.lien)}" target="_blank" rel="noopener noreferrer">` +
+    (ytImgOk(v.image) ? `<img src="${esc(v.image)}" alt="" loading="lazy" width="112" height="63">` : "") +
+    `<span class="grow"><b>${avant || ""}${esc(v.titre)}</b><small>${[esc(v.chaine || ""), vuesFr(v.vues)].filter(Boolean).join(" · ")}</small></span></a>`;
+  // Idée de vente associée : pour chaque produit de l'opération, la recette tendance qui utilise d'autres produits de l'appli
+  function ideesVente(op) {
+    const lignes = op.produits || [], dans = (n) => lignes.some((l) => normH(l.nom) === normH(n));
+    return lignes.map((l) => {
+      const p = findProd(l.nom), rec = p ? recettesDe(p.nom) : [];
+      if (!rec.length) return null;
+      const avecDe = (v) => (v.avec || []).map((n) => findProd(n)).filter((x) => x && x.nom !== p.nom).map((x) => x.nom);
+      const v = rec.find((x) => avecDe(x).length) || rec[0], avec = [...new Set(avecDe(v))];
+      return { nom: p.nom, v, avec, manque: avec.filter((n) => !dans(n)) };
+    }).filter(Boolean);
+  }
   function renderFiche() {
     const nom = ficheProd;
     const p = findProd(nom);
@@ -2892,6 +2931,12 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       const lp = sd[sd.length - 1], ch = chgOf(sd);
       const srcLab = sr.src === "ue" ? "cours réel, prix moyen départ station France (Commission européenne)" : "vos prix d'achat";
       html += `<section><h3>Cours d'achat</h3><div class="mini-kpis"><div><b>${f2(lastOf(sd))} €</b><span>€ HT/kg · semaine ${lp.sem.split("-S")[1]}</span></div><div><b class="${ch > 0 ? "neg" : "pos"}">${sgn(ch)} %</b><span>sur une semaine</span></div><div><b>${f2(maOf(sd))} €</b><span>moyenne 8 semaines</span></div></div><p class="note" style="margin:0">Source : ${srcLab}.</p></section>`;
+    }
+    // Recettes qui marchent cette semaine (YouTube), seulement si le robot en a trouvé
+    {
+      const rec = recettesDe(nom);
+      if (rec.length) html += `<section><h3>Recettes qui marchent cette semaine</h3><div class="rec-list">${rec.map((v) => recRow(v)).join("")}</div>` +
+        `<p class="note x-expert" style="margin:6px 0 0">Vidéos recettes publiées cette semaine en France, les plus vues sur YouTube (relevé du matin). Elles s'ouvrent sur YouTube.</p></section>`;
     }
     // Promos du produit : vos opérations qui le contiennent, puis les temps forts où il est attendu
     {
@@ -4753,6 +4798,7 @@ details.mk-panel:not([open]) { padding-block: 12px; }
         .sort((a, b) => (isFinite(a.tr) ? a.tr : 0) - (isFinite(b.tr) ? b.tr : 0)).slice(0, 12);
       const marge = (l) => { const pp = toNum(l.pp), a = toNum(l.achat); if (!(pp > 0) || !(a > 0)) return NaN; const h = pp / 1.055; return (h - a) / h; };
       const sousAchat = lines.filter((l) => marge(l) < 0).map((l) => l.nom);
+      const idees = ideesVente(op);
       body = `<div class="panel"><div class="ph"><h3>Produits en promotion</h3><span class="note">prix préremplis avec les cours et prix moyens réels quand ils existent, à vérifier</span></div>` +
         (sousAchat.length ? `<p class="srp-alert" role="alert"><b>Prix promo sous le prix d'achat :</b> ${sousAchat.map(esc).join(", ")}. La revente à perte est interdite en France (sauf exceptions encadrées, comme les produits périssables menacés d'altération rapide) : remontez le prix promo ou négociez une participation du fournisseur.</p>` : "") +
         `<div class="scroll"><table class="data" id="pr-lines"><thead><tr><th>Produit</th><th class="r">Prix normal TTC</th><th class="r">Prix promo TTC</th><th class="r">Remise</th><th class="r">Achat HT</th><th class="r">Marge promo</th><th>Mécanique</th><th>PLV</th><th></th></tr></thead><tbody>` +
@@ -4767,6 +4813,10 @@ details.mk-panel:not([open]) { padding-block: 12px; }
             `<td class="tight"><input data-li="${i}" data-f="plv" value="${esc(l.plv || "")}" aria-label="PLV ${esc(l.nom)}"></td>` +
             `<td><button type="button" class="ghost icon-btn" data-ldel="${i}" aria-label="Retirer ${esc(l.nom)}">Retirer</button></td></tr>`; }).join("") ||
           `<tr><td colspan="9" class="empty">Aucun produit. Ajoutez-en ci-dessous.</td></tr>`) + `</tbody></table></div>` +
+        (idees.length ? `<div class="sub-h">Idée de vente associée <span class="note x-expert">· recettes YouTube les plus vues cette semaine</span></div><div class="rec-idees">${idees.map((x) =>
+          `<div class="rec-idee">${recRow(x.v, `${esc(x.nom)} : `)}` +
+          (x.manque.length ? `<button type="button" class="chip" data-addps="${esc(x.manque.join("|"))}">+ Ajouter ${x.manque.map(esc).join(", ")} à l'opération</button>`
+            : x.avec.length ? `<span class="note">Avec ${x.avec.map(esc).join(", ")}, déjà dans l'opération.</span>` : "") + `</div>`).join("")}</div>` : "") +
         `<div class="mk-form" style="margin-top:12px"><input id="pr-add" list="produits-list" placeholder="Ajouter un produit" aria-label="Ajouter un produit" style="max-width:240px"><button type="button" id="pr-add-go">Ajouter</button></div>` +
         (sugg.length ? `<div class="sub-h">En pleine saison en ${MOIS_LONG[s.getMonth()]} : suggestions, les cours en baisse d'abord</div><div class="chips">${sugg.map((p) => `<button type="button" class="chip" data-addp="${esc(p.nom)}"${isFinite(p.tr) ? ` title="Cours d'achat ${sgn(p.tr)} % sur la semaine"` : ""}>+ ${svgOf(p, "ci")} ${esc(p.nom)}${isFinite(p.tr) && Math.abs(p.tr) >= 1 ? ` <small class="${p.tr < 0 ? "pos" : "neg"}">cours ${sgn(p.tr, 0)} %</small>` : ""}</button>`).join("")}</div>` : "") +
         `</div><div class="panel"><div class="ph"><h3>Kit magasin</h3><span class="note">à envoyer aux magasins</span><button type="button" class="push primary" id="pr-copy-kit">Copier le kit</button></div><div class="kit" id="pr-kit">${esc(kitText(op))}</div></div>`;
@@ -4788,6 +4838,11 @@ details.mk-panel:not([open]) { padding-block: 12px; }
       "PRODUITS EN PROMOTION",
       ...(lines.length ? lines : ["• (à compléter)"]),
       "",
+      ...(() => {
+        const idees = ideesVente(op);
+        return idees.length ? ["IDÉE DE VENTE ASSOCIÉE (recettes YouTube les plus vues cette semaine)",
+          ...idees.map((x) => `• ${x.nom} : « ${x.v.titre} »${x.v.chaine ? " (" + x.v.chaine + (x.v.vues > 0 ? ", " + vuesFr(x.v.vues) : "") + ")" : ""}${x.avec.length ? ` → placer à côté : ${x.avec.join(", ")}` : ""}. ${x.v.lien}`), ""] : [];
+      })(),
       "MISE EN PLACE",
       ctrl ? `• Contrôler les prix en caisse le ${dayLong(ctrl.date)}.` : null,
       mep ? `• Implantation prête le ${dayLong(mep.date)} : balisage, affiches et stop-rayons.` : null,
@@ -4855,6 +4910,12 @@ details.mk-panel:not([open]) { padding-block: 12px; }
     if (t.id === "pr-copy-plan") { copyText(planText(op, false), t); return; }
     if (t.id === "pr-copy-xls") { copyText(planText(op, true), t); return; }
     if (t.id === "pr-copy-kit") { copyText(kitText(op), t); return; }
+    const addps = t.closest("[data-addps]"); // idée de vente associée : plusieurs produits d'un coup
+    if (addps) {
+      const nv = addps.dataset.addps.split("|").map(defaultLine).filter((ln) => !(op.produits || []).some((l) => normH(l.nom) === normH(ln.nom)));
+      if (nv.length) await saveOp({ ...op, produits: (op.produits || []).concat(nv) });
+      return;
+    }
     const addp = t.closest("[data-addp]");
     if (addp || t.id === "pr-add-go") {
       const nom = addp ? addp.dataset.addp : $("pr-add").value.trim();

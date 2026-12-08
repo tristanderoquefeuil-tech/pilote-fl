@@ -4,6 +4,12 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.40 — 8 décembre 2026
+
+- **Recettes dans la fiche produit.** Un bloc « Recettes qui marchent cette semaine » montre les 3 vidéos recettes françaises les plus vues de la semaine sur YouTube pour le produit (miniature, titre, chaîne, nombre de vues) ; un appui ouvre la vidéo sur YouTube. Sans vidéo trouvée, le bloc n'apparaît pas.
+- **Idée de vente associée dans le Studio promo.** Dans « Produits et kit magasin », chaque produit de l'opération qui a une recette tendance affiche la recette et les autres produits de l'appli qu'elle utilise (par exemple poireau + pomme de terre pour une soupe), avec un bouton pour les ajouter à l'opération. L'idée est reprise dans le kit magasin copié.
+- Le robot du matin tire ces recettes des recherches YouTube qu'il fait déjà : aucune recherche en plus, le quota gratuit est inchangé. Aucune clé dans l'appli.
+
 ## 3.39 — 4 décembre 2026
 
 - **Tendances : YouTube par produit.** Avec la clé gratuite `YT_API_KEY`, le robot du matin compte, pour chaque produit suivi, les vidéos et Shorts recettes publiés cette semaine en France et leurs vues. Elles s'ajoutent aux messages Bluesky et Mastodon dans la taille des bulles ; le détail d'une bulle montre la vidéo la plus vue et le lien vers les vidéos de la semaine. Au plus 45 recherches par jour, sous le quota gratuit.

@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "3.39",
+  "versionCode": 51,
+  "versionName": "3.40",
   "apk": "https://github.com/tristanderoquefeuil-tech/pilote-fl/releases/latest/download/PiloteFL.apk",
-  "notes": "Tendances : vidéos et Shorts recettes YouTube de la semaine par produit, et recherches qui montent sur Pinterest (dès que les clés gratuites sont ajoutées)."
+  "notes": "Fiche produit : les 3 recettes YouTube les plus vues de la semaine. Studio promo : idée de vente associée (recette tendance et produits à ajouter), reprise dans le kit magasin."
 }
