@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T10:00:44.701Z",
+ "maj": "2026-12-08T10:04:43.498Z",
  "mois": "décembre",
  "mode": "regles",
  "essentiel": [
@@ -46,7 +46,7 @@
  ],
  "actions": [
   {
-   "texte": "Profiter de l'intérêt pour « potimarron » (16 messages sur les réseaux cette semaine contre 9) : mise en avant ou idée recette en rayon.",
+   "texte": "Profiter de l'intérêt pour « raisin » (11 messages sur les réseaux cette semaine contre 6) : mise en avant ou idée recette en rayon.",
    "source": "Bluesky et Mastodon"
   },
   {
@@ -60,20 +60,6 @@
  ],
  "tendances": [
   {
-   "sujet": "potimarron",
-   "signal": "16 messages cette semaine sur les réseaux (9 la semaine d'avant)",
-   "idee": "Rendre « potimarron » plus visible en rayon (bout de gondole, idée recette).",
-   "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=potimarron"
-  },
-  {
-   "sujet": "patate douce",
-   "signal": "9 messages cette semaine sur les réseaux (4 la semaine d'avant)",
-   "idee": "Rendre « patate douce » plus visible en rayon (bout de gondole, idée recette).",
-   "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=patate%20douce"
-  },
-  {
    "sujet": "raisin",
    "signal": "11 messages cette semaine sur les réseaux (6 la semaine d'avant)",
    "idee": "Rendre « raisin » plus visible en rayon (bout de gondole, idée recette).",
@@ -81,11 +67,11 @@
    "lien": "https://bsky.app/search?q=raisin"
   },
   {
-   "sujet": "fraise",
-   "signal": "18 messages cette semaine sur les réseaux (12 la semaine d'avant)",
-   "idee": "Rendre « fraise » plus visible en rayon (bout de gondole, idée recette).",
+   "sujet": "patate douce",
+   "signal": "8 messages cette semaine sur les réseaux (4 la semaine d'avant)",
+   "idee": "Rendre « patate douce » plus visible en rayon (bout de gondole, idée recette).",
    "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=fraise"
+   "lien": "https://bsky.app/search?q=patate%20douce"
   }
  ],
  "reseaux": [
@@ -137,21 +123,16 @@
    "terme": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 53,
+   "semaine": 48,
    "avant": 40,
    "bluesky": 45,
    "mastodon": 3,
-   "youtube": 5,
+   "youtube": 0,
    "exemples": [
     {
      "texte": "Même pas des drôles qui filent des recettes de tartes aux pommes",
      "lien": "https://bsky.app/profile/pascalgoat.bsky.social/post/3n44fhjlpgk2w",
      "reseau": "Bluesky"
-    },
-    {
-     "texte": "Rouler de pommes de terre 🥔 (Jeremlaura_, 210 407 vues)",
-     "lien": "https://www.youtube.com/watch?v=Nco6vg3UoCI",
-     "reseau": "YouTube"
     }
    ]
   },
@@ -159,11 +140,11 @@
    "terme": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 31,
+   "semaine": 27,
    "avant": 24,
    "bluesky": 26,
    "mastodon": 1,
-   "youtube": 4,
+   "youtube": 0,
    "exemples": [
     {
      "texte": "Chili sin carne Lorsqu’à la Rédaction nous avons voulu réduire notre consommation de viande, nous avons commencé par nous poser la question des plats où le goût",
@@ -174,11 +155,6 @@
      "texte": "Foin de ces spéculoos light, goût banane, cerise, thé vert ou cola. Ça c’est du speculoos, on sait ce qu’il y a dedans. Directement cueilli de l’arbre à speculo",
      "lien": "https://bsky.app/profile/encelade-jamnut.bsky.social/post/3n3zptuc45k2k",
      "reseau": "Bluesky"
-    },
-    {
-     "texte": "Bûche forêt noire : chantilly, cerises au sirop et roulage de la génoise pour Noël #shorts (750g, 2 151 vues)",
-     "lien": "https://www.youtube.com/watch?v=4fa1aaJsqjA",
-     "reseau": "YouTube"
     }
    ]
   },
@@ -205,158 +181,6 @@
    ]
   },
   {
-   "terme": "fraise",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 18,
-   "avant": 12,
-   "bluesky": 10,
-   "mastodon": 0,
-   "youtube": 8,
-   "exemples": [
-    {
-     "texte": "🔥 Moulin à café Manuel 1Zpresso J Platine avec assemblage Fraise conique en acier inoxydable (Vendeur Tiers) 111.20 € #BonPlan #BonPlanCourses #Promo",
-     "lien": "https://bsky.app/profile/chasseurdedeals.bsky.social/post/3n44657rfyz26",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "#aventkry Oh là là aujourd'hui c'est apparemment le jour de chance : c'était la plus grande case du calendrier et j'ai eu un long bâton de fruitella et deux min",
-     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n43jaumy7k27",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu ! (Cookrate - Gâteaux, 10 019 vues)",
-     "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
-   "terme": "butternut",
-   "type": "légume",
-   "saison": false,
-   "semaine": 17,
-   "avant": 21,
-   "bluesky": 7,
-   "mastodon": 0,
-   "youtube": 10,
-   "exemples": [
-    {
-     "texte": "Les pâtes à l’aïl ! Soupe butternut et châtaignes Flan de poireaux Salade d’endives aux pommes Indivisible aux pommes Pâtes aux poireaux Chou-fleur rôti aux épi",
-     "lien": "https://bsky.app/profile/jtmponey.bsky.social/post/3n43uncm4ks2o",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Un assaisonnement bien généreux en raifort, des oignons rouges en pickles, et de la butternut rôtie au four saupoudrée de paprika. Version vege avec fêta en bon",
-     "lien": "https://bsky.app/profile/damebrisebourse.bsky.social/post/3n43laskoic2r",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Butternut Squash Mille-Feuille with Fig & Walnut Cheese 🧡✨ #butternut #butternutsquash (Charlie ma Vie, 101 854 vues)",
-     "lien": "https://www.youtube.com/watch?v=oHbGQ2X4AUQ",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
-   "terme": "poire",
-   "type": "fruit",
-   "saison": true,
-   "semaine": 16,
-   "avant": 23,
-   "bluesky": 7,
-   "mastodon": 1,
-   "youtube": 8,
-   "exemples": [
-    {
-     "texte": "Découvrez notre article : \"Le cerf et la biche\" - Terrine de cerf, par La bonne bouffe à sam - Civet de biche au vin rouge, par La tête dans le panier - Daguet ",
-     "lien": "https://mastodon.social/@chefsimon/117749893483110004",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Ma recette de tarte gourmande et généreuse, dans laquelle vous pouvez remplacer la poire par de la pomme, de la rhubarbe, de la mirabelle, etc. 🧑‍🍳 thoanny.fr",
-     "lien": "https://bsky.app/profile/thoanny.fr/post/3n3zgzow4zb23",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "CRUMBLETTE :  la Raclette rencontre le Crumble ✨ | Recette Crumble Pomme, Poire ou Banane sans Four (William's Kitchen, 5 997 vues)",
-     "lien": "https://www.youtube.com/watch?v=GkFSyLdaKRE",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
-   "terme": "potimarron",
-   "type": "légume",
-   "saison": false,
-   "semaine": 16,
-   "avant": 9,
-   "bluesky": 5,
-   "mastodon": 3,
-   "youtube": 8,
-   "exemples": [
-    {
-     "texte": "Découvrez notre article : \"Menu : nos recettes pour la semaine du 7 au 11 décembre 2026\" - Les meilleures lasagnes bolognaise de maman, par Cuisine et Création ",
-     "lien": "https://bsky.app/profile/chefsimon.bsky.social/post/3n3ynumchhc7u",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Risotto crémeux aux champignons et potimarron : l'astuce de chef qui change tout (Le Goût du Monde, 8 741 vues)",
-     "lien": "https://www.youtube.com/watch?v=Njlq-V4Q1kM",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
-   "terme": "clémentine",
-   "type": "fruit",
-   "saison": true,
-   "semaine": 15,
-   "avant": 11,
-   "bluesky": 5,
-   "mastodon": 1,
-   "youtube": 9,
-   "exemples": [
-    {
-     "texte": "Fantine aime les clémentines ! Elle les adore. Elle les aime tellement qu'elle pourrait en manger à longueur de journées. Elle rêve d'être une petite souris: el",
-     "lien": "https://pixelfed.fr/p/Saint_GlinGlin/1035156933611738727",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Hello par ici ♥ Voici un petit Dilomentine (dilophosaure x Clémentine) Il est maintenant dispo' à l'adoption (enfin depuis lundi) #art #dessin #drawing #artwork",
-     "lien": "https://bsky.app/profile/kokolat.bsky.social/post/3n3pb5naf7s2j",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "SAINT JACQUES AUX CLÉMENTINES 🍊🎄 (Leah, 54 874 vues)",
-     "lien": "https://www.youtube.com/watch?v=FZoWma0aYto",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
-   "terme": "tomate",
-   "type": "légume",
-   "saison": false,
-   "semaine": 14,
-   "avant": 16,
-   "bluesky": 9,
-   "mastodon": 1,
-   "youtube": 4,
-   "exemples": [
-    {
-     "texte": "1. façon Nouvelle-Angleterre, à manger avec une tartine de pain chaud beurré : des lentilles vertes cuisinées comme avec de la saucisse (mais sans) et en ajouta",
-     "lien": "https://bsky.app/profile/sebcrzt.mu.social/post/3n43nhf2lns2q",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "PIZZA 4 QUESOS CON O SIN TOMATE? 🍕🧀 #chefroberta #recetas #pizza (Chef Roberta Official, 74 796 vues)",
-     "lien": "https://www.youtube.com/watch?v=UneaUK1UvGs",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
    "terme": "compote",
    "type": "recette",
    "saison": false,
@@ -375,6 +199,153 @@
      "texte": "Moi, hier, j'ai les jambes en compote. On continue! :)",
      "lien": "https://bsky.app/profile/t-gv.ca/post/3n45ijsinv22v",
      "reseau": "Bluesky"
+    }
+   ]
+  },
+  {
+   "terme": "myrtille",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 11,
+   "avant": 10,
+   "bluesky": 2,
+   "mastodon": 0,
+   "youtube": 9,
+   "exemples": [
+    {
+     "texte": "aufres à la myrtille selon une recette de Dorie Greenpan et chinée chez @owiowifouettemoi. On est plutôt du côté croustillant de la gaufre et oui je sais on voi",
+     "lien": "https://bsky.app/profile/dindon.bsky.social/post/3n3mvv7vu2k2u",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Un peu trop tout ce feuilleté à la myrtille... l’impression d’avoir mangé une BRIQUE c’est terrible",
+     "lien": "https://bsky.app/profile/francisaucisse1.bsky.social/post/3n43aodyijs2t",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Porridge myrtilles et granola chocolat (Léa Gallois, 386 vues)",
+     "lien": "https://www.youtube.com/watch?v=dNNYvkMx6jQ",
+     "reseau": "YouTube"
+    }
+   ]
+  },
+  {
+   "terme": "raisin",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 11,
+   "avant": 6,
+   "bluesky": 6,
+   "mastodon": 0,
+   "youtube": 5,
+   "exemples": [
+    {
+     "texte": "L’acier carbone vaut mieux cuisiner à l’huile neutre genre pépin de raisin comme ça de temps en temps tu lui fais aussi un culottage avec après séchage mais pas",
+     "lien": "https://bsky.app/profile/mailalala.bsky.social/post/3n3tmt3war227",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Elle a raison le raisin c'est meh + alors que la grenade c'est le meilleur fruit du monde",
+     "lien": "https://bsky.app/profile/zurbo.fr/post/3n3z5rfleeu27",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Have you tried raisin pie? (Mythical Kitchen, 56 267 vues)",
+     "lien": "https://www.youtube.com/watch?v=oCrwvbZjJV4",
+     "reseau": "YouTube"
+    }
+   ]
+  },
+  {
+   "terme": "tomate",
+   "type": "légume",
+   "saison": false,
+   "semaine": 10,
+   "avant": 16,
+   "bluesky": 9,
+   "mastodon": 1,
+   "youtube": 0,
+   "exemples": [
+    {
+     "texte": "1. façon Nouvelle-Angleterre, à manger avec une tartine de pain chaud beurré : des lentilles vertes cuisinées comme avec de la saucisse (mais sans) et en ajouta",
+     "lien": "https://bsky.app/profile/sebcrzt.mu.social/post/3n43nhf2lns2q",
+     "reseau": "Bluesky"
+    }
+   ]
+  },
+  {
+   "terme": "fraise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 10,
+   "avant": 14,
+   "bluesky": 10,
+   "mastodon": 0,
+   "youtube": 0,
+   "exemples": [
+    {
+     "texte": "🔥 Moulin à café Manuel 1Zpresso J Platine avec assemblage Fraise conique en acier inoxydable (Vendeur Tiers) 111.20 € #BonPlan #BonPlanCourses #Promo",
+     "lien": "https://bsky.app/profile/chasseurdedeals.bsky.social/post/3n44657rfyz26",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "#aventkry Oh là là aujourd'hui c'est apparemment le jour de chance : c'était la plus grande case du calendrier et j'ai eu un long bâton de fruitella et deux min",
+     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n43jaumy7k27",
+     "reseau": "Bluesky"
+    }
+   ]
+  },
+  {
+   "terme": "poivron",
+   "type": "légume",
+   "saison": false,
+   "semaine": 9,
+   "avant": 8,
+   "bluesky": 2,
+   "mastodon": 0,
+   "youtube": 7,
+   "exemples": [
+    {
+     "texte": "Ouais quand j'ai vu les trous je me suis dit direct \"Ce n'est pas cool de piquer le seul poivron rouge du potager après tout ce temps sans rien dire... Mais de ",
+     "lien": "https://bsky.app/profile/mikie1600.bsky.social/post/3n3ukcnnols2x",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Car s'il était aussi fort que ça cru ça aurait peut-être été trop. ^^' Nous on a encore un plant de poivrons dans la terre. J'ai ramassé le tout premier (et der",
+     "lien": "https://bsky.app/profile/mikie1600.bsky.social/post/3n3uihitbo22h",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Sucettes de poivrons rôtis au fromage frais 🎄 Apéro de Noël | Jour 3/24 (unpeugourmande, 1 378 vues)",
+     "lien": "https://www.youtube.com/watch?v=xLGWI9tYDNw",
+     "reseau": "YouTube"
+    }
+   ]
+  },
+  {
+   "terme": "kiwi",
+   "type": "fruit",
+   "saison": true,
+   "semaine": 9,
+   "avant": 8,
+   "bluesky": 2,
+   "mastodon": 1,
+   "youtube": 6,
+   "exemples": [
+    {
+     "texte": "Detail der Oberfläche einer Kiwi für #macromittwoch Detail of the surface of a kiwifruit for #macrowednesday #kiwi #kiwifruit #macro #macrophotography #nahaufna",
+     "lien": "https://pixelfed.social/p/maier-8/1033635012573920310",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Le kiwi est le champion de la vitamine C ? Faux. Vitamine C, par portion : jus d’orange 100 mg (1 verre, 200 g), contre kiwi 61,4 mg (1 kiwi, 75 g). 👉 docteur-",
+     "lien": "https://bsky.app/profile/docteurfitness.bsky.social/post/3n3y5hid4w52j",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "🥝Kiwi Mint Vodka Spritzer🥝 #shorts (mg recipes, 243 477 vues)",
+     "lien": "https://www.youtube.com/watch?v=oE9EPdGhU9U",
+     "reseau": "YouTube"
     }
    ]
   }
@@ -416,21 +387,11 @@
   "pinterest": []
  },
  "recettes": {
-  "Tomate": [
-   {
-    "titre": "Du concentré de tomate sans aucune cuisson 🍅 #shorts",
-    "chaine": "Symbole",
-    "vues": 45562,
-    "lien": "https://www.youtube.com/watch?v=6Fq1c5VNeGs",
-    "image": "https://i.ytimg.com/vi/6Fq1c5VNeGs/mqdefault.jpg",
-    "avec": []
-   }
-  ],
   "Courgette": [
    {
     "titre": "Soupe de courgettes à la crème légère 🍵",
     "chaine": "Jima fit fat ",
-    "vues": 4227,
+    "vues": 4202,
     "lien": "https://www.youtube.com/watch?v=CMGs_o246_w",
     "image": "https://i.ytimg.com/vi/CMGs_o246_w/mqdefault.jpg",
     "avec": []
@@ -446,19 +407,9 @@
    {
     "titre": "Recette de Bricks Fêta Courgette ✨ Arrêtez de manger des bricks grasses pour le Ramadan",
     "chaine": "Nessy Food",
-    "vues": 1313,
+    "vues": 1318,
     "lien": "https://www.youtube.com/watch?v=IWl6uBEshfw",
     "image": "https://i.ytimg.com/vi/IWl6uBEshfw/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Aubergine": [
-   {
-    "titre": "IDÉE DE RECETTE A BASE D’AUBERGINES POUR LES FÊTES DE DÉCEMBRE ",
-    "chaine": "Yao Raissa",
-    "vues": 5101,
-    "lien": "https://www.youtube.com/watch?v=-nhNT3BQReg",
-    "image": "https://i.ytimg.com/vi/-nhNT3BQReg/mqdefault.jpg",
     "avec": []
    }
   ],
@@ -490,46 +441,6 @@
     "avec": []
    }
   ],
-  "Concombre": [
-   {
-    "titre": "Recette de salade de concombre",
-    "chaine": "kfkfoodandgrill",
-    "vues": 1117,
-    "lien": "https://www.youtube.com/watch?v=SY8bN3FB680",
-    "image": "https://i.ytimg.com/vi/SY8bN3FB680/mqdefault.jpg",
-    "avec": [
-     "Salade"
-    ]
-   }
-  ],
-  "Carotte": [
-   {
-    "titre": "Carotte cake healthy protéiné sans whey ! (parfait pour les fringales)",
-    "chaine": "Sananas",
-    "vues": 32286,
-    "lien": "https://www.youtube.com/watch?v=afpmDDuL8aE",
-    "image": "https://i.ytimg.com/vi/afpmDDuL8aE/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "La recette simple et rapide du gâteau à la carotte moelleux",
-    "chaine": "Les Délices d'Élise",
-    "vues": 3801,
-    "lien": "https://www.youtube.com/watch?v=768WG-IzQ2Q",
-    "image": "https://i.ytimg.com/vi/768WG-IzQ2Q/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Le hachis parmentier bœuf carottes bien gratiné de maman!  #cuisine #bonnecuisine #youtubefood",
-    "chaine": "Les recettes de Meghy",
-    "vues": 2722,
-    "lien": "https://www.youtube.com/watch?v=a5oQO_A_iEo",
-    "image": "https://i.ytimg.com/vi/a5oQO_A_iEo/mqdefault.jpg",
-    "avec": [
-     "Pomme"
-    ]
-   }
-  ],
   "Pomme de terre": [
    {
     "titre": "Mille-feuille de pomme de terre",
@@ -537,142 +448,6 @@
     "vues": 289904,
     "lien": "https://www.youtube.com/watch?v=5uaZObbfRtA",
     "image": "https://i.ytimg.com/vi/5uaZObbfRtA/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Endive": [
-   {
-    "titre": "ENDIVES BRAISÉES AUX OIGNONS, Recette végétarienne facile",
-    "chaine": "POPOTE et POTAGER",
-    "vues": 5355,
-    "lien": "https://www.youtube.com/watch?v=Js9uB3q5pX0",
-    "image": "https://i.ytimg.com/vi/Js9uB3q5pX0/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Salade d'endive délicieuse",
-    "chaine": "Noémie",
-    "vues": 1246,
-    "lien": "https://www.youtube.com/watch?v=aiih-2eXijs",
-    "image": "https://i.ytimg.com/vi/aiih-2eXijs/mqdefault.jpg",
-    "avec": [
-     "Salade"
-    ]
-   },
-   {
-    "titre": "Snack healthy en 5 minutes : des barquettes d’endives riches en protéines ! #shorts",
-    "chaine": "Perle Du Nord",
-    "vues": 973,
-    "lien": "https://www.youtube.com/watch?v=de5-I3-txMg",
-    "image": "https://i.ytimg.com/vi/de5-I3-txMg/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Épinard": [
-   {
-    "titre": "Tourte aux épinards: les coulisses",
-    "chaine": "Manger Mieux pour aller Bien - by Sarah ",
-    "vues": 2804,
-    "lien": "https://www.youtube.com/watch?v=zYLJ2l5yu8U",
-    "image": "https://i.ytimg.com/vi/zYLJ2l5yu8U/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "ONE POT POULET CRÉMEUX AUX TOMATES SÉCHÉES ET ÉPINARDS 🥘  #recette #recettefacile #recetterapide",
-    "chaine": "Demotivateur Food",
-    "vues": 1786,
-    "lien": "https://www.youtube.com/watch?v=c7iB-W4nTHc",
-    "image": "https://i.ytimg.com/vi/c7iB-W4nTHc/mqdefault.jpg",
-    "avec": [
-     "Tomate"
-    ]
-   },
-   {
-    "titre": "Épinards + lardons. Un bol de riz simple et gourmand !  #recettefacile #cuisinecoreenne #kfood #시금치",
-    "chaine": "À Table, la Corée !",
-    "vues": 1222,
-    "lien": "https://www.youtube.com/watch?v=u1j1XSwqfek",
-    "image": "https://i.ytimg.com/vi/u1j1XSwqfek/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Radis": [
-   {
-    "titre": "Recette facile Carpaccio de radis 🫜 #fyp #kitchen #cooking #pourtoi",
-    "chaine": "I&M",
-    "vues": 638,
-    "lien": "https://www.youtube.com/watch?v=PmN4-ldKMUs",
-    "image": "https://i.ytimg.com/vi/PmN4-ldKMUs/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Betterave": [
-   {
-    "titre": "MÉLANGEZ L’HUILE D’OLIVE AVEC DE LA BETTERAVE ! 😱 SHEIKH ASSIM AL HAKEEM : UNE RECETTE QUE TOUTES",
-    "chaine": "Parole Du Coran",
-    "vues": 1980,
-    "lien": "https://www.youtube.com/watch?v=EQkl5D8BBY0",
-    "image": "https://i.ytimg.com/vi/EQkl5D8BBY0/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "6/24 Patate douce et tartare de betterave #betterave #bouchées #recette #aperitif #noël",
-    "chaine": "Maison Arquéon",
-    "vues": 1415,
-    "lien": "https://www.youtube.com/watch?v=LA8RD3sZBRY",
-    "image": "https://i.ytimg.com/vi/LA8RD3sZBRY/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Fraise": [
-   {
-    "titre": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu !",
-    "chaine": "Cookrate - Gâteaux",
-    "vues": 10019,
-    "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
-    "image": "https://i.ytimg.com/vi/TzddZOQSnB0/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Recette de gâteau à la fraise  #recette",
-    "chaine": "C'est Meh !",
-    "vues": 6006,
-    "lien": "https://www.youtube.com/watch?v=UT-aKK1QZTE",
-    "image": "https://i.ytimg.com/vi/UT-aKK1QZTE/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Bûche de Noël aux fraises (sans cuisson)",
-    "chaine": "Trois fois par jour (par Marilou)",
-    "vues": 2851,
-    "lien": "https://www.youtube.com/watch?v=ndpdSOVQZh0",
-    "image": "https://i.ytimg.com/vi/ndpdSOVQZh0/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Framboise": [
-   {
-    "titre": "Ma bûche framboise-pistache SIMPLE et inratable 🎄✨🍴  #recettenoel #noel",
-    "chaine": "Ysaline",
-    "vues": 13171,
-    "lien": "https://www.youtube.com/watch?v=OEgD2xed96g",
-    "image": "https://i.ytimg.com/vi/OEgD2xed96g/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Buche de Noël chocolat framboise ⭐️🍫🎄",
-    "chaine": "Axelle - Les petits délices",
-    "vues": 1893,
-    "lien": "https://www.youtube.com/watch?v=ZxWsTLBiHr4",
-    "image": "https://i.ytimg.com/vi/ZxWsTLBiHr4/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Buche de noël framboise citron 💕",
-    "chaine": "Axelle - Les petits délices",
-    "vues": 1645,
-    "lien": "https://www.youtube.com/watch?v=U6HeZGpjlZw",
-    "image": "https://i.ytimg.com/vi/U6HeZGpjlZw/mqdefault.jpg",
     "avec": []
    }
   ],
@@ -701,187 +476,6 @@
     "image": "https://i.ytimg.com/vi/Ss-OkEnRsZY/mqdefault.jpg",
     "avec": []
    }
-  ],
-  "Cerise": [
-   {
-    "titre": "🍝 PÂTES À LA FETA ET AUX TOMATES CERISES | Recette facile et gourmande !",
-    "chaine": "Oh là là, Clacla ! 🥑",
-    "vues": 2029,
-    "lien": "https://www.youtube.com/watch?v=KLZimkLXQCo",
-    "image": "https://i.ytimg.com/vi/KLZimkLXQCo/mqdefault.jpg",
-    "avec": [
-     "Tomate"
-    ]
-   },
-   {
-    "titre": "Overnight oats chocolat-cerise protéiné 🍒🍫 prêt en 5 min la veille",
-    "chaine": "Eric Favre Sport",
-    "vues": 1283,
-    "lien": "https://www.youtube.com/watch?v=tzoOeqGgN98",
-    "image": "https://i.ytimg.com/vi/tzoOeqGgN98/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Clafoutis aux Cerises Dénoyautées 🍒 | Recette Facile et Moelleuse",
-    "chaine": "  Ma Petite Cuisine",
-    "vues": 1011,
-    "lien": "https://www.youtube.com/watch?v=jEOoeZgxtjA",
-    "image": "https://i.ytimg.com/vi/jEOoeZgxtjA/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Abricot": [
-   {
-    "titre": "Smoothie crémeux au melon, pêche, banane et abricot sec #smoothie #recettesimple #recettefacile",
-    "chaine": "Goût Minute",
-    "vues": 922,
-    "lien": "https://www.youtube.com/watch?v=njHP6WLVVXE",
-    "image": "https://i.ytimg.com/vi/njHP6WLVVXE/mqdefault.jpg",
-    "avec": [
-     "Pêche / nectarine",
-     "Melon"
-    ]
-   }
-  ],
-  "Pastèque": [
-   {
-    "titre": "La recette de pastèque fermentée #cultureshock #recettefacile #pickles #watermelon",
-    "chaine": "Paula Bolduratu",
-    "vues": 1514,
-    "lien": "https://www.youtube.com/watch?v=xUW8g5UZTPE",
-    "image": "https://i.ytimg.com/vi/xUW8g5UZTPE/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Salade de Pastèque au Citron Vert et à la Menthe de 33 Calories en 5 Minutes 🍉 Sucrée, Fraîche",
-    "chaine": "Under 50 Calories in 5 Minutes",
-    "vues": 3,
-    "lien": "https://www.youtube.com/watch?v=u_iw1AtNgms",
-    "image": "https://i.ytimg.com/vi/u_iw1AtNgms/mqdefault.jpg",
-    "avec": [
-     "Salade"
-    ]
-   }
-  ],
-  "Prune": [
-   {
-    "titre": "Plantain et prunes braisés : le goût du village à la maison 🇨🇲",
-    "chaine": "Le Cameroun dans l’assiette de Nancy ",
-    "vues": 11073,
-    "lien": "https://www.youtube.com/watch?v=pAOUSZB8JS0",
-    "image": "https://i.ytimg.com/vi/pAOUSZB8JS0/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Figue": [
-   {
-    "titre": "🐐ROLL CHÈVRE FIGUE OIGNONS CARAMÉLISÉS ET NOIX🐐 #recette #fig #chevre #cinnamoroll #fromage",
-    "chaine": "Nouraz cake",
-    "vues": 1939,
-    "lien": "https://www.youtube.com/watch?v=bGjeO-xKF0w",
-    "image": "https://i.ytimg.com/vi/bGjeO-xKF0w/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Figues rôties au chèvre, miel et pistaches : fondant express ! 🧀🍯 #Shorts #Recette #Apero",
-    "chaine": "Yumchei",
-    "vues": 1229,
-    "lien": "https://www.youtube.com/watch?v=kxwS4jMGqso",
-    "image": "https://i.ytimg.com/vi/kxwS4jMGqso/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Croustillants de camembert à la confiture de figue 🧀#calendrierdelavent #recettedenoel",
-    "chaine": "Cook&chill",
-    "vues": 1091,
-    "lien": "https://www.youtube.com/watch?v=-UVXfBe3WHk",
-    "image": "https://i.ytimg.com/vi/-UVXfBe3WHk/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Pomme": [
-   {
-    "titre": "2 pommes et 1 pâte feuilletée 🍎 Un dessert festif et croustillant, prêt en 5 minutes !",
-    "chaine": "Atelier du Délice",
-    "vues": 96700,
-    "lien": "https://www.youtube.com/watch?v=R6-o6d5Larg",
-    "image": "https://i.ytimg.com/vi/R6-o6d5Larg/mqdefault.jpg",
-    "avec": [
-     "Raisin"
-    ]
-   },
-   {
-    "titre": "2 pommes de terre et 1 boîte de thon ! Une recette facile et rapide qui régale toute la famille",
-    "chaine": "Atelier du Délice",
-    "vues": 64503,
-    "lien": "https://www.youtube.com/watch?v=KRz3MmsHYdI",
-    "image": "https://i.ytimg.com/vi/KRz3MmsHYdI/mqdefault.jpg",
-    "avec": [
-     "Pomme de terre"
-    ]
-   },
-   {
-    "titre": "recette gâteau aux pommes 🍎",
-    "chaine": "apricotmaxine",
-    "vues": 45184,
-    "lien": "https://www.youtube.com/watch?v=LVaB44oa3GA",
-    "image": "https://i.ytimg.com/vi/LVaB44oa3GA/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Poire": [
-   {
-    "titre": "CRUMBLETTE :  la Raclette rencontre le Crumble ✨ | Recette Crumble Pomme, Poire ou Banane sans Four",
-    "chaine": "William's Kitchen",
-    "vues": 5997,
-    "lien": "https://www.youtube.com/watch?v=GkFSyLdaKRE",
-    "image": "https://i.ytimg.com/vi/GkFSyLdaKRE/mqdefault.jpg",
-    "avec": [
-     "Pomme"
-    ]
-   },
-   {
-    "titre": "Bûche glacée poire chocolat 🍫 🍐#noel #buche #recette",
-    "chaine": "Il était une fois la pâtisserie",
-    "vues": 4948,
-    "lien": "https://www.youtube.com/watch?v=v7AgkQn-wlA",
-    "image": "https://i.ytimg.com/vi/v7AgkQn-wlA/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "TARTE POIRE CHOCOLAT : ultra fondante, facile et ganache express !",
-    "chaine": "Chef Alfons :  L' art de bien manger",
-    "vues": 4759,
-    "lien": "https://www.youtube.com/watch?v=RID1cQiyLT0",
-    "image": "https://i.ytimg.com/vi/RID1cQiyLT0/mqdefault.jpg",
-    "avec": []
-   }
-  ],
-  "Clémentine": [
-   {
-    "titre": "SAINT JACQUES AUX CLÉMENTINES 🍊🎄",
-    "chaine": "Leah",
-    "vues": 54874,
-    "lien": "https://www.youtube.com/watch?v=FZoWma0aYto",
-    "image": "https://i.ytimg.com/vi/FZoWma0aYto/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Recette de BÛCHE DE NOËL NOISETTE & CLÉMENTINE 🍊 | Gourmande, fondante et croustillante ! 🎄",
-    "chaine": "JustInCooking",
-    "vues": 22712,
-    "lien": "https://www.youtube.com/watch?v=E8n0afiRvvk",
-    "image": "https://i.ytimg.com/vi/E8n0afiRvvk/mqdefault.jpg",
-    "avec": []
-   },
-   {
-    "titre": "Bûche vanille, clémentine et pain d'épices #cuisine #recette #buchedenoel #noel #entremet",
-    "chaine": "Casserole et Chocolat",
-    "vues": 2669,
-    "lien": "https://www.youtube.com/watch?v=BcZe5bgfNBM",
-    "image": "https://i.ytimg.com/vi/BcZe5bgfNBM/mqdefault.jpg",
-    "avec": []
-   }
   ]
  },
  "youtubeTermes": {
@@ -895,171 +489,31 @@
   },
   "chou-fleur": {
    "n": 1,
-   "vues": 42353
-  },
-  "endive": {
-   "n": 6,
-   "vues": 10074
-  },
-  "courge / potiron": {
-   "n": 0,
-   "vues": 0
-  },
-  "betterave": {
-   "n": 5,
-   "vues": 7729
-  },
-  "navet": {
-   "n": 0,
-   "vues": 0
-  },
-  "champignon de paris": {
-   "n": 0,
-   "vues": 0
-  },
-  "pommes": {
-   "n": 5,
-   "vues": 452011
-  },
-  "poire": {
-   "n": 8,
-   "vues": 27189
+   "vues": 42359
   },
   "kiwi": {
    "n": 6,
-   "vues": 727609
-  },
-  "clémentine": {
-   "n": 9,
-   "vues": 95286
-  },
-  "tomate": {
-   "n": 4,
-   "vues": 203432
+   "vues": 727737
   },
   "courgette": {
    "n": 7,
-   "vues": 213586
-  },
-  "aubergine": {
-   "n": 5,
-   "vues": 82961
+   "vues": 213583
   },
   "poivron": {
    "n": 7,
-   "vues": 5258
-  },
-  "concombre": {
-   "n": 3,
-   "vues": 31352
+   "vues": 5246
   },
   "haricot vert": {
    "n": 0,
    "vues": 0
   },
-  "carotte": {
-   "n": 7,
-   "vues": 48425
-  },
-  "brocoli": {
-   "n": 3,
-   "vues": 695155
-  },
-  "épinard": {
-   "n": 7,
-   "vues": 83367
-  },
-  "asperge": {
-   "n": 1,
-   "vues": 1343
-  },
-  "salade": {
-   "n": 0,
-   "vues": 0
-  },
-  "radis": {
-   "n": 2,
-   "vues": 7704
-  },
-  "fraise": {
-   "n": 8,
-   "vues": 26967
-  },
-  "framboise": {
-   "n": 5,
-   "vues": 31971
-  },
   "myrtille": {
    "n": 9,
-   "vues": 1286
-  },
-  "cerise": {
-   "n": 4,
-   "vues": 6474
-  },
-  "abricot": {
-   "n": 2,
-   "vues": 1992
-  },
-  "pêche / nectarine": {
-   "n": 0,
-   "vues": 0
-  },
-  "melon": {
-   "n": 4,
-   "vues": 212615
-  },
-  "pastèque": {
-   "n": 3,
-   "vues": 1523
-  },
-  "prune": {
-   "n": 7,
-   "vues": 17902
-  },
-  "figue": {
-   "n": 10,
-   "vues": 10428
+   "vues": 1284
   },
   "raisin": {
    "n": 5,
-   "vues": 100508
-  },
-  "châtaigne": {
-   "n": 4,
-   "vues": 5907
-  },
-  "rhubarbe": {
-   "n": 2,
-   "vues": 8596
-  },
-  "patate douce": {
-   "n": 1,
-   "vues": 102514
-  },
-  "potimarron": {
-   "n": 8,
-   "vues": 29345
-  },
-  "butternut": {
-   "n": 10,
-   "vues": 249496
-  },
-  "grenade": {
-   "n": 5,
-   "vues": 3082
-  },
-  "mangue": {
-   "n": 0,
-   "vues": 0
-  },
-  "ananas": {
-   "n": 0,
-   "vues": 0
-  },
-  "litchi": {
-   "n": 6,
-   "vues": 25738
+   "vues": 100971
   },
   "avocat recette": {
    "n": 0,
@@ -1145,11 +599,11 @@
    "sujet": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 53,
+   "semaine": 48,
    "avant": 40,
    "sens": "hausse",
-   "evolution": 32,
-   "force": 74,
+   "evolution": 20,
+   "force": 71,
    "sources": [
     {
      "nom": "Bluesky",
@@ -1160,11 +614,6 @@
      "nom": "Mastodon",
      "n": 3,
      "lien": ""
-    },
-    {
-     "nom": "YouTube",
-     "n": "5 vidéos, 452 011 vues",
-     "lien": "https://www.youtube.com/results?search_query=pommes%20recette&sp=EgIIAw%253D%253D"
     }
    ],
    "exemples": [
@@ -1172,14 +621,9 @@
      "texte": "Même pas des drôles qui filent des recettes de tartes aux pommes",
      "lien": "https://bsky.app/profile/pascalgoat.bsky.social/post/3n44fhjlpgk2w",
      "reseau": "Bluesky"
-    },
-    {
-     "texte": "Rouler de pommes de terre 🥔 (Jeremlaura_, 210 407 vues)",
-     "lien": "https://www.youtube.com/watch?v=Nco6vg3UoCI",
-     "reseau": "YouTube"
     }
    ],
-   "signal": "53 publications cette semaine sur les réseaux (40 la semaine d'avant)",
+   "signal": "48 publications cette semaine sur les réseaux (40 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Mettre « pommes » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
@@ -1189,11 +633,11 @@
    "sujet": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 31,
+   "semaine": 27,
    "avant": 24,
    "sens": "hausse",
-   "evolution": 29,
-   "force": 57,
+   "evolution": 13,
+   "force": 53,
    "sources": [
     {
      "nom": "Bluesky",
@@ -1204,11 +648,6 @@
      "nom": "Mastodon",
      "n": 1,
      "lien": "https://lagaziniere850fcs.wordpress.com/2026/12/07/chili-sin-carne/"
-    },
-    {
-     "nom": "YouTube",
-     "n": "4 vidéos, 6 474 vues",
-     "lien": "https://www.youtube.com/results?search_query=cerise%20recette&sp=EgIIAw%253D%253D"
     }
    ],
    "exemples": [
@@ -1221,14 +660,9 @@
      "texte": "Foin de ces spéculoos light, goût banane, cerise, thé vert ou cola. Ça c’est du speculoos, on sait ce qu’il y a dedans. Directement cueilli de l’arbre à speculo",
      "lien": "https://bsky.app/profile/encelade-jamnut.bsky.social/post/3n3zptuc45k2k",
      "reseau": "Bluesky"
-    },
-    {
-     "texte": "Bûche forêt noire : chantilly, cerises au sirop et roulage de la génoise pour Noël #shorts (750g, 2 151 vues)",
-     "lien": "https://www.youtube.com/watch?v=4fa1aaJsqjA",
-     "reseau": "YouTube"
     }
    ],
-   "signal": "31 publications cette semaine sur les réseaux (24 la semaine d'avant)",
+   "signal": "27 publications cette semaine sur les réseaux (24 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Rendre « cerise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
@@ -1269,280 +703,6 @@
   },
   {
    "id": "B6",
-   "sujet": "fraise",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 18,
-   "avant": 12,
-   "sens": "hausse",
-   "evolution": 50,
-   "force": 43,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 10,
-     "lien": "https://bsky.app/search?q=fraise"
-    },
-    {
-     "nom": "YouTube",
-     "n": "8 vidéos, 26 967 vues",
-     "lien": "https://www.youtube.com/results?search_query=fraise%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "🔥 Moulin à café Manuel 1Zpresso J Platine avec assemblage Fraise conique en acier inoxydable (Vendeur Tiers) 111.20 € #BonPlan #BonPlanCourses #Promo",
-     "lien": "https://bsky.app/profile/chasseurdedeals.bsky.social/post/3n44657rfyz26",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "#aventkry Oh là là aujourd'hui c'est apparemment le jour de chance : c'était la plus grande case du calendrier et j'ai eu un long bâton de fruitella et deux min",
-     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n43jaumy7k27",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Un dessert aux fraises et au chocolat comme vous n'en avez jamais vu ! (Cookrate - Gâteaux, 10 019 vues)",
-     "lien": "https://www.youtube.com/watch?v=TzddZOQSnB0",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "18 publications cette semaine sur les réseaux (12 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « fraise » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B7",
-   "sujet": "butternut",
-   "type": "légume",
-   "saison": false,
-   "semaine": 17,
-   "avant": 21,
-   "sens": "baisse",
-   "evolution": -19,
-   "force": 42,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 7,
-     "lien": "https://bsky.app/search?q=butternut"
-    },
-    {
-     "nom": "YouTube",
-     "n": "10 vidéos, 249 496 vues",
-     "lien": "https://www.youtube.com/results?search_query=butternut%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Les pâtes à l’aïl ! Soupe butternut et châtaignes Flan de poireaux Salade d’endives aux pommes Indivisible aux pommes Pâtes aux poireaux Chou-fleur rôti aux épi",
-     "lien": "https://bsky.app/profile/jtmponey.bsky.social/post/3n43uncm4ks2o",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Un assaisonnement bien généreux en raifort, des oignons rouges en pickles, et de la butternut rôtie au four saupoudrée de paprika. Version vege avec fêta en bon",
-     "lien": "https://bsky.app/profile/damebrisebourse.bsky.social/post/3n43laskoic2r",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Butternut Squash Mille-Feuille with Fig & Walnut Cheese 🧡✨ #butternut #butternutsquash (Charlie ma Vie, 101 854 vues)",
-     "lien": "https://www.youtube.com/watch?v=oHbGQ2X4AUQ",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "17 publications cette semaine sur les réseaux (21 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
-   "idee": "Rendre « butternut » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B8",
-   "sujet": "poire",
-   "type": "fruit",
-   "saison": true,
-   "semaine": 16,
-   "avant": 23,
-   "sens": "baisse",
-   "evolution": -30,
-   "force": 41,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 7,
-     "lien": "https://bsky.app/search?q=poire"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://mastodon.social/@chefsimon/117749893483110004"
-    },
-    {
-     "nom": "YouTube",
-     "n": "8 vidéos, 27 189 vues",
-     "lien": "https://www.youtube.com/results?search_query=poire%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Découvrez notre article : \"Le cerf et la biche\" - Terrine de cerf, par La bonne bouffe à sam - Civet de biche au vin rouge, par La tête dans le panier - Daguet ",
-     "lien": "https://mastodon.social/@chefsimon/117749893483110004",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Ma recette de tarte gourmande et généreuse, dans laquelle vous pouvez remplacer la poire par de la pomme, de la rhubarbe, de la mirabelle, etc. 🧑‍🍳 thoanny.fr",
-     "lien": "https://bsky.app/profile/thoanny.fr/post/3n3zgzow4zb23",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "CRUMBLETTE :  la Raclette rencontre le Crumble ✨ | Recette Crumble Pomme, Poire ou Banane sans Four (William's Kitchen, 5 997 vues)",
-     "lien": "https://www.youtube.com/watch?v=GkFSyLdaKRE",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "16 publications cette semaine sur les réseaux (23 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
-   "idee": "Mettre « poire » en tête de rayon avec une idée recette : produit en pleine saison.",
-   "ia": false
-  },
-  {
-   "id": "B9",
-   "sujet": "potimarron",
-   "type": "légume",
-   "saison": false,
-   "semaine": 16,
-   "avant": 9,
-   "sens": "hausse",
-   "evolution": 78,
-   "force": 41,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 5,
-     "lien": "https://bsky.app/search?q=potimarron"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 3,
-     "lien": ""
-    },
-    {
-     "nom": "YouTube",
-     "n": "8 vidéos, 29 345 vues",
-     "lien": "https://www.youtube.com/results?search_query=potimarron%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Découvrez notre article : \"Menu : nos recettes pour la semaine du 7 au 11 décembre 2026\" - Les meilleures lasagnes bolognaise de maman, par Cuisine et Création ",
-     "lien": "https://bsky.app/profile/chefsimon.bsky.social/post/3n3ynumchhc7u",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Risotto crémeux aux champignons et potimarron : l'astuce de chef qui change tout (Le Goût du Monde, 8 741 vues)",
-     "lien": "https://www.youtube.com/watch?v=Njlq-V4Q1kM",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "16 publications cette semaine sur les réseaux (9 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « potimarron » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B10",
-   "sujet": "clémentine",
-   "type": "fruit",
-   "saison": true,
-   "semaine": 15,
-   "avant": 11,
-   "sens": "hausse",
-   "evolution": 36,
-   "force": 40,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 5,
-     "lien": "https://bsky.app/search?q=cl%C3%A9mentine"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://pixelfed.fr/p/Saint_GlinGlin/1035156933611738727"
-    },
-    {
-     "nom": "YouTube",
-     "n": "9 vidéos, 95 286 vues",
-     "lien": "https://www.youtube.com/results?search_query=cl%C3%A9mentine%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Fantine aime les clémentines ! Elle les adore. Elle les aime tellement qu'elle pourrait en manger à longueur de journées. Elle rêve d'être une petite souris: el",
-     "lien": "https://pixelfed.fr/p/Saint_GlinGlin/1035156933611738727",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Hello par ici ♥ Voici un petit Dilomentine (dilophosaure x Clémentine) Il est maintenant dispo' à l'adoption (enfin depuis lundi) #art #dessin #drawing #artwork",
-     "lien": "https://bsky.app/profile/kokolat.bsky.social/post/3n3pb5naf7s2j",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "SAINT JACQUES AUX CLÉMENTINES 🍊🎄 (Leah, 54 874 vues)",
-     "lien": "https://www.youtube.com/watch?v=FZoWma0aYto",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "15 publications cette semaine sur les réseaux (11 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Mettre « clémentine » en tête de rayon avec une idée recette : produit en pleine saison.",
-   "ia": false
-  },
-  {
-   "id": "B11",
-   "sujet": "tomate",
-   "type": "légume",
-   "saison": false,
-   "semaine": 14,
-   "avant": 16,
-   "sens": "baisse",
-   "evolution": -12,
-   "force": 38,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 9,
-     "lien": "https://bsky.app/search?q=tomate"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": ""
-    },
-    {
-     "nom": "YouTube",
-     "n": "4 vidéos, 203 432 vues",
-     "lien": "https://www.youtube.com/results?search_query=tomate%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "1. façon Nouvelle-Angleterre, à manger avec une tartine de pain chaud beurré : des lentilles vertes cuisinées comme avec de la saucisse (mais sans) et en ajouta",
-     "lien": "https://bsky.app/profile/sebcrzt.mu.social/post/3n43nhf2lns2q",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "PIZZA 4 QUESOS CON O SIN TOMATE? 🍕🧀 #chefroberta #recetas #pizza (Chef Roberta Official, 74 796 vues)",
-     "lien": "https://www.youtube.com/watch?v=UneaUK1UvGs",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "14 publications cette semaine sur les réseaux (16 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
-   "idee": "Rendre « tomate » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B12",
    "sujet": "compote",
    "type": "recette",
    "saison": false,
@@ -1576,149 +736,7 @@
    "ia": false
   },
   {
-   "id": "B13",
-   "sujet": "framboise",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 13,
-   "avant": 11,
-   "sens": "hausse",
-   "evolution": 18,
-   "force": 37,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 7,
-     "lien": "https://bsky.app/search?q=framboise"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://mastodon.social/@chefsimon/117734073815431128"
-    },
-    {
-     "nom": "YouTube",
-     "n": "5 vidéos, 31 971 vues",
-     "lien": "https://www.youtube.com/results?search_query=framboise%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Découvrez notre sélection : \"Bûches de Noël maison : roulées, fruitées ou au chocolat\" - Bûche roulée chocolat au lait sésame noir et yuzu, par LesPetitesChouqu",
-     "lien": "https://mastodon.social/@chefsimon/117734073815431128",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "🚨 Attention gourmands ! Votre dessert \"Croustillant framboise chocolat blanc\" du Patissier Normand peut abriter la fameuse Listeria. Ne le mangez pas ! Plus d'",
-     "lien": "https://bsky.app/profile/alerteassiette.bsky.social/post/3n42uis7ols2d",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Ma bûche framboise-pistache SIMPLE et inratable 🎄✨🍴  #recettenoel #noel (Ysaline, 13 171 vues)",
-     "lien": "https://www.youtube.com/watch?v=OEgD2xed96g",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "13 publications cette semaine sur les réseaux (11 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Rendre « framboise » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B14",
-   "sujet": "figue",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 13,
-   "avant": 12,
-   "sens": "stable",
-   "evolution": 8,
-   "force": 37,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 3,
-     "lien": "https://bsky.app/search?q=figue"
-    },
-    {
-     "nom": "YouTube",
-     "n": "10 vidéos, 10 428 vues",
-     "lien": "https://www.youtube.com/results?search_query=figue%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Le seul vrai reproche tenait en une bizarrerie : trois circuits, dont l'Arc-en-ciel, ne font qu'un tour au lieu de trois. Le test en faisait une affaire d'État,",
-     "lien": "https://bsky.app/profile/krinein.com/post/3n3peecrft22v",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "🥊 La réponse du duel. Vitamine C, portion contre portion : fraises 67,5 mg, figue des traces. À lire aussi, côté prise de sang : notre fiche « Glutathion oxydé",
-     "lien": "https://bsky.app/profile/docteurfitness.bsky.social/post/3n3m7j6jv6t2b",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "🐐ROLL CHÈVRE FIGUE OIGNONS CARAMÉLISÉS ET NOIX🐐 #recette #fig #chevre #cinnamoroll #fromage (Nouraz cake, 1 939 vues)",
-     "lien": "https://www.youtube.com/watch?v=bGjeO-xKF0w",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "13 publications cette semaine sur les réseaux (12 la semaine d'avant)",
-   "resume": "On en parle autant que la semaine dernière.",
-   "idee": "Rendre « figue » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B15",
-   "sujet": "carotte",
-   "type": "légume",
-   "saison": false,
-   "semaine": 12,
-   "avant": 15,
-   "sens": "baisse",
-   "evolution": -20,
-   "force": 35,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 4,
-     "lien": "https://bsky.app/search?q=carotte"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://piaille.fr/@ferme_eclache/117728947428482985"
-    },
-    {
-     "nom": "YouTube",
-     "n": "7 vidéos, 48 425 vues",
-     "lien": "https://www.youtube.com/results?search_query=carotte%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Panier Amapoêle Mardi 8 décembre : Carotte, Chicorée ou Laitue, Navet, Poireau, Pomme de terre # légumes # bio # amap # agriculture_biologique # paysan # maraîc",
-     "lien": "https://piaille.fr/@ferme_eclache/117728947428482985",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Bêta-carotène : la patate douce arrive devant la carotte dans le classement, avec 21 000 µg par assiette de 200 g. Les légumes colorés offrent plusieurs autres ",
-     "lien": "https://bsky.app/profile/docteurfitness.bsky.social/post/3n3ucfcu3c72h",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Carotte cake healthy protéiné sans whey ! (parfait pour les fringales) (Sananas, 32 286 vues)",
-     "lien": "https://www.youtube.com/watch?v=afpmDDuL8aE",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "12 publications cette semaine sur les réseaux (15 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
-   "idee": "Rendre « carotte » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B16",
+   "id": "B7",
    "sujet": "myrtille",
    "type": "fruit",
    "saison": false,
@@ -1735,7 +753,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "9 vidéos, 1 286 vues",
+     "n": "9 vidéos, 1 284 vues",
      "lien": "https://www.youtube.com/results?search_query=myrtille%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1759,6 +777,367 @@
    "signal": "11 publications cette semaine sur les réseaux (10 la semaine d'avant)",
    "resume": "On en parle de plus en plus sur les réseaux.",
    "idee": "Rendre « myrtille » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B8",
+   "sujet": "raisin",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 11,
+   "avant": 6,
+   "sens": "hausse",
+   "evolution": 83,
+   "force": 34,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 6,
+     "lien": "https://bsky.app/search?q=raisin"
+    },
+    {
+     "nom": "YouTube",
+     "n": "5 vidéos, 100 971 vues",
+     "lien": "https://www.youtube.com/results?search_query=raisin%20recette&sp=EgIIAw%253D%253D"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "L’acier carbone vaut mieux cuisiner à l’huile neutre genre pépin de raisin comme ça de temps en temps tu lui fais aussi un culottage avec après séchage mais pas",
+     "lien": "https://bsky.app/profile/mailalala.bsky.social/post/3n3tmt3war227",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Elle a raison le raisin c'est meh + alors que la grenade c'est le meilleur fruit du monde",
+     "lien": "https://bsky.app/profile/zurbo.fr/post/3n3z5rfleeu27",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Have you tried raisin pie? (Mythical Kitchen, 56 267 vues)",
+     "lien": "https://www.youtube.com/watch?v=oCrwvbZjJV4",
+     "reseau": "YouTube"
+    }
+   ],
+   "signal": "11 publications cette semaine sur les réseaux (6 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « raisin » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B9",
+   "sujet": "tomate",
+   "type": "légume",
+   "saison": false,
+   "semaine": 10,
+   "avant": 16,
+   "sens": "baisse",
+   "evolution": -37,
+   "force": 32,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 9,
+     "lien": "https://bsky.app/search?q=tomate"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": ""
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "1. façon Nouvelle-Angleterre, à manger avec une tartine de pain chaud beurré : des lentilles vertes cuisinées comme avec de la saucisse (mais sans) et en ajouta",
+     "lien": "https://bsky.app/profile/sebcrzt.mu.social/post/3n43nhf2lns2q",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "10 publications cette semaine sur les réseaux (16 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
+   "idee": "Rendre « tomate » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B10",
+   "sujet": "fraise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 10,
+   "avant": 14,
+   "sens": "baisse",
+   "evolution": -29,
+   "force": 32,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 10,
+     "lien": "https://bsky.app/search?q=fraise"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "🔥 Moulin à café Manuel 1Zpresso J Platine avec assemblage Fraise conique en acier inoxydable (Vendeur Tiers) 111.20 € #BonPlan #BonPlanCourses #Promo",
+     "lien": "https://bsky.app/profile/chasseurdedeals.bsky.social/post/3n44657rfyz26",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "#aventkry Oh là là aujourd'hui c'est apparemment le jour de chance : c'était la plus grande case du calendrier et j'ai eu un long bâton de fruitella et deux min",
+     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n43jaumy7k27",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "10 publications cette semaine sur les réseaux (14 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
+   "idee": "Rendre « fraise » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B11",
+   "sujet": "poivron",
+   "type": "légume",
+   "saison": false,
+   "semaine": 9,
+   "avant": 8,
+   "sens": "hausse",
+   "evolution": 13,
+   "force": 31,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 2,
+     "lien": "https://bsky.app/search?q=poivron"
+    },
+    {
+     "nom": "YouTube",
+     "n": "7 vidéos, 5 246 vues",
+     "lien": "https://www.youtube.com/results?search_query=poivron%20recette&sp=EgIIAw%253D%253D"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Ouais quand j'ai vu les trous je me suis dit direct \"Ce n'est pas cool de piquer le seul poivron rouge du potager après tout ce temps sans rien dire... Mais de ",
+     "lien": "https://bsky.app/profile/mikie1600.bsky.social/post/3n3ukcnnols2x",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Car s'il était aussi fort que ça cru ça aurait peut-être été trop. ^^' Nous on a encore un plant de poivrons dans la terre. J'ai ramassé le tout premier (et der",
+     "lien": "https://bsky.app/profile/mikie1600.bsky.social/post/3n3uihitbo22h",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Sucettes de poivrons rôtis au fromage frais 🎄 Apéro de Noël | Jour 3/24 (unpeugourmande, 1 378 vues)",
+     "lien": "https://www.youtube.com/watch?v=xLGWI9tYDNw",
+     "reseau": "YouTube"
+    }
+   ],
+   "signal": "9 publications cette semaine sur les réseaux (8 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « poivron » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B12",
+   "sujet": "kiwi",
+   "type": "fruit",
+   "saison": true,
+   "semaine": 9,
+   "avant": 8,
+   "sens": "hausse",
+   "evolution": 13,
+   "force": 31,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 2,
+     "lien": "https://bsky.app/search?q=kiwi"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://pixelfed.social/p/maier-8/1033635012573920310"
+    },
+    {
+     "nom": "YouTube",
+     "n": "6 vidéos, 727 737 vues",
+     "lien": "https://www.youtube.com/results?search_query=kiwi%20recette&sp=EgIIAw%253D%253D"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Detail der Oberfläche einer Kiwi für #macromittwoch Detail of the surface of a kiwifruit for #macrowednesday #kiwi #kiwifruit #macro #macrophotography #nahaufna",
+     "lien": "https://pixelfed.social/p/maier-8/1033635012573920310",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Le kiwi est le champion de la vitamine C ? Faux. Vitamine C, par portion : jus d’orange 100 mg (1 verre, 200 g), contre kiwi 61,4 mg (1 kiwi, 75 g). 👉 docteur-",
+     "lien": "https://bsky.app/profile/docteurfitness.bsky.social/post/3n3y5hid4w52j",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "🥝Kiwi Mint Vodka Spritzer🥝 #shorts (mg recipes, 243 477 vues)",
+     "lien": "https://www.youtube.com/watch?v=oE9EPdGhU9U",
+     "reseau": "YouTube"
+    }
+   ],
+   "signal": "9 publications cette semaine sur les réseaux (8 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Mettre « kiwi » en tête de rayon avec une idée recette : produit en pleine saison.",
+   "ia": false
+  },
+  {
+   "id": "B13",
+   "sujet": "courgette",
+   "type": "légume",
+   "saison": false,
+   "semaine": 8,
+   "avant": 10,
+   "sens": "baisse",
+   "evolution": -20,
+   "force": 29,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 1,
+     "lien": "https://bsky.app/search?q=courgette"
+    },
+    {
+     "nom": "YouTube",
+     "n": "7 vidéos, 213 583 vues",
+     "lien": "https://www.youtube.com/results?search_query=courgette%20recette&sp=EgIIAw%253D%253D"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Courgette Chiara. 🥲 C'est pour ça que j'ose pas en faire. Dès qu'on autorise l'anonymat, y'aura tjr qqn pour tout gâcher. Je me souviens que j'avais fait un so",
+     "lien": "https://bsky.app/profile/kirarosa1.bsky.social/post/3n3nhocxhc227",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Calamari-Inspired Courgette – Everyone Can Join In! 💚 (Golinejadi /Instagram /TikTok, 201 513 vues)",
+     "lien": "https://www.youtube.com/watch?v=DMqrOPvTlXk",
+     "reseau": "YouTube"
+    }
+   ],
+   "signal": "8 publications cette semaine sur les réseaux (10 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
+   "idee": "Rendre « courgette » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B14",
+   "sujet": "framboise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 8,
+   "avant": 11,
+   "sens": "baisse",
+   "evolution": -27,
+   "force": 29,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 7,
+     "lien": "https://bsky.app/search?q=framboise"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://mastodon.social/@chefsimon/117734073815431128"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Découvrez notre sélection : \"Bûches de Noël maison : roulées, fruitées ou au chocolat\" - Bûche roulée chocolat au lait sésame noir et yuzu, par LesPetitesChouqu",
+     "lien": "https://mastodon.social/@chefsimon/117734073815431128",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "🚨 Attention gourmands ! Votre dessert \"Croustillant framboise chocolat blanc\" du Patissier Normand peut abriter la fameuse Listeria. Ne le mangez pas ! Plus d'",
+     "lien": "https://bsky.app/profile/alerteassiette.bsky.social/post/3n42uis7ols2d",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "8 publications cette semaine sur les réseaux (11 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
+   "idee": "Rendre « framboise » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B15",
+   "sujet": "poire",
+   "type": "fruit",
+   "saison": true,
+   "semaine": 8,
+   "avant": 23,
+   "sens": "baisse",
+   "evolution": -65,
+   "force": 29,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 7,
+     "lien": "https://bsky.app/search?q=poire"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://mastodon.social/@chefsimon/117749893483110004"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Découvrez notre article : \"Le cerf et la biche\" - Terrine de cerf, par La bonne bouffe à sam - Civet de biche au vin rouge, par La tête dans le panier - Daguet ",
+     "lien": "https://mastodon.social/@chefsimon/117749893483110004",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Ma recette de tarte gourmande et généreuse, dans laquelle vous pouvez remplacer la poire par de la pomme, de la rhubarbe, de la mirabelle, etc. 🧑‍🍳 thoanny.fr",
+     "lien": "https://bsky.app/profile/thoanny.fr/post/3n3zgzow4zb23",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "8 publications cette semaine sur les réseaux (23 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
+   "idee": "Mettre « poire » en tête de rayon avec une idée recette : produit en pleine saison.",
+   "ia": false
+  },
+  {
+   "id": "B16",
+   "sujet": "patate douce",
+   "type": "légume",
+   "saison": false,
+   "semaine": 8,
+   "avant": 4,
+   "sens": "hausse",
+   "evolution": 100,
+   "force": 29,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 7,
+     "lien": "https://bsky.app/search?q=patate%20douce"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Gaufres à la patate douce Des gaufres sympa pour un repas salé. # vegetarien https:// cuisine.social/dmathieu/r/gauf res-a-la-patate-douce",
+     "lien": "https://cuisine.social/dmathieu/r/gaufres-a-la-patate-douce",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Mais quelle horreur 😱. Voir ça pendant que clapote sous mes yeux une poêlée pomme de terres, oignons et patate douce accompagnée d'un filet de poulet au lait d",
+     "lien": "https://bsky.app/profile/citoyen63.bsky.social/post/3n3ykrrlf422n",
+     "reseau": "Bluesky"
+    }
+   ],
+   "signal": "8 publications cette semaine sur les réseaux (4 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « patate douce » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   }
  ]
