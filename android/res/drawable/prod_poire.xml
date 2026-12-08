@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Poire : généré par tools/widget-icons.mjs depuis le dessin de l'appli (src/app.html) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:pathData="M16 6.5c3.2 0 4.2 3 4.2 6 0 2 2 3 4 6 2.4 4.2.2 10.5-8.2 10.5S5.4 22.7 7.8 18.5c2-3 4-4 4-6 0-3 1-6 4.2-6z" android:fillColor="#C0CA33" />
+    <path android:pathData="M9.2,20a1.8,3 0 1,0 3.6,0a1.8,3 0 1,0 -3.6,0z" android:fillColor="#FFFFFF" android:fillAlpha="0.3" />
+    <path android:pathData="M16 7c0-2 .5-3.4 1.6-4.4" android:strokeColor="#6B4F2A" android:strokeWidth="1.7" android:strokeLineCap="round" />
+    <path android:pathData="M17.2 4.4c2-1.6 4.6-1.6 6.6-.2-2 1.6-4.6 1.6-6.6.2z" android:fillColor="#3F8F34" />
+</vector>

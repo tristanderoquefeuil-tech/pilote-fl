@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aubergine : généré par tools/widget-icons.mjs depuis le dessin de l'appli (src/app.html) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:pathData="M21 10.5c4.5 3.5 5.5 9.5 2.5 14.5s-10.5 5.5-13.5 2.5-1.5-8.5 1.5-12c2.5-3 5.5-6 9.5-5z" android:fillColor="#5D2F7D" />
+    <group android:rotation="35" android:pivotX="13" android:pivotY="21">
+        <path android:pathData="M11.4,21a1.6,3.5 0 1,0 3.2,0a1.6,3.5 0 1,0 -3.2,0z" android:fillColor="#FFFFFF" android:fillAlpha="0.25" />
+    </group>
+    <path android:pathData="M15.5 12c1-3.5 4.5-5.5 8-4.5-.8 1-.8 2.4 0 4-2.2-.2-3.6.8-4.6 2.4-.8-1.2-2-1.8-3.4-1.9z" android:fillColor="#3F8F34" />
+    <path android:pathData="M22.5 8l3.5-4" android:strokeColor="#3F8F34" android:strokeWidth="2.2" android:strokeLineCap="round" />
+</vector>

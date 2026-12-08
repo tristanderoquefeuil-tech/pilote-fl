@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Une ligne produit du widget : icône, nom, prix, pastille ▼/▲ avec la variation sur une semaine -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="32dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical">
+    <ImageView
+        android:id="@+id/r_icon"
+        android:layout_width="26dp"
+        android:layout_height="26dp"
+        android:padding="3dp"
+        android:background="@drawable/widget_icon_bg"
+        android:src="@drawable/prod_autre"
+        android:contentDescription="@null" />
+    <TextView
+        android:id="@+id/r_name"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="10dp"
+        android:textColor="@color/w_text"
+        android:textSize="14sp"
+        android:maxLines="1"
+        android:ellipsize="end" />
+    <TextView
+        android:id="@+id/r_price"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:layout_marginEnd="8dp"
+        android:textColor="@color/w_muted"
+        android:textSize="12sp"
+        android:maxLines="1" />
+    <TextView
+        android:id="@+id/r_dn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="62dp"
+        android:gravity="center"
+        android:paddingStart="7dp"
+        android:paddingEnd="7dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:background="@drawable/widget_pill_dn"
+        android:textColor="@color/w_dn_fg"
+        android:textSize="12sp"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1" />
+    <TextView
+        android:id="@+id/r_up"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:minWidth="62dp"
+        android:gravity="center"
+        android:paddingStart="7dp"
+        android:paddingEnd="7dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:background="@drawable/widget_pill_up"
+        android:textColor="@color/w_up_fg"
+        android:textSize="12sp"
+        android:fontFamily="sans-serif-medium"
+        android:maxLines="1"
+        android:visibility="gone" />
+</LinearLayout>

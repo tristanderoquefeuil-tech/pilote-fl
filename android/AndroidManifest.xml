@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="com.pilotefl.app"
-    android:versionCode="51"
-    android:versionName="3.40">
+    android:versionCode="52"
+    android:versionName="3.41">
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.VIBRATE" />
@@ -31,7 +31,7 @@
         <!-- Widget « Cours d'achat » de l'écran d'accueil -->
         <receiver
             android:name=".CoursWidget"
-            android:label="Cours d'achat"
+            android:label="@string/widget_label"
             android:exported="false">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />

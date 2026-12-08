@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pêche / nectarine : généré par tools/widget-icons.mjs depuis le dessin de l'appli (src/app.html) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:pathData="M16 7.5c6.2 0 11 4.6 11 10.8S22.2 28.5 16 28.5 5 24.5 5 18.3 9.8 7.5 16 7.5z" android:fillColor="#FFB27A" />
+    <path android:pathData="M16 7.5c6.2 0 11 4.6 11 10.8S22.2 28.5 16 28.5c-1.8-6-1.8-15 0-21z" android:fillColor="#E8504A" android:fillAlpha="0.8" />
+    <path android:pathData="M16 8c-2.4 6-2.4 14 0 20" android:strokeColor="#C0392B" android:strokeWidth="1.3" android:strokeAlpha="0.7" />
+    <path android:pathData="M15.5 8c-1.4-3.2-4.4-4.8-7.6-4.2 1 3.2 4 4.8 7.6 4.2z" android:fillColor="#3F8F34" />
+</vector>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chou-fleur : généré par tools/widget-icons.mjs depuis le dessin de l'appli (src/app.html) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+        <path android:pathData="M5.5,15a5,5 0 1,0 10,0a5,5 0 1,0 -10,0z" android:fillColor="#F6EFD6" android:strokeColor="#D6C99C" android:strokeWidth=".9" />
+        <path android:pathData="M16.5,15a5,5 0 1,0 10,0a5,5 0 1,0 -10,0z" android:fillColor="#F6EFD6" android:strokeColor="#D6C99C" android:strokeWidth=".9" />
+        <path android:pathData="M10.5,11.5a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0z" android:fillColor="#F6EFD6" android:strokeColor="#D6C99C" android:strokeWidth=".9" />
+        <path android:pathData="M11,17.5a5,5 0 1,0 10,0a5,5 0 1,0 -10,0z" android:fillColor="#F6EFD6" android:strokeColor="#D6C99C" android:strokeWidth=".9" />
+    <path android:pathData="M3.5 16.5c3.5.6 7.5 4.5 10 11.5-6-.8-10-5.5-10-11.5zM28.5 16.5c-3.5.6-7.5 4.5-10 11.5 6-.8 10-5.5 10-11.5z" android:fillColor="#4C9A3A" />
+    <path android:pathData="M11 22c2.5 1.5 3.5 4 4 6.5M21 22c-2.5 1.5-3.5 4-4 6.5" android:strokeColor="#2F6B2A" android:strokeWidth="1" />
+</vector>

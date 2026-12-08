@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Concombre : généré par tools/widget-icons.mjs depuis le dessin de l'appli (src/app.html) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <group android:rotation="-45" android:pivotX="16" android:pivotY="16">
+        <path android:pathData="M7.5,11h17a5,5 0 0,1 5,5v0a5,5 0 0,1 -5,5h-17a5,5 0 0,1 -5,-5v0a5,5 0 0,1 5,-5z" android:fillColor="#4F9A38" />
+        <path android:pathData="M6 13.6h20" android:strokeColor="#6FB84F" android:strokeWidth="1.4" android:strokeLineCap="round" />
+            <path android:pathData="M6.05,17.5a0.95,0.95 0 1,0 1.9,0a0.95,0.95 0 1,0 -1.9,0z" android:fillColor="#E3F4C6" />
+            <path android:pathData="M10.05,15a0.95,0.95 0 1,0 1.9,0a0.95,0.95 0 1,0 -1.9,0z" android:fillColor="#E3F4C6" />
+            <path android:pathData="M13.05,18.5a0.95,0.95 0 1,0 1.9,0a0.95,0.95 0 1,0 -1.9,0z" android:fillColor="#E3F4C6" />
+            <path android:pathData="M17.05,15.5a0.95,0.95 0 1,0 1.9,0a0.95,0.95 0 1,0 -1.9,0z" android:fillColor="#E3F4C6" />
+            <path android:pathData="M20.05,18.5a0.95,0.95 0 1,0 1.9,0a0.95,0.95 0 1,0 -1.9,0z" android:fillColor="#E3F4C6" />
+            <path android:pathData="M24.05,15.5a0.95,0.95 0 1,0 1.9,0a0.95,0.95 0 1,0 -1.9,0z" android:fillColor="#E3F4C6" />
+    </group>
+</vector>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Raisin : généré par tools/widget-icons.mjs depuis le dessin de l'appli (src/app.html) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:pathData="M16 7V3.5M16 6c2-2 5-2.6 7.5-1.5-2 2-4.6 2.4-7.5 1.5z" android:fillColor="#3F8F34" android:strokeColor="#6B4F2A" android:strokeWidth="1.5" android:strokeLineCap="round" />
+        <path android:pathData="M7.1,10.5a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M12.6,10a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M18.1,10.5a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M9.6,15.5a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M15.6,15.5a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M6.8,15.6a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M18.8,15.6a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M12.6,20.5a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M9.3,20.4a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M16.3,20.4a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+        <path android:pathData="M12.7,25.6a3.3,3.3 0 1,0 6.6,0a3.3,3.3 0 1,0 -6.6,0z" android:fillColor="#9CCC4A" android:strokeColor="#6F9A2C" android:strokeWidth=".8" />
+</vector>

@@ -1,77 +1,183 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Widget « Cours de la semaine » (3.41). Une seule mise en page pour toutes les tailles :
+     CoursWidget choisit le nombre de lignes, le bandeau d'alerte et le pied selon la place disponible. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/w_root"
+    android:id="@android:id/background"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center_vertical"
-    android:padding="12dp"
+    android:paddingStart="16dp"
+    android:paddingEnd="14dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="12dp"
+    android:clipToOutline="true"
     android:background="@drawable/widget_bg">
 
+    <!-- En-tête : logo, titre, semaine et heure de mise à jour, pastille d'alertes -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="horizontal"
         android:gravity="center_vertical">
         <ImageView
-            android:layout_width="22dp"
-            android:layout_height="22dp"
-            android:layout_marginEnd="6dp"
+            android:id="@+id/w_logo"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="10dp"
             android:src="@mipmap/ic_launcher"
             android:contentDescription="@null" />
-        <TextView
-            android:id="@+id/w_title"
+        <LinearLayout
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Cours d'achat"
-            android:textColor="#1F4D34"
-            android:textSize="14sp"
-            android:textStyle="bold"
-            android:maxLines="1"
-            android:ellipsize="end" />
-        <TextView
-            android:id="@+id/w_alerts"
+                        android:orientation="vertical">
+            <TextView
+                android:id="@+id/w_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pilote F&amp;L · Cours de la semaine"
+                android:textColor="@color/w_text"
+                android:textSize="14sp"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:ellipsize="end" />
+            <TextView
+                android:id="@+id/w_sub"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="Chargement…"
+                android:textColor="@color/w_muted"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end" />
+        </LinearLayout>
+        <LinearLayout
+            android:id="@+id/w_chip"
             android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
+            android:layout_height="24dp"
+            android:layout_marginStart="8dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingStart="6dp"
+            android:paddingEnd="9dp"
             android:background="@drawable/widget_badge"
-            android:paddingStart="8dp"
-            android:paddingEnd="8dp"
-            android:paddingTop="2dp"
-            android:paddingBottom="2dp"
-            android:textColor="#FFFFFF"
-            android:textSize="11sp"
-            android:textStyle="bold"
-            android:visibility="gone" />
+            android:visibility="gone">
+            <ImageView
+                android:layout_width="15dp"
+                android:layout_height="15dp"
+                android:src="@drawable/ic_w_bell"
+                android:contentDescription="@null" />
+            <TextView
+                android:id="@+id/w_chip_n"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="3dp"
+                android:textColor="@color/w_alert_fg"
+                android:textSize="12sp"
+                android:fontFamily="sans-serif-medium" />
+        </LinearLayout>
     </LinearLayout>
 
-    <TextView
-        android:id="@+id/w_dn"
+    <!-- Bandeau : alerte de prix déclenchée -->
+    <LinearLayout
+        android:id="@+id/w_banner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="7dp"
+        android:paddingBottom="7dp"
+        android:background="@drawable/widget_alert_bg"
+        android:visibility="gone">
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@drawable/ic_w_bell"
+            android:contentDescription="@null" />
+        <TextView
+            android:id="@+id/w_banner_t"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:textColor="@color/w_alert_fg"
+            android:textSize="12.5sp"
+            android:maxLines="2"
+            android:ellipsize="end" />
+    </LinearLayout>
+
+    <!-- Lignes produit (ajoutées par le code, mise en page widget_row) -->
+    <LinearLayout
+        android:id="@+id/w_list"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="6dp"
-        android:text="Résumé des cours en cours de chargement…"
-        android:textColor="#1F7A4D"
-        android:textSize="13sp"
-        android:maxLines="2"
-        android:ellipsize="end" />
-    <TextView
-        android:id="@+id/w_up"
+        android:orientation="vertical" />
+
+    <!-- État vide : chargement, hors connexion, cours stables -->
+    <LinearLayout
+        android:id="@+id/w_empty"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="2dp"
-        android:textColor="#B4441F"
-        android:textSize="13sp"
-        android:maxLines="2"
-        android:ellipsize="end"
-        android:visibility="gone" />
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:visibility="gone">
+        <ImageView
+            android:id="@+id/w_empty_icon"
+            android:layout_marginEnd="10dp"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:padding="5dp"
+            android:background="@drawable/widget_icon_bg"
+            android:src="@drawable/prod_autre"
+            android:contentDescription="@null" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/w_empty_t"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/w_text"
+                android:textSize="13.5sp"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="2"
+                android:ellipsize="end" />
+            <TextView
+                android:id="@+id/w_empty_s"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:textColor="@color/w_muted"
+                android:textSize="12sp"
+                android:maxLines="2"
+                android:ellipsize="end" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Pousse le pied en bas quand il reste de la place -->
+    <View
+        android:id="@+id/w_fill"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
     <TextView
-        android:id="@+id/w_maj"
+        android:id="@+id/w_foot"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="4dp"
-        android:textColor="#6B7A70"
+        android:text="Commission européenne · € HT/kg départ station"
+        android:textColor="@color/w_faint"
         android:textSize="11sp"
         android:maxLines="1"
-        android:ellipsize="end" />
+        android:ellipsize="end"
+        android:visibility="gone" />
 </LinearLayout>

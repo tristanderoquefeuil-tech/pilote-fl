@@ -4,6 +4,14 @@ Les améliorations sont regroupées par version publiée. La section « En prép
 
 ## En préparation
 
+## 3.41 — 8 décembre 2026
+
+- **Nouveau widget « Cours de la semaine ».** Direction artistique refaite, dans le style de l'appli : coins arrondis du système, logo, titre « Pilote F&L · Cours de la semaine » avec la semaine et l'heure de mise à jour, puis une ligne par produit avec son dessin, son cours (€ HT/kg) et une pastille colorée ▼ baisse (vert) / ▲ hausse (orange) avec la variation sur une semaine.
+- **Alertes de prix mises en avant** : bandeau jaune avec le détail de l'alerte quand il y a la place, sinon une pastille cloche avec le nombre d'alertes.
+- **S'adapte à la taille** : en 2 × 2, l'essentiel (plus forte baisse et plus forte hausse) ; en 4 × 2, deux lignes ; plus grand, jusqu'à 8 lignes, le bandeau d'alerte et la source (Commission européenne).
+- **Thème sombre** automatique, selon le réglage du téléphone. États propres au premier lancement, sans connexion (« Hors connexion · cours du … ») et sans cours récent.
+- Aperçu soigné dans la liste des widgets du téléphone.
+
 ## 3.40 — 8 décembre 2026
 
 - **Recettes dans la fiche produit.** Un bloc « Recettes qui marchent cette semaine » montre les 3 vidéos recettes françaises les plus vues de la semaine sur YouTube pour le produit (miniature, titre, chaîne, nombre de vues) ; un appui ouvre la vidéo sur YouTube. Sans vidéo trouvée, le bloc n'apparaît pas.

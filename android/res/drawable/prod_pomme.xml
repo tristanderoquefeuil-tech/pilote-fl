@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pomme : généré par tools/widget-icons.mjs depuis le dessin de l'appli (src/app.html) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:pathData="M16 10.5c-3.2-2.2-10.5-2-10.5 7 0 7 4.2 11 7.2 11 1.2 0 2.2-.8 3.3-.8s2.1.8 3.3.8c3 0 7.2-4 7.2-11 0-9-7.3-9.2-10.5-7z" android:fillColor="#D32F2F" />
+    <path android:pathData="M8,15a2,3 0 1,0 4,0a2,3 0 1,0 -4,0z" android:fillColor="#FFFFFF" android:fillAlpha="0.3" />
+    <path android:pathData="M16 11c0-3 .6-5.2 2-6.8" android:strokeColor="#6B4F2A" android:strokeWidth="1.8" android:strokeLineCap="round" />
+    <path android:pathData="M17.4 7c1.8-2.6 5-3.6 8-2.6-1.6 2.8-5 3.8-8 2.6z" android:fillColor="#3F8F34" />
+</vector>

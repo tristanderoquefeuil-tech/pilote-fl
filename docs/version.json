@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "3.40",
+  "versionCode": 52,
+  "versionName": "3.41",
   "apk": "https://github.com/tristanderoquefeuil-tech/pilote-fl/releases/latest/download/PiloteFL.apk",
-  "notes": "Fiche produit : les 3 recettes YouTube les plus vues de la semaine. Studio promo : idée de vente associée (recette tendance et produits à ajouter), reprise dans le kit magasin."
+  "notes": "Nouveau widget d'écran d'accueil « Cours de la semaine » : icônes des produits, pastilles ▼/▲ en couleur, prix, alertes mises en avant, thème sombre et tailles de 2 × 2 à plein écran."
 }

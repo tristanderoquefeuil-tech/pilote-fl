@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Widget « Cours de la semaine » : thème sombre (suit le réglage du téléphone) -->
+    <color name="w_bg">#151B17</color>
+    <color name="w_stroke">#26302A</color>
+    <color name="w_text">#E6ECE8</color>
+    <color name="w_muted">#9AA79E</color>
+    <color name="w_faint">#6E7B73</color>
+    <color name="w_brand">#4CC38A</color>
+    <color name="w_icon_bg">#222B25</color>
+    <color name="w_dn_bg">#1C3A2A</color>
+    <color name="w_dn_fg">#7FDDAE</color>
+    <color name="w_up_bg">#3D261A</color>
+    <color name="w_up_fg">#FFA27F</color>
+    <color name="w_alert_bg">#3A2F17</color>
+    <color name="w_alert_fg">#F3CD80</color>
+    <color name="w_alert_icon">#E9B04A</color>
+</resources>

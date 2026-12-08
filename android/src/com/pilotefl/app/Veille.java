@@ -106,8 +106,24 @@ final class Veille {
             .putInt("w_n", moves.size())
             .putString("w_dn", liste(dn))
             .putString("w_up", liste(up))
+            .putString("w_dnj", lignes(dn, last))
+            .putString("w_upj", lignes(up, last))
             .putLong("w_maj", now)
             .apply();
+    }
+
+    /** Lignes du widget : [{n: produit, c: variation en %, p: dernier cours € HT/kg}], 4 au plus. */
+    private static String lignes(List<Object[]> l, JSONObject last) {
+        JSONArray a = new JSONArray();
+        try {
+            for (int i = 0; i < l.size() && i < 4; i++) {
+                String nom = (String) l.get(i)[0];
+                JSONObject lp = last.optJSONObject(nom);
+                a.put(new JSONObject().put("n", nom).put("c", (Double) l.get(i)[1])
+                    .put("p", lp == null ? 0 : lp.optDouble("p", 0)));
+            }
+        } catch (Exception e) { /* ligne illisible : ignorée */ }
+        return a.toString();
     }
 
     private static String liste(List<Object[]> l) {

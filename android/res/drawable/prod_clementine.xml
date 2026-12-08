@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Clémentine : généré par tools/widget-icons.mjs depuis le dessin de l'appli (src/app.html) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp" android:height="32dp" android:viewportWidth="32" android:viewportHeight="32">
+    <path android:pathData="M5.5,18a10.5,10.5 0 1,0 21,0a10.5,10.5 0 1,0 -21,0z" android:fillColor="#FB8C00" />
+        <path android:pathData="M11.3,20a0.7,0.7 0 1,0 1.4,0a0.7,0.7 0 1,0 -1.4,0z" android:fillColor="#E07000" />
+        <path android:pathData="M18.3,23a0.7,0.7 0 1,0 1.4,0a0.7,0.7 0 1,0 -1.4,0z" android:fillColor="#E07000" />
+        <path android:pathData="M20.3,16a0.7,0.7 0 1,0 1.4,0a0.7,0.7 0 1,0 -1.4,0z" android:fillColor="#E07000" />
+        <path android:pathData="M13.3,25a0.7,0.7 0 1,0 1.4,0a0.7,0.7 0 1,0 -1.4,0z" android:fillColor="#E07000" />
+        <path android:pathData="M22.3,21a0.7,0.7 0 1,0 1.4,0a0.7,0.7 0 1,0 -1.4,0z" android:fillColor="#E07000" />
+    <path android:pathData="M9.1,14.5a2.4,1.5 0 1,0 4.8,0a2.4,1.5 0 1,0 -4.8,0z" android:fillColor="#FFFFFF" android:fillAlpha="0.35" />
+    <path android:pathData="M16 8c-2.4-3.6-6.2-4.8-9.6-3.6 1.6 3.4 5.6 4.6 9.6 3.6zM16.4 8c1.6-3 4.8-4.4 8-3.6-1.2 3-4.6 4.4-8 3.6z" android:fillColor="#2F7A33" />
+</vector>
