@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-08T19:56:33.878Z",
+ "maj": "2026-12-09T04:32:14.537Z",
  "articles": [
   {
    "titre": "« On vient pour les prix » : en Île-de-France, les petits épiciers sont devenus grands… et bousculent les supermarchés",
@@ -356,21 +356,21 @@
    ]
   },
   {
+   "titre": "Pourquoi les tomates les moins chères ne sont pas toujours les moins intéressantes",
+   "source": "Top Santé",
+   "date": "2026-12-06T17:39:55.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV0huWmRDUGlzTGFXbERWMi14NnkxSFd4cmI5Sm5Jb0c0MVcycS1aLXQ4YmtNeF9LVzBVVy04OUVvNDBtdWx2ZDd2RkZBSWh3NVBHcm1BdGF5WEFKOHc5RUF4V3BNaVNSOVl3OW50VXhScUVQVHFCNVFUUHdocklsY2ZId0w3SFBINEVseVVlU28tQzN2YThSMTNTVUZmMzF5MEtTUEpST3ZwU2xYc0xFbVBSYXlTUTdnVmw2NHRXWmFlcTcxTzcxZ0RzSU9aR0ZCWVJyNFdYdUxZeU1tMU5md2h2XzJzWkJnR2ZJMllNYk1ucDZs?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
+  {
    "titre": "« Cette chanson était pour moi… ou mon frère » : le fils de Claude François se confie sur la nouvelle pub du loup d’Intermarché",
    "source": "Le Parisien",
    "date": "2026-12-06T14:42:34.000Z",
    "lien": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQTUhSbzhtbXNMLXQxZWFtNkwzWTVXakFzRHhLR0J5Z2ExRzJmMXJoZk8tc2x6VWk1NThWNzdfSWEzaXIzeVhxcjNoRzhBOTJ6Rlg5WlkxaEZ5NGxOYld6WktVVkRYQ1FQRjJJU3RqSGxPTUZmdU52ckFzMXFCTTE0RXlsbmZoNVJTSTBlb3NXdVh4ZTVlX3RhX2pOb3lnYlJSTWkzN0puMVlWUVhab2V4M0VSc29rZGV0QmNST3REQVhOR05oOXJXOE1MVTIxdWV6Szk3b1RCV1FCclNOd1JxVHJHQU02eGFqcm5MYUszeXI5eUFReTJOVFlrR0lFZ0RBS3VvakdSM1hJUTkwa0NuclRtQmdIZEhEX0RQQ2hoN3pXV0sycEU5alViMmpGOHJOVkd1dXRR?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Les secrets du loup d'Intermarché, de retour dans une publicité de Noël",
-   "source": "franceinfo",
-   "date": "2026-12-06T10:43:32.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcTBSLWRpMTY4Qi1SYVREQjRDTzlxTXgtUFREZFk3QVMxV0ZkU2NqQkR4WE9JREcwSnN1cGtucWJteFhvN0xTNks2cFdUR0JqX2wxV0dFUFJHYWRnRV9ILWJDU21LZkV5UkV6dTZjVlQ2WDh3N0JRb1BGWHZxMWl0Z0c5bDRxeXl6aTFIUHlDc25zTTdhVEhDeGRyTURlVEUtS3d3NWJaVlhDb0pmZk1XUFc3a1FDeDM1UkE?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -412,7 +412,7 @@
   },
   {
    "titre": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "date": "2026-12-05T19:56:36.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWRJVUxxaU5fZzRpNW9LczhiYzhJdlVBMlUydUxoQWEtQmhPZW5XSy1obGhyWGM0MGZzUy1VOUpYcUpncmNvODM1NE5nbTNveFVlR2tYTG9yMnF3Z2M5X2JlNDFZMHU1ellFZ2pnVnpPMmhCd3VITG5lMlZsejd5MURZUm9yVkJWS3ZhdEdXZTFBcTBMelR4SXB5MGZWZjlZdlVnMnJJeTZnRFkzakxSWHJaOTAtZENKU0pCRHJhWWpFaklLSHBDTHdId3o5S3N6?oc=5",
    "resume": "",
@@ -466,17 +466,6 @@
    ]
   },
   {
-   "titre": "Consommation. Le loup « mal-aimé » d’Intermarché fait son retour avec une nouvelle publicité diffusée ce samedi",
-   "source": "Le Dauphiné Libéré",
-   "date": "2026-12-05T17:32:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc0pxZXNuUkU4QXdXYUdQa0xBU2FUQkh2UTdFMGhCbEYtVUt2b2lWSElyLUpIbElPcjZ2dGNsdnl2OU5QVVpUWTNKeU1qeF9EUjBQdVg2eFJ0NUM0aks0S253Yk11OWR4bDlDTU54cnVhUUozZUZBMWhOQWFOUnJBZ1R5ZEFvLUV3WGYxYVRYa0ZmZFo5M3ZKaENlbU5wRTkzSlB6LXJJeUhyZllJdnBsMW9Sc2JXUHo5ZWpPY0ZKZm80UjBsWjdGYWRXNTZFajE1eVpN?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Fruits et légumes : les causes et conséquences de vingt ans de déconsommation",
    "source": "Plein Champ",
    "date": "2026-12-05T09:58:04.000Z",
@@ -492,6 +481,17 @@
    "source": "20 Minutes",
    "date": "2026-12-04T19:05:00.000Z",
    "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUlk3eXVKUXJsU2dIaVFBQ2JlSi1vQnhVOW5rRVE3SzMxaWtlNDlOQlFyVy01aWM1UlFremJUUTJTUFAzUG5CUERGa3hkQjVBMlZ6eVJsUTZoekktMkRwaTYzdWhCdm5yb2diZ053YTktVkxUODExRm9TNm1PVHpSV1o5R082WW5pSmJsSWhscUhXcHlnaE96b0hjZXh4dzZ4MFk2dTdDMA?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Avec sa nouvelle enseigne Gus & Mia, Carrefour lance ses premiers restaurants",
+   "source": "Le Figaro",
+   "date": "2026-12-04T18:12:28.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGFGVmlpYVYwaHlxUkg1TkdpU1djaXo3eDFuVThOcWVEYUZfTTNnUnJIRlpWY3VfNlNXYUNOMmhxWGdpTFoxRTM3OXBWczdwblBCQ3NUbFhxZENhSHY3MEt0QjlwcFM3blNTVURuVjhsNEpZamhNNGhXRjBTbWtURG1vY2hpTmNsWlFNVk1WNGY4M2hGOEZnTHRFTFdXVkxSdmpRUFNLSnE5bzRmSmFHZFNMeHlqdGM?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -667,6 +667,17 @@
    ]
   },
   {
+   "titre": "Haïti : les autorités lancent une nouvelle opération à Carrefour, une commune aux mains des gangs",
+   "source": "France 24",
+   "date": "2026-12-03T02:02:37.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVm5NRkJJNi14WnViMkUxMWcteENXVVpIRjFBNVE3ZHVmQlhzcDZ4TmFEMnV4dll2RFdzYVFwa3lBWkxyb0xTYzhWbWpFX1lteVQ2bDVxMEFTNmxpcmREOGc5ZmFac2tjazVxcFMwS3VWb1ZKU05OMlA0ajdTcy1ZQ1JXNG5uZmpxa3I3NGF5X0pCVm9wUVJ1YkpFM1VmSERFVjR6WG50Z2lfZ2FhM0ZvYjBfRFk?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
    "titre": "Partis de rien, ils produisent un million de salades par an : le pari réussi de deux maraîchers de Berthenay",
    "source": "lanouvellerepublique.fr",
    "date": "2026-12-02T21:03:54.000Z",
@@ -678,10 +689,10 @@
    ]
   },
   {
-   "titre": "Lidl condamné à payer plus de 23 millions d’euros à Carrefour pour concurrence déloyale et pratiques commerciales trompeuses",
-   "source": "Le Parisien",
-   "date": "2026-12-02T20:50:07.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPVUlWcms2b19OYnFpUnFvRndudnZyZmtzeUZyOXo0R0RpaGFwS2x0NWxhd01DYk5sdkJQOXh1dDZlOWxjdlUzOFNzRzh6Y3h2SWhKTHRoWTF0MnZrRDBoaGE2S0pGY3VibnBiQ0hONnFHUzdFalRDV2xDNlcxT2VRYmZNM3VQTVlIS1BXSnhRRXFQY0ZpSjJtOVVJUXNhWnQ0TG1rWng3ajZjWFlPWll2ZXZTOUpYai1IbE9RTzdXMUMybTAwaXBHUHZBTUVPV2pjalFmdDNwUHVucmFOeFFQcDRIdWdvS0lSeUE1bno4MV9LYU5fRnVHVlA5UTA0TXAxUVRXY0xSTWZvLWMxdGd3MXZEdkt6eThNZE5WRkJvMVFJeGZLeUZr?oc=5",
+   "titre": "Vos courses plus chères en mars ? Les industriels réclament 5 à 6% de hausse, dit Dominique Schelcher (Magasins U)",
+   "source": "Capital.fr",
+   "date": "2026-12-02T10:23:01.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQVBOSlRjVXNodDdCbTJyV1BXZW5CRG1ldlZNZVFnZ0s2RVlzNWkzeFp2cm02WUhoM2xDUkt5d29qUVNZRmd4MWFJYnVMbjI0elVkRU8tb0N5NnBORjV0Rm00SEhJMlRNd3o1eXQ4OXZVVjJ6XzdmYllld3BDOW5mRG1lTV83RHJ2UnNjbVc2eEYtckQ2MlJXS2YtQzRfTVU3ZTdOSXNKTFp6MzVhTlNwT2NEWVRXUi1GdlN5WDRLQVF0TVFwaHJEeTR4Y3ljejlUbDJUU2xWblJmNkJJYjZFUjhvbXhQTFZXY2QxbERBbw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -696,18 +707,6 @@
    "resume": "",
    "img": "",
    "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Hausse des prix des fruits et légumes: cela va continuer \"à court terme\", selon Dominique Schelcher, PDG de Coopérative U",
-   "source": "BFM",
-   "date": "2026-12-01T20:40:03.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPUVdXWml0Tll0bGljUjM2V21Xa2xTNW5PcWFVMnlydFBnQVpfTFpNczl6RDVwMVcwVU9PempMT0NyaVgwdVNwQm9UUzA5NlBmendWMEtlU3pvNDJpbUhZQklQZ2lYZXdYQ0J2bDhZSXVFZWdDTm1EZzBqWkgzcmVDdVA0ZTdZTWF6bFgwcU1DYnpOMHo1TE5RQklDZUxZZS1OVl9XbGZ5dWw0Wk40SkhjaHhOc0ZQQUlPTk5Wek1Td0N4ampsWmtqRXpMVlZMY2VFYzZhbENQRmtieE03OEJXdFlLeE1maGlKdGlLMGcxNkVxeHU0RXNwSVlHcm9pN0h4OWVNMw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl",
     "gms"
    ]
   },
