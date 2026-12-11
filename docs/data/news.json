@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-10T20:29:53.468Z",
+ "maj": "2026-12-11T00:56:56.089Z",
  "articles": [
+  {
+   "titre": "Belfort. Le Lidl de l’avenue Jean-Jaurès déménage : voici la date d’ouverture du nouveau magasin",
+   "source": "L'Est Républicain",
+   "date": "2026-12-10T21:37:23.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXdMNHZmOTdsWDJVcEhaYi1xRjhDaUVYeUtLZ1JFeGNwMWxnSWVaZHRQM0tPNUJfS3VNOEdFRVZJMzVPRlZoNFJBM05DN1o4dGd1UzhwclRZc0V4aFRkSy1jMlZHeTJQS2tmN1c4cjVDSUNRdllXOTgtZ2dpdVBaRTlkdmMtenVtR3BFSWlPTmJRN3FRdXVXY3p0YWFQdGFSOExDUi1OTWlybGp3VmVlcW1WN3BXUQ?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
   {
    "titre": "« Malgré la tendance à la baisse, nous avons toujours cru aux exportations »",
    "source": "FreshPlaza",
@@ -134,21 +145,21 @@
    ]
   },
   {
-   "titre": "Presque deux tonnes de fruits et légumes sauvés de la perte en deux ans grâce au glanage en Puisaye-Forterre",
-   "source": "L'Yonne Républicaine",
-   "date": "2026-12-10T12:00:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSnY2ZDVDWmt1a2NnU2dIUXNmMEwxQXVKdnlwQXU3SXpvVGt5clRtbWE2eFNycEhjbU0yaGx2SC04alYyRHlGcUQtc0VfTWowbGFPX01heGtiSzVKQk5Sdk9HZjduX1RRN2xVRHVVUmlfMXp1OXpvVjhJVk0yZ1R4MGo4OGhvSnRZYzZ2Rm1WNnVKTUp0dG56dWhFTDJKTEhrUFdQeDE5TGVHSVhiYkhHV3QyRWhkZTZvSEtrem00QWljd0VnMXNPbHI0MmQzVV84TFFHaWN0TlVWQkoyZ0tlVEYxRjJ5anRRREg2Mmx6VUdNVVpzVkEtZXVR?oc=5",
+   "titre": "Des magasins Système U, Intermarché, E.Leclerc et Monoprix touchés par une cyberattaque contre leurs installations frigorifiques",
+   "source": "franceinfo",
+   "date": "2026-12-10T09:21:32.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOYjNHWFM5V0JMOF8tRDNZRnl1SGtDanZRVEtlTjdnaUl6YUdIbmVsV1JqZVd1RThLOFB3UFU4dnJjSDF2VEVxbmVhU3MyNXhsc0tRcDRyc29jQ3lHQVV0YzlkUGs2Wkpxa3BVYVBLbWgwUVVodW81eFp6QUdmM0h6cThsZ21LeGgxckxCaVdnRjhoUW80cFBIRExGOU9rVkN5bTRMSWtmanRPYVgtNFVzbzhybkktdG1maWttMDA3VGxUVVZTSHlfNl8xUW1UdHprYVl3dTg5NkhRaDgxei02UExoaG1CQU85X1lhNVVvTU5ZNjFtaFZQNnVJOC1qY1Q2TmpVUHBBYkg0R1RNdVctdDdGaUNtbFViSjdN?oc=5",
    "resume": "",
    "img": "",
    "cats": [
-    "fl"
+    "gms"
    ]
   },
   {
-   "titre": "Des magasins Système U, Intermarché, E.Leclerc et Monoprix touchés par une cyberattaque contre leurs installations frigorifiques",
-   "source": "Franceinfo",
-   "date": "2026-12-10T09:21:32.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOYjNHWFM5V0JMOF8tRDNZRnl1SGtDanZRVEtlTjdnaUl6YUdIbmVsV1JqZVd1RThLOFB3UFU4dnJjSDF2VEVxbmVhU3MyNXhsc0tRcDRyc29jQ3lHQVV0YzlkUGs2Wkpxa3BVYVBLbWgwUVVodW81eFp6QUdmM0h6cThsZ21LeGgxckxCaVdnRjhoUW80cFBIRExGOU9rVkN5bTRMSWtmanRPYVgtNFVzbzhybkktdG1maWttMDA3VGxUVVZTSHlfNl8xUW1UdHprYVl3dTg5NkhRaDgxei02UExoaG1CQU85X1lhNVVvTU5ZNjFtaFZQNnVJOC1qY1Q2TmpVUHBBYkg0R1RNdVctdDdGaUNtbFViSjdN?oc=5",
+   "titre": "Fini l’ouverture à 8h30 : Lidl change les horaires dans ses magasins, les clients vont apprécier",
+   "source": "Presse-citron",
+   "date": "2026-12-10T08:54:11.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNmNodmNVN202d1psN2hfU01kUXFhMTlsU2d4WVZ3T0xRQy01V19IRzB3RTJON3RzeVVHR0I0VTdtcUw4NjJKWWwtekxZNFJFZHJtMkZmZzNBalNRZW9yTlJGV2F4QTVHNkFZZ0lCRzhyQndsZjBHSU1vZkpMZHAwT21zV0p4Z2xBZE5GbWJLWkpHa3dIc0wzdnpidXF1T2ZHeWI1NVFIaXF0WXJITXZrZmFNelotbmdJTmlVNExBZXA?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -160,17 +171,6 @@
    "source": "Actu.fr",
    "date": "2026-12-10T07:02:01.000Z",
    "lien": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNdjVJYjI3bHhSNDZBTkdLNlp3U3FQc25CaUp3WnRYSk1QU3RLZ3ltT2JfWlJmYVZreTI5WWNzS3EyUEpJSThJdktEVEFPVnJCcURPXzRUV3lPek9XUG9Bc3NIbjJzN2hWTHV5SDdFaUlvU090Ul9scThVOUVaS0NVYW5pcnZkcEtpNUY5akNiakFQblNrSFBmc2Y4SnpaSnRQNzZxWmFVVk80NVRQeDdLOTB4YU52UWhwTU5ERFdndGVaM0VtZFMwR2dKZUUtenJrenZEVnJGcWJDSDBmcHNtcDFidElkVVZfY1Fsd3RMRFc4X3NvRU9ZZG5VOFhMNkZKRTljbl85TXlYY1pKOV81eWkzSktQQkxXbWtYcg?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Belfort. Le Lidl de l’avenue Jean-Jaurès déménage : voici la date d’ouverture du nouveau magasin",
-   "source": "L'Est Républicain",
-   "date": "2026-12-10T06:01:03.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYXdMNHZmOTdsWDJVcEhaYi1xRjhDaUVYeUtLZ1JFeGNwMWxnSWVaZHRQM0tPNUJfS3VNOEdFRVZJMzVPRlZoNFJBM05DN1o4dGd1UzhwclRZc0V4aFRkSy1jMlZHeTJQS2tmN1c4cjVDSUNRdllXOTgtZ2dpdVBaRTlkdmMtenVtR3BFSWlPTmJRN3FRdXVXY3p0YWFQdGFSOExDUi1OTWlybGp3VmVlcW1WN3BXUQ?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -200,10 +200,10 @@
    ]
   },
   {
-   "titre": "Carrefour, le gavage à l'échelle industrielle",
-   "source": "L214",
-   "date": "2026-12-09T23:05:25.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ta3VfQVBjQmZ3NklFeFBVSk5VX3lDekdwcHhHME5xdm1LSHdqdnBfenlzZnRVeExaNTdRYVRnaEFJOGp6VElFb3JadlA5OXdXXzYxYU5GeHE3cnowVC1UUDZXV3BXanNYbExMY3hRbTU?oc=5",
+   "titre": "Fermeture du Lidl de La Capelette à Marseille : dates, avenir des salariés… ce que l’on sait",
+   "source": "La Provence",
+   "date": "2026-12-09T18:23:23.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYjViLTR1dEpSMW9sZDNRa05kdWJ0NnZWb09OX3BqSm5GNjJQRmxkdFduS21XalMxOUJJeVVYN3pXM19QUTd3UjlWbTBSc0ctM1NrQ2xRVDBXa0xKUHBIZk1lYWdEUFVUSDR2UldrTTZzcVRLazg5UHNiVUk2TWFuVzZGVWVQTm5YVllUM1o1Sy0xNEJKVUlkWTJ1c3JMd2E5OFR4SjcxWjV6T0ZDZ1lLU0s4aGpwNksyTGZZYXJjVV85OVB1QjJQM1pQQ3o1NlZuLVRuRnRKaGtMZm5EX1hqWA?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -233,17 +233,6 @@
    ]
   },
   {
-   "titre": "Ce nouveau supermarché à bas prix a ouvert près de la RN12, entre Saint-Brieuc et Guingamp, dans les Côtes-d'Armor",
-   "source": "Actu.fr",
-   "date": "2026-12-09T16:31:31.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOblExbjlWUHhpOU52em5XUDM0LXRuMURVRkR5OU1QYS0xZExRMF9LRndxb2NWVl80MUNzLXhFdllxUVRXckgySUJMZEpFMWZYOW1ldjJTeEJ3dGR0SjkxandJT3hGWmNnajhhVnI0SXIwTThrWHd1T2lBVEFOQ1lVdEVGM2JwdnBWV0pFMGczemhoUFJqUGU2aVNadmJNa3NhOE5JZ09mWlJqTWNoXzNyRnNBSzlybFlYM1FsUEcwV0lWSkIzdVEtMWQxZU5oc2hMdWZoamJMOGUwWW1PYTBQeGxZWldiQXg2Nlp1NnlOdlNyZUd3b0llWEZ2N3pSOGRCY2FQck41SjNYdw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Où acheter du bio en 2026 ? Le guide des enseignes selon vos priorités",
    "source": "Top Santé",
    "date": "2026-12-09T14:27:05.000Z",
@@ -252,6 +241,17 @@
    "img": "",
    "cats": [
     "gms"
+   ]
+  },
+  {
+   "titre": "Quelles sont les perspectives d'exportation des fruits et légumes en 2027 ?",
+   "source": "Vietnam.vn",
+   "date": "2026-12-09T10:33:50.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00UG1JbDFSZ1VhWElFZzhRRWtuSjlWOE02WUpKbnc0QkRfTFNyalM3Zk5XYnVDNG10WFVNNHVTWlgwSzhSLUNHZnFKQVg4b3dtci1RczNrd2x6YzZUVEdmSjNpYTJHVnNGYk1KUF95aExnM3U4RFI0UlNXNA?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
    ]
   },
   {
@@ -300,17 +300,6 @@
    ]
   },
   {
-   "titre": "ALDI déménage son supermarché de La Roche-Chalais et voit plus grand",
-   "source": "Le Journal des Entreprises",
-   "date": "2026-12-08T11:12:36.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdS04SnZZLW5heVRNcm42YnpHYzk3RTdPZ3BsUVp5VDJud3RqSHJ3R29TbVZlOEpiMnA3Wm1iX1hpVUNFaE9RVUlReV9mSklnRTR4dHg0Q0xjVEdPZ0cxVXo2R3RqejRTbzdFT21qWVRBNi1CVlRwbTMycHVoU1J3c1M3ZUQzVGFqUDdxVXpCaHRUQXZHUXpJRGZSV2tMMzVYeHZYTXZOSk5sSDBKZC1Xa0N3Qno1em1KMFE4dHBfRE5aQQ?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Loup d’Intermarché : l’enseigne mise sur l’émotion... pour faire oublier le prix du caddie",
    "source": "Reporterre, le média de l'écologie",
    "date": "2026-12-08T11:00:00.000Z",
@@ -326,6 +315,28 @@
    "source": "TF1 Info",
    "date": "2026-12-08T10:42:30.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM2ZVM1lTVDdJSnNkVFI5RmRqNF9XR2h5eXJNTnU5UVZDZmVzUmdiQnlMck51VTB3NFNnU2NSVDRNR2tVeVBqRVNNVkFWZDF4ZmNWRmsteGtUOWJrbUljdUZLb0pKR2FjQW80T2RycXB0X2ZQd2R5RHZzUmtBcnVhUGQzQmR6N3JGejZJUDdLXzlrREZnOG5aaldhbDFKSHJMdF8tSE5wbVZGVGF3bnlRUXJ0eDJuMmhjWFlqZzB1LUljaTV5MTZQaFpHT3lmTGZDazVnSE9kb01pRmhzcmNtdXpzREZJTURm?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Les députés disent oui à la vente de 100 produits sains sans marge pour les distributeurs",
+   "source": "La France Agricole",
+   "date": "2026-12-08T09:31:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOX25TakZVc1VxUzNzTjl6QjBxcmZtdVZpUWJVTEMxMHd3R0l3dFY2MTZwMm1SNF9yOUdVdWJfVnR2SF9ScFBSOTlyNFZRbW1jTTY5dk5RZDJ0aXZNbEw1VFlwNEZmLWhxMHhoN3JEWGVicU8tcXh3bktUTC1tZmVpMFlFdS1WTWhwalh1YUNsZ2VNYUVxNE51Q1JiWHhKM2RSbDZrb0pYa2NNeEF2UzB2enloRUtEV25lZndVdWpZanpPV0lKQVVGS0c5RTRPX3NJWWVKZEx6RDNNaGJQMks2RtIB5gFBVV95cUxOamVfaDhSMTlLMFVZMEh3eEkwQ29GemZZQTkxX0sySG9DeVkxUExpejhNRVhvQlFCcF9zZHMyaWh1SlBKVExlNnhHMTNBSmk0MUgtSWxxSi1hZFdybXl2X01wM01pOFhXazNxVXBWazA1YTdXLVpqSWRYVmtlU0tfTVJkeEdFc1ZndGRDVGFtNGtyRFg3Ql92ZnVOTkQtQW9zbDJFR2VHOHlremxfSDhBSWFSSHJCZU9qMzQwMmZhSFA3Q0Vqa1UtcXNTQjBsXzVOYndTRVRDa0YtVjR3aGM1eHlCVEROQQ?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Galette des rois : comment le rayon boulangerie a pris la fève à l'épicerie",
+   "source": "Je Bosse en Grande Distribution",
+   "date": "2026-12-08T09:04:20.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRXVWeEF5RllqZnNBMWczOTl6ejBqd0NmdHQ0Qzk3WmF1UmtzdjBIMG5VSTgtclBqeTQ5bG9fOXF5QzZJd2tpbUxDTWdXU2F1eHFLT2ZMSjJmc0ZmTUx4SmhlekhNN3JmTnFEYjJSa1RXUWpIWUJDWHFoNWRlNVJ6a29pLUotTWlqU3Iza0lKY3pzRWxkSFdIYkZ1MExVdkdvUU9WbUNLbHQ5NVIwdkRzWFV0X0Q2ekJJTzFBYmh6QWNGS3F5RVE?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -355,10 +366,10 @@
    ]
   },
   {
-   "titre": "Organisations de producteurs : en fruits et légumes, la concentration de l’offre est faible dans l'UE",
-   "source": "Réussir",
-   "date": "2026-12-08T06:00:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDFtNHdHdWJ5X1VqLS1ubk5OdkRuVFpjSF9LMlJRWGk5QkxCTWpQVmIxTnBUcndXOXhZdFFOdElZQ25qT1ozbk12dlVhYWRiQVVRNFdYbWFhZmMtb3VuOEhRVnhYY3VPRmhSZXAwQlNVZ3lKOVZiazVtUDZuUEUxNXdfd3hjS01LZGtkYVc3WU1qOFFUV3ZZV180OC1RbTNPMzI1UE1vcGNKV0RiVnZhbklwQ005X0xveTdySw?oc=5",
+   "titre": "Pourquoi les tomates les moins chères ne sont pas toujours les moins intéressantes",
+   "source": "Top Santé",
+   "date": "2026-12-08T08:00:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNV0huWmRDUGlzTGFXbERWMi14NnkxSFd4cmI5Sm5Jb0c0MVcycS1aLXQ4YmtNeF9LVzBVVy04OUVvNDBtdWx2ZDd2RkZBSWh3NVBHcm1BdGF5WEFKOHc5RUF4V3BNaVNSOVl3OW50VXhScUVQVHFCNVFUUHdocklsY2ZId0w3SFBINEVseVVlU28tQzN2YThSMTNTVUZmMzF5MEtTUEpST3ZwU2xYc0xFbVBSYXlTUTdnVmw2NHRXWmFlcTcxTzcxZ0RzSU9aR0ZCWVJyNFdYdUxZeU1tMU5md2h2XzJzWkJnR2ZJMllNYk1ucDZs?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -393,6 +404,17 @@
    "source": "Le HuffPost",
    "date": "2026-12-07T19:45:07.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWUdoc2FXRkVabDVjbGNzd2xKRlJ6ZmlVYU5FaS1zcGE4ZDJzcWM2UWNxc0RlX01hT3dweWVuWUFBaXNZc1hFQm5fX2Vxc012WVp2a1JxQmpkRWpMTXRKVU1PQWVmZHJxQmJfWXFZNzF2WjA4dFFIMjA2NnNNSmpaZWdOUUxBVVJhMFRlVlFGTkpJSFZiQ3g5R1B5bjFvdy1Yb1drdlBhVlFVR2JFT2huYlFEbnM1OVJSUmszcGp4R3dYU0NjYkVDRkg1d25uTjd6OFRMaTFKWUdNQTRjVnQ0?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Vidéo \"Origine nulle part\" : dans la région de Saint-Malo, les agriculteurs donnent des notes aux supermarchés",
+   "source": "Actu.fr",
+   "date": "2026-12-07T18:12:47.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOc2ZJN3ZlM1d1NVVXdDhFdW1hZXNNMlVfUHlRZW81Wl92X0ltTnY4dXVIQ3BsZGl1dkxRcVdUaDJRUGNVeWUxSmtZQlZzak9ISXJmOThfcXNpLXhyQmE2NTJOSlJQeEtUOUlERlg1ak84NXVMTDZjT29PZjJLM3RiY3dINDlIUHJac25md3NfOEg5ZTJ0emRNclJKczMzZXM3RjF4RmQ3RVJ4dllUT0QtQlJkSE5MZEFvcjNBNllfYkNGQnhBSHFySmRBdV9qNTNKdnVsUG0ydkZySXZQZlBGQ0M5aEpaTTRMWmthQWUwNm02UQ?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -510,17 +532,6 @@
    ]
   },
   {
-   "titre": "Allemagne. Supermarchés Hieber, soixante ans au plus près de la clientèle allemande et frontalière",
-   "source": "L'Alsace",
-   "date": "2026-12-06T06:00:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUHpHcFRJSE5BajJWaXdnVkNjSmRjdlhRYmNTd0hLc0tfXzJwaWYxUWNtcnA1VGRWaW9MSXJpUDFBbHNDNVZSLXB3aVF3Q2JlT1ZQYWV5SUJtV2FZV25wVnJDVUgtbFZtclpGXzNfZGpjeDQ3aVllcFBFc2UyTjdWd1VqVXBaWW9hYVpPU2ZNZ0U0YWlDMG9kY3FoUGdPNnpSYUpudG9SODAzUEJaMTllNnFIc1ZEOGM?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Vosges. Une enseigne de produits à dates courtes va ouvrir dans l’ancien Vosges Market à Saint-Dié",
    "source": "Vosges Matin",
    "date": "2026-12-06T06:00:00.000Z",
@@ -566,7 +577,7 @@
   },
   {
    "titre": "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "date": "2026-12-05T19:56:36.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOWRJVUxxaU5fZzRpNW9LczhiYzhJdlVBMlUydUxoQWEtQmhPZW5XSy1obGhyWGM0MGZzUy1VOUpYcUpncmNvODM1NE5nbTNveFVlR2tYTG9yMnF3Z2M5X2JlNDFZMHU1ellFZ2pnVnpPMmhCd3VITG5lMlZsejd5MURZUm9yVkJWS3ZhdEdXZTFBcTBMelR4SXB5MGZWZjlZdlVnMnJJeTZnRFkzakxSWHJaOTAtZENKU0pCRHJhWWpFaklLSHBDTHdId3o5S3N6?oc=5",
    "resume": "",
@@ -653,10 +664,10 @@
    ]
   },
   {
-   "titre": "Gus & Mia, Étape Express : zoom sur les nouvelles enseignes de Carrefour Proximité",
-   "source": "Lineaires",
-   "date": "2026-12-04T15:29:23.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLVBqUG1OUjlsX2xHMmxHSldBekN6T1A2S1lUeTJzamJSTVVxVG9qNUdpajljQWdTZGJTYXNqUG9EX2lIQnZxWWtUS3lOZEFIcUVqQWF1akdVLWNMRzhiemFiNFZYalBoYUp1azJXX1JlZzNRRXdQT0g0VjliZVZvVXNkOG1wajdNRTNBV3RScVFJeVpXdjhpZGF1T3FLTkFfV3Z1ckZVNDhKU3F1TEN5cTJpTS1pRGlaT040?oc=5",
+   "titre": "Bio en grande distribution : les grandes étapes depuis les années 1990",
+   "source": "Linternaute.com",
+   "date": "2026-12-04T14:23:57.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVFdlLVdCMkZ2cjJnSWlLVHZVZkI2d2oyTEc1Z2dic3B6X1BnaV9LNTU2djJUOEptNWNXaUxrREstaDROU3NuUmdpVzk0ZkZrZk5vWUJDMjh2TEpHNmdhSXJ6R2VlTk9JdkxRa092Zl84Y2lyNUpHYU14TmJsdzdTcHVneXNCSmZ4N1NiVnB5TjRvNTVxV0hwdEJOanpndnB0MGdfZFFVazQ3QU5lTzFoSU5zckpFanA5aHZ0bG40NHJtV0k?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -672,17 +683,6 @@
    "img": "",
    "cats": [
     "fl"
-   ]
-  },
-  {
-   "titre": "Mallemort : avec Lidl et une pâtisserie, du nouveau dans l'offre commerciale",
-   "source": "mesinfos",
-   "date": "2026-12-04T12:49:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSm5qSWNua0xxX093LUNwWlhFZEdYRzA2cEFKT3ZQbXprMVc2c2djS3gxd3owUXp0dmJIdDE0R0VleFlQTTI5VF9ENWVPcEN2YnJtZkZVeHUzYnczNEVVRkRqTXotcE5YTFpGSU1EbTljVFNNb2JNVGpTaEtyWk45RWdOTV9qSGJ2QXpSQ3NjM3QwdmZ0ME1nZXpLaEdVNlJLOE5EaFdwWUdkQ1pwRDNoYTd4UUpJUzFON2U1R0xn?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
    ]
   },
   {
