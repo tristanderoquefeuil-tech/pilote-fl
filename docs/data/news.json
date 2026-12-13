@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T19:40:33.246Z",
+ "maj": "2026-12-13T23:23:49.670Z",
  "articles": [
   {
    "titre": "À Rungis, les prix des fruits et légumes ont bondi de 10% en un an",
@@ -10,17 +10,6 @@
    "img": "",
    "cats": [
     "fl"
-   ]
-  },
-  {
-   "titre": "Aldi bat Lidl avec cet airfryer en verre à 59,99 €, une autre alternative au Ninja Crispi",
-   "source": "LaboMaison",
-   "date": "2026-12-13T11:35:35.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSEVrdkVqX1oxVklYQTNhaURlZDQyX25NbGpQX3gtYklwQ2ZXbmU1Rkp5cmlmWWlST0hqM185QVVpN0hIOEVFSVg3WTZqQ0hQMUVzUmJ4VmpuQ3Z0YzhpeGt3NXhUR2NEbnBWY0IwV1RsZ0p5S1RILVZhbkpmLVhTekJqWFZPckhpbzAxUS1JMDIzLUU3VC0xUzRMSlFNLS1LNExF?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
    ]
   },
   {
@@ -116,6 +105,17 @@
    "source": "TF1 Info",
    "date": "2026-12-11T17:53:57.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTGIzVm0yOHdfN3hEWW05WG1aMHotRURBY3Q4SWRfaU5DbFhZdEQtbnhOUk5HM2ZXWU01b2wyaHZfRGJPREdrbkY4QWlPYWhsQ3Z6WTM4Z29HT2FnYUtVX1RRTkJ0WGtZWVdlRm45cVY3T3dGQ0RwcXZ6V19wS0hTQ3lJbTlpZzhzTm9ZQVpXQU92QVpUcVRITU1ERjBQUkRtZjJ4ZEJzUmxUUEZSMlpzSG5zWEQ1RGFIOGlRaE1oSnZIZEZzZHdVekRIWEJFY3Q1eGpPMTBJZUdqZDNsUHAyaTlDYlR5dnFl?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Carrefour progresse de 0,59%",
+   "source": "Boursier.com",
+   "date": "2026-12-11T16:41:24.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOGhJWTVRQWNNcTJBbk9wNXlKVHEtLXVMeWhCWkpGS0RHaUU4UjYydXV6UG90TTNhZlc0RThFMDFXSEgwV2g3d0VFX1l4R1o3R0p1WUFqa0kwdkxaN25TUDQ3WXhrOXVtempPeklvSlQ2ek5WWFJFMzFTYWJ3SW9qZnN2YThDMk5BZjBJNEd0Z0tfZw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -324,17 +324,6 @@
    ]
   },
   {
-   "titre": "Intermarché : 150 000 tickets d'or pour la peluche Louveteau à 19,90 €, la règle qui surprend en caisse",
-   "source": "Toutes les Box",
-   "date": "2026-12-11T08:15:31.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUVBXdERlZlNUdnBEVVlhblJpc0FkLThlaC1lM0x5T3l1STJrVHlMVWpVVkhZakY5bmp6ZUY2eUtIUUpxZmZfdUN0RWl1MnNfcU9HYlVndmFkc2h3WGR4UkZXNUh3bXloUnlIRC0tM2Z5eFQxVDlQcnJIXy1oaUpURVotNEZhdw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Après le succès du Mal-Aimé d'Intermarché, le studio prépare son premier film ! Premières images en exclusivité !",
    "source": "AlloCiné",
    "date": "2026-12-11T08:15:00.000Z",
@@ -343,6 +332,17 @@
    "img": "",
    "cats": [
     "gms"
+   ]
+  },
+  {
+   "titre": "Escalope, poissons, fruits et légumes : les prix des réductions du week-end",
+   "source": "Tuniscope",
+   "date": "2026-12-11T08:00:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVjZNdzdzQ3BvbVRXVmlKVmdCMXZmZWowZDhiS1d1NlY1bUFyOGQ3RDBiYWl3Q0RNdkM5TWk4clJ5YlFZVnlaNlNXQnpoYVJ2NXBfMmRwOTRMdmpNbVAwaURYdmhmSEJrbVpkRGowNDBDTDBuSlktX2t5d3NzQlU1UnZPclduUFRacjdLYjFfUzhJNWw5elpzSUp0bXRvT3RWX2FMeQ?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
    ]
   },
   {
@@ -365,17 +365,6 @@
    "img": "",
    "cats": [
     "gms"
-   ]
-  },
-  {
-   "titre": "Cyberattaque chez Woolworths : les commandes de fruits et légumes aux producteurs perturbées avant Noël",
-   "source": "LCANews",
-   "date": "2026-12-11T04:08:05.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTklRanFENVBxT3J1XzZ5a1NuSXQzVGQyeC10bVRhRkh0ZWpLZXcwdlU0akZmMDNrSXMwTjJIdW5tanN5dzRfaUEybk1PSmtMd3l2b2xSdmw1U1NFX3A5NlNQZnpmTDhucHl2SzZVX3AwV0JUN2xiWC1KM0NnLW5TdWFQa1lpTUdCWGVzbnVFenNKcnVhd0lpTXpsV0N1a1BNZjEwbHZXQlViQzdyeDIxTEx0OXNRYzh2eHdXVDhQbENLc1hi?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
    ]
   },
   {
@@ -489,6 +478,17 @@
    ]
   },
   {
+   "titre": "De \"mal aimé\" à chouchou des écrans de publicité : le loup, star du conte de Noël d'Intermarché a conquis le cœur des téléspectateurs... et des consommateurs",
+   "source": "La Montagne",
+   "date": "2026-12-09T18:50:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOOFlyOXJmOEVWenBPM0tSQ3h2Z0lfWldPX0hxWGpjV0JMVHNJZzZtcW5CMWtBQnhTU0x6VlgtMVlraFFNVU1yeUxrSzU2a3JTbXpZYmFyNHRJdEJkR1Z0dHNLRFpnaVAzSzJRcjVRWXBZb28yUGpPai1ZdmV3TklVbXVucF9WOVV6YUxNWkdpTE1jeWZ6QTBWSV83NkVpLXlRVlpzWjMzRUZvR3BkR1o3dXNoaU1nYkFFSkc0bV9QQ1AyNHpVT1ZsQ1hQeGhhZ3V5RUU5TndWck81X0U3UWNpVjVDQnM3SHE1YzVDV0JSdEdZak1YYnZsN09FT09BQ3hUMVFFNk9JQkhMQThJVm85YjBBMGJkVGdBU1dGUDhoY2J4QjQ?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
    "titre": "Publicité d'Intermarché avec un loup mangeant végétarien: \"C'est de la propagande intelligemment faite\", estime Périco Légasse, journaliste gastronomie",
    "source": "BFM",
    "date": "2026-12-09T17:39:02.000Z",
@@ -504,17 +504,6 @@
    "source": "BFM",
    "date": "2026-12-09T17:08:16.000Z",
    "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNaVNBeG1KLW1OWFFvaUJqVm43ZGxmeUtNa3ZfeS1DNENoM2pBNUV1dFl3cnFRWUVEVDVoeTNLQTJOR3dGb1IzYmZhaXJueEVTMTBaN2F4NW92RXg3UUp5Si0yMkhJeXI1d2ZHUXBoQ0owZ3ZEbzBWbEhVVUx2YkhIMlRiQ291T0NoMFA5TVZRekJXckt2NmxTcnFmTE1zbDVvYVIyeGhNMkdKekw3YjdHd1BsQ3RfQ3NENk50d3E2NkhKSFBWMEpZc2Zna2stS3cxbkw4aTNOWVhsTEpGUnpzMTlJOG84bXdtRXdDd3B2VjNYb2o4MWExNGtpVXFtLUZlZk9fajhGc1FUbWpFZDg5V0ZPcXhNNkVONjBBMVloSFRkRDJPdW9sNnBYZ2Nla2tJUVVSYkU2amVrMTg?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Des audits mondiaux des supermarchés révèlent comment les distributeurs alimentaires contribuent à la pollution plastique | Libérez-vous du plastique",
-   "source": "Break Free From Plastic",
-   "date": "2026-12-09T15:12:28.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPamxxZUlvaDNwY1FqckxsVV9jWnhkOXB0bkhCUTBlMFRDQjZDY19HTGxDcDVjQmFUSi1ubktkeGNSRWNDM2ZVY3dVb3pBRGVFbUpWaHh1MWNENElYWG9MNl9MbExOWWRqWnBCOHd4ckNNUjMtcnRiVlhOZU1sN1daNXp1TUJpZC1SYmp6a0tpS2NXQm1aaElLZEZ3VWxtTEdONFFwX2tPZ3JIUE9oLUFSMTZodXNEUW1WbEdoMHFfX1RYcGtRQ0VMWnF3RGxSTnFa?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -574,6 +563,17 @@
    "img": "",
    "cats": [
     "fl",
+    "gms"
+   ]
+  },
+  {
+   "titre": "Le bio en supermarché en 2026 : les chiffres-clés",
+   "source": "Linternaute.com",
+   "date": "2026-12-08T16:20:55.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa1R0RDF1TWtnWjAyNnBOdjZpREF3SERuRFlWWE9Hd3YxdUlIcGJnZ3ZZT2IyclFjNFVwWGRnWnp1ZEpidFlzdE1PeGRObzZoUGtESWhvckZkbFBvM3YwQU5jNjNkWTNSdTVjTklWcmFseEM1SGw2Sy1FX01oeGhIdy1wV0psZ2cydkh4TmttR2ZlV21ESE13LXVSVk5NcHFQRWVUVXNMNA?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
     "gms"
    ]
   },
