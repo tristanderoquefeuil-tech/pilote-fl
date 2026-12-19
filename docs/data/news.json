@@ -1,22 +1,23 @@
 {
- "maj": "2026-12-19T18:00:03.699Z",
+ "maj": "2026-12-19T22:41:32.472Z",
  "articles": [
+  {
+   "titre": "Les balances des supermarchés nous font-elles vraiment payer plus cher nos fruits et légumes ? Cette vidéo fait polémique",
+   "source": "Marmiton",
+   "date": "2026-12-19T19:15:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQSF9LVXdYMlNRLU5PbDc4UFNBczAyYlNPdkJ1anoyV1pfSFJKTXN6UGVVLVlOYzhYMUE0LVE1NGhkUVl6azNqUVZZb1BGQlBsaHNFVG8xekM0ZlNWV21OYjFIbUFaVXFfVU5ucmxja3g4YkZZd01nMEhTUGhuSnl0VDdwTzZ6QTJYZldiTG80dHRDcG5NTDZPY01OcXIySnBSVkhVSWtucVhFQWlka0ZfT0dMZFRxcWNNTUd0V2V0YmNzcFQ2eXhNYS1yX1ZScUdrWmo1LW1nVEtKYkE0WTBmSHVTRk0yZW92OFFSUjBpQUFHSUZrTzVEd0VLVDlkMzl2VGVnQnVydDUzdENVQXhHc0Zn?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl",
+    "gms"
+   ]
+  },
   {
    "titre": "Amazon se lance dans les produits frais et vient concurrencer la grande distribution",
    "source": "Action agricole Picarde",
    "date": "2026-12-19T12:21:24.000Z",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlM3aEUwdEMyZ0tRdm00VzN1WkVBUms1dmxYX2xXVm5mRThDY1l1OWV6a08yVGVHY0NQOGN3SkpLcEYtSGVVSWRUOG1BMFRIMkhMQy1XQ2ZWZS1KbWc3ZnA0ajRjbkRvTlBtQnRsM2dJSjd4dGFNSmR6NUJ1OFlzaXRoalF3WGR4RHhtWXoyWGx1OFJQdTZhNm9wZEJWTVFzY0J2V2M0enlBcXUwb2lHbi1qSlE4UktKNXB4WlZweEs0UQ?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "E.Leclerc confirme une cyberattaque : les données des titulaires de cartes de fidélité exposées",
-   "source": "Cyberattaque.org",
-   "date": "2026-12-19T10:46:31.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDlGUDFDWkpqMVhsbDJmalpuc2JBdXRDNC1UVlRrd2tvbHo0SElkY0hfekp5N09FOFAyVHFOVU9SLVY2RmZ6SU9ObU1VbjlKQ05icXBvaWNmWjFGLUIyUC11dzdkYThzN2Qya0hJaUl4ZGNEaUVuMXhINEpDZUdmeWNIdmRzZHRPdHhpQ3RtSkZWVjdSSGFtb0VJYWQtckExbFhVTw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -311,6 +312,17 @@
    ]
   },
   {
+   "titre": "Cet Intermarché des Yvelines a été obligé de fermer : l’hygiène pose problème",
+   "source": "Actu.fr",
+   "date": "2026-12-18T09:41:41.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXZRLTZRM195OWlSOFZjNnVhSnBIMHBOVWt3LUc2dmFmYnp0MktqSFFHN01XRmNZdjVWbC1TeDFqeUkteEFzUS1YUzR0dEJFQmxmYnQ2S2JIWVRiTEhmSl9VSE5RanJsdmMxT241Rk1Fc1RvLTA0XzNkSFVjR1RWampDa0Z2OFU2RFRhM3lmd0VZaU1XQmdxZE9ENDRxY1RZUDIxd1dNdHdTbVE2VnI3UnNaNVhraUVfb2h0NEhYTC15NmZaOGUw?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
    "titre": "Bûche de Noële, foua gras, truphe… Lidl commet volontairement des fautes d'orthographe sur les panneaux d'affichage pour vanter ses produits de fête",
    "source": "ladepeche.fr",
    "date": "2026-12-18T09:34:00.000Z",
@@ -355,10 +367,10 @@
    ]
   },
   {
-   "titre": "Un sixième supermarché Match va ouvrir ses portes en Essonne : l’enseigne recrute déjà",
-   "source": "Actu.fr",
-   "date": "2026-12-18T05:10:01.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUEhYQUE4V1dmYTNVanpINVdkbEJrNWRNVENxbFh5RHhlXzBteW1zWWdGS3NrQWlBRk85UnB5c1dQNUszaVB4ZmJVNmt2aFpTd3RzcXdfN3BfRG9aa0d5RjdtQ1JJVV82YTNqQWpLNE8xaVB2UUpvZThHMGp5Z0pmU1NKcEY1eElscDlVbHlxV1ZWYlZRRU9USlhTeHpmNk1OU1NQTzlMbkdPUzUyb2lxRW1FRmFDVlhOZTZxME1HZ0tBblA0SW4tSUJvWS1WRExQUjRfVjlDekZRdGZrQjE0Vlo4WDZaS3pVcTBrVWhQb3Y4QQ?oc=5",
+   "titre": "Grande distribution : Carrefour, Casino... comment les enseignes alimentaires font de la proximité un relais de croissance",
+   "source": "LSA conso",
+   "date": "2026-12-18T04:49:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNOHJldU5mZ1E1WnNsYWJvZlItTzc2eE5JTW9tb2lVWElEbWlxel9IMGN2UUFqWFNYdzV0S2l4dE5xUTdvdHZCM2p3MTFjSmZBdGRsc0VxOHlxQl9USUp1QnNUUlp0V19rU2N5UndFQzVLQWZzcUNIc0NiVGhnd1RHQnJvZFI0Y3BmWlhLNW5zbi1qMExzLW5XUzhrcG9DbkVlenQ0VXI2VktMV1JVTnI1dHZaY0oyTzR2R2g3TEFGVXU5a08tYUhRbXNZLVJsV21BcXBQeXZfb28wVU02NkhVZ2E3WmJiSndDNnJ2MVFSbXgybHdxN2JjdGNjZHNIbW16dWhPdG9KOVVZMlRYTHE1M1o1TDZvSV9YLUtZNWRSNXFuWDFRcnhz?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -445,28 +457,6 @@
    ]
   },
   {
-   "titre": "Compiègne. Un Carrefour City dans le nouveau lotissement de l'Estacade, à l'entrée du quartier Bellicart",
-   "source": "Oise Hebdo",
-   "date": "2026-12-17T11:50:38.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmt6VERyMndhSXFnUEdCNFpFdTlnQUpIMEp3MXZKbHh5SFdsOWlkQ1BvVUlHTG5vUElGSUpYLWw4V3VLV3RvOHk1TkZQQU1qNG9SUUw5bDdmb1hNNGdWNmN1UlBoaG1WbDFQcGhlWmZQcVVnV192NnlMUkFxRm5MeHJoc3VfVlU?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Peluche louveteau Intermarché : prix 19,90 €, où la trouver en magasin",
-   "source": "Melles750",
-   "date": "2026-12-17T11:14:26.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWU5DRmg0Q242Wm5IejZ4WmNxN3pEdFZLdTNEMGtSTnYyUHJhWGtkMUtGUDl3TFZIUTlUVGFCRUM0bEpsNEJidVA5Nmt4bklvR3lNYTdRVC1hblRDSWx4VlVXS1UtLTBYLVpwRXdWaklsaEN2cnc4dURWbGQ0Y3YtSkczdVNWdnJ2My01eWlZVUdzT0FrSTk4MlZB?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Un plaidoyer pour l’avenir de l’arboriculture française",
    "source": "Végétable",
    "date": "2026-12-17T10:13:44.000Z",
@@ -475,6 +465,17 @@
    "img": "",
    "cats": [
     "fl"
+   ]
+  },
+  {
+   "titre": "Palmarès des supermarchés - Les enseignes les moins chères en décembre 2026",
+   "source": "Que Choisir",
+   "date": "2026-12-17T08:00:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX3ZYbFZ1RnRBUkZPLUNHX1lpeDVzc3dxM2J1dmdJOGFpd2VIOTFqVk05N3JzVDQ3T2NURVgwTFdTV0d6UlQtTERDWUhRdUY5V0paaGl6STdEb2JyYzFLdDdZcEk3YTNUVmg4X0pJUFNhMGlvNUp0N3BCZkFJV0Z5QW8yWEhoSkJZQWVBRUVrcEpzNkM3cC1vSXltN0V1YU0?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
    ]
   },
   {
@@ -644,17 +645,6 @@
    ]
   },
   {
-   "titre": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
-   "source": "Le Monde Informatique",
-   "date": "2026-12-15T12:00:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY0RqYmNvTC1jQXU2bW9TbHdscWxXNHllVVY0bkNvbUNDYzlSYjNTRk9DTG80anBFOTNCaTJGOUdvbGFYc1FaMGJiRWNNRVlILXUyMDk0ZTN1Uzk2TDFmSk81dlhucjNvaXh1UzBub0ZpSGpzUzJBME1ONHNON1VmOC1KZjNGNTFlck5hZ0JXSFZJcXhnV01OcnZvTDBIZllneVAyLWhZdng0THNScnZaVDdUNjRKVlBwQXRrN2lwXzdwVHpXQ2I4NHNnZTZqUQ?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Dossier agrumes : une saison en Méditerranée",
    "source": "Végétable",
    "date": "2026-12-15T09:19:36.000Z",
@@ -719,6 +709,17 @@
    "img": "",
    "cats": [
     "fl"
+   ]
+  },
+  {
+   "titre": "Paris : un homme menace de se suicider à l’intérieur d’un magasin Auchan dans le XVe arrondissement",
+   "source": "Le Parisien",
+   "date": "2026-12-13T16:07:11.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdzF1T0RDM1Q3c2l3RTVRcHB2VEhVcXdVT0ZpdHJIai1qaXk3MkZvVzA1MTJBTEw5SnBObExlTHpic3BZOFRoNUhDcjFHWm9ZLXZWRUtZQlEyTFZBMjlITHh1U2NubEprWE9MMTBOX21lYWJRVVZWRlc5YmhnNm0yZ2V2Y25GaUp4Q0NxYU0tdktTTFBraDB2NndEVG5GNmM3Wl9aZWszSDBlaGExcVRjRkhuUTc5Y0lGMlBNb3dNQzhNNFV4QmhqeHA0MXpCZjRvcjNnUVUzTGtuVE54QnpURlcyOFBzR0hlNkRZQmV6aVdEZnQ4NUxFdmx6ZWNzdGFwN0E?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
    ]
   },
   {
