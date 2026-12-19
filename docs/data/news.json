@@ -1,11 +1,22 @@
 {
- "maj": "2026-12-19T13:45:21.743Z",
+ "maj": "2026-12-19T18:00:03.699Z",
  "articles": [
   {
    "titre": "Amazon se lance dans les produits frais et vient concurrencer la grande distribution",
    "source": "Action agricole Picarde",
    "date": "2026-12-19T12:21:24.000Z",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlM3aEUwdEMyZ0tRdm00VzN1WkVBUms1dmxYX2xXVm5mRThDY1l1OWV6a08yVGVHY0NQOGN3SkpLcEYtSGVVSWRUOG1BMFRIMkhMQy1XQ2ZWZS1KbWc3ZnA0ajRjbkRvTlBtQnRsM2dJSjd4dGFNSmR6NUJ1OFlzaXRoalF3WGR4RHhtWXoyWGx1OFJQdTZhNm9wZEJWTVFzY0J2V2M0enlBcXUwb2lHbi1qSlE4UktKNXB4WlZweEs0UQ?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "E.Leclerc confirme une cyberattaque : les données des titulaires de cartes de fidélité exposées",
+   "source": "Cyberattaque.org",
+   "date": "2026-12-19T10:46:31.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDlGUDFDWkpqMVhsbDJmalpuc2JBdXRDNC1UVlRrd2tvbHo0SElkY0hfekp5N09FOFAyVHFOVU9SLVY2RmZ6SU9ObU1VbjlKQ05icXBvaWNmWjFGLUIyUC11dzdkYThzN2Qya0hJaUl4ZGNEaUVuMXhINEpDZUdmeWNIdmRzZHRPdHhpQ3RtSkZWVjdSSGFtb0VJYWQtckExbFhVTw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -28,6 +39,17 @@
    "source": "LaboMaison",
    "date": "2026-12-19T05:21:00.000Z",
    "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc3Y4bExWRnlOdjlrUXZTSlZDb3ptM1c5R01KQkxfYnB3Q2Z0d0NkRkkyd0dMeUxOYmhMcWtWYzdnLVhiYnM0V2I3NXZUQUhaeVBsNjFscVVtdzdFOUhPejlPd0hiVjYtVGh4YUlMYjVpYWhVMkZoSGRZY1JjeS1hZnFQVnpnOHVP?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "C’est le dernier dimanche avant Noël, voici la liste des supermarchés ouverts toute la journée dans la Marne ce 20 décembre",
+   "source": "L'Union",
+   "date": "2026-12-19T05:16:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaThaU2phcVpJejYxLWJnSVdMdnBMUHMwNnQ2VWV6aEJMakJGNWZ4WnZ3VEQ1YkxSV2NaZEtuTWxkd0hOREw5OV9lS3l6RHVwRkdnbkdVa2JHN2syXzVCdS00ZTU5XzdjVkJIQWJGZDZiWURhNEFvbk9yTWQzU3ppMl94N1ZBNm1jd1RlLThHdEhSQVBtSkJPM0xGYUl1T3RYbmJINnQ2b01iZUp6VkZ5eld2WDdBS09XMTUtUTNNOUpKX28?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -289,17 +311,6 @@
    ]
   },
   {
-   "titre": "Cet Intermarché des Yvelines a été obligé de fermer : l’hygiène pose problème",
-   "source": "Actu.fr",
-   "date": "2026-12-18T09:41:41.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeXZRLTZRM195OWlSOFZjNnVhSnBIMHBOVWt3LUc2dmFmYnp0MktqSFFHN01XRmNZdjVWbC1TeDFqeUkteEFzUS1YUzR0dEJFQmxmYnQ2S2JIWVRiTEhmSl9VSE5RanJsdmMxT241Rk1Fc1RvLTA0XzNkSFVjR1RWampDa0Z2OFU2RFRhM3lmd0VZaU1XQmdxZE9ENDRxY1RZUDIxd1dNdHdTbVE2VnI3UnNaNVhraUVfb2h0NEhYTC15NmZaOGUw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Bûche de Noële, foua gras, truphe… Lidl commet volontairement des fautes d'orthographe sur les panneaux d'affichage pour vanter ses produits de fête",
    "source": "ladepeche.fr",
    "date": "2026-12-18T09:34:00.000Z",
@@ -423,6 +434,17 @@
    ]
   },
   {
+   "titre": "Les fruits et légumes sont vrais, mais les vendeurs seraient faux : démarchage en porte à porte près de Nogent-le-Rotrou",
+   "source": "Actu.fr",
+   "date": "2026-12-17T12:13:09.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOMFFXQ0duNWJPV0ZQNWo1VlJRT3E2U3NSekhDZVVIcWtIZlRpZGx3NnZ1NjJ6SWNxb1BSZnpaMDN0VlFpSWktUGl2OHo3SmEwMXRfMW5CdzhjdnFRQkItbkRSNjMza01LUGYxRGwxVUQ2Y3pDbXhvU1loRmFQY3NVTktpYkpnanZGSlB4aDBMbTg3ZGg2cHJTNy0teDBSOUxxR0JRNGNCUEpKZEoycXNOMS01Q0hhdFdVR0U5Z1FzS3d4MXIxaVFUT29MV0JSLWMxWVpjN0xxQkpybDQxaWROZFNTUzV5Y3UwREZ2VjNqeU1XUUV2ODNKVTF3Z0c4ZXplM1RKLXMyRzJxLUhDZ3RDdl9ZNUxydjBuWmc?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
+  {
    "titre": "Compiègne. Un Carrefour City dans le nouveau lotissement de l'Estacade, à l'entrée du quartier Bellicart",
    "source": "Oise Hebdo",
    "date": "2026-12-17T11:50:38.000Z",
@@ -453,17 +475,6 @@
    "img": "",
    "cats": [
     "fl"
-   ]
-  },
-  {
-   "titre": "Loup Intermarché : 100 000 peluches du louveteau, nouveau compagnon de pub du loup mal-aimé, sont à la vente, on vous explique comment se la procurer en Haute-Garonne",
-   "source": "ladepeche.fr",
-   "date": "2026-12-17T08:51:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPWEhEYnQ4M0ZfUXJ3ZkNtQVlWd1pPVUZCbXVpS0F1UkJwYThTUmtpcllST3NkQlVPU3NrNUphTzdsMHh5eVFHNzcyY295TU93dUdidm14eUVwM1RiSXhpaUk0REFlUzQweVF5eURVak1jOF9YVXlLQmZ3REx6UGRHV3JIdTBYSjBUdlNONnVHd2ljcHFJR0wzLUxKYzhla2FHLVRVSHBValZuVEVXZnU5V2o0T2NBZ19qZ3ZUS0VYTVB6M1pDLV9qRzBHZDNEaDF2Z0VVMml3NEVtZlpsRnU4d1dueGxqQUR5YTVsRFBtZkxQTWpXQTZMN3JueFR6bFlPMFZ1MHhrQlhQY2ZFWkhvT3hVek5lWFFzZFgw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
    ]
   },
   {
@@ -597,17 +608,6 @@
    "img": "",
    "cats": [
     "gms"
-   ]
-  },
-  {
-   "titre": "Viande, poisson, fruits... ces aliments que 2 Français sur 3 ne peuvent plus s'offrir à cause de l'inflation",
-   "source": "Doctissimo",
-   "date": "2026-12-16T11:01:32.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVEZYUldibVJwYjhBWDBYVWU3TUhzZEtHSVFMTkVacWsxajh1aGEwdnlvOExCZVVXZWtOYXh6YW9DWDB2eW1GOG5odWZMUExZbFBrZFEwVW5BQkhlYkEyZ0dmNkpVUko3dGNueEFVTktoZzNIRExMYzl0Rm9MOGJ4Q2xEUWxFSEg2Zk1FRGtlWHAwbFhlX2pGT1FUQkQxSzdfRlIyVFdyaFROVzhBYlJkS29KRURjQzZWMnl5M0sxQnM3MU52ci1KNzJKNWVjYXpmeVJBbHhPYTRFVUZtYk1GWFVGODkxU1RVVTMtSU02WmpTcnJIMFE?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
    ]
   },
   {
