@@ -1,6 +1,28 @@
 {
- "maj": "2026-12-19T10:25:44.094Z",
+ "maj": "2026-12-19T13:45:21.743Z",
  "articles": [
+  {
+   "titre": "Amazon se lance dans les produits frais et vient concurrencer la grande distribution",
+   "source": "Action agricole Picarde",
+   "date": "2026-12-19T12:21:24.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVlM3aEUwdEMyZ0tRdm00VzN1WkVBUms1dmxYX2xXVm5mRThDY1l1OWV6a08yVGVHY0NQOGN3SkpLcEYtSGVVSWRUOG1BMFRIMkhMQy1XQ2ZWZS1KbWc3ZnA0ajRjbkRvTlBtQnRsM2dJSjd4dGFNSmR6NUJ1OFlzaXRoalF3WGR4RHhtWXoyWGx1OFJQdTZhNm9wZEJWTVFzY0J2V2M0enlBcXUwb2lHbi1qSlE4UktKNXB4WlZweEs0UQ?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "La carte 37/36 du Loup d’Intermarché s’affiche à 800 € sur Vinted sans le bon pour le cadeau",
+   "source": "Toutes les Box",
+   "date": "2026-12-19T09:36:55.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51SjQ4aE04cG5aMk1UQkJtQXZyVzRmazVndC1TbWNfZWlaaVJDSmlHVXl5anFXNmRObGJzWjVXYzdJMHlDTWZmMHJYaHJmQXNxZjFXYnlWdDZvT254MElYLVJxaElwaFJUVGlpTTV1b2JFdHAzek1paw?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
   {
    "titre": "Courses en ligne : face à Leclerc et Carrefour, pourquoi Amazon n’est pas (encore) le bon plan pour remplir son frigo",
    "source": "LaboMaison",
@@ -344,18 +366,6 @@
    ]
   },
   {
-   "titre": "Les fruits et légumes issus des circuits courts plus nutritifs que ceux du supermarché",
-   "source": "Le Soir",
-   "date": "2026-12-17T17:00:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbkNvRFVtM0tCclNObFllUVRveldXclIyTlg2bURyUkRpcGstREI2SjNKT1lITG1ZMGxMNElXajZCUmFZaGNpcmRXWUhjMGU5TGtwejc2QmxndVp3NlFNOE16ZzVLc1oxV2piMEw5dENBeVRGaFl6ZTJsQndVZ1VVV21NRlNQcEpqQkN2aTMwcTh4Q21UeXJnSVpRdThlNjVORlg0VnV4LVVxZTkzLWdrdFk4amZKOVB4M2RLakJmaw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl",
-    "gms"
-   ]
-  },
-  {
    "titre": "Le FC Saint-Paul-en-Jarez reçoit ses maillots Petit Poucet Intermarché",
    "source": "FFF",
    "date": "2026-12-17T16:20:00.000Z",
@@ -410,17 +420,6 @@
    "cats": [
     "fl",
     "gms"
-   ]
-  },
-  {
-   "titre": "Les fruits et légumes sont vrais, mais les vendeurs seraient faux : démarchage en porte à porte près de Nogent-le-Rotrou",
-   "source": "Actu.fr",
-   "date": "2026-12-17T12:13:09.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOMFFXQ0duNWJPV0ZQNWo1VlJRT3E2U3NSekhDZVVIcWtIZlRpZGx3NnZ1NjJ6SWNxb1BSZnpaMDN0VlFpSWktUGl2OHo3SmEwMXRfMW5CdzhjdnFRQkItbkRSNjMza01LUGYxRGwxVUQ2Y3pDbXhvU1loRmFQY3NVTktpYkpnanZGSlB4aDBMbTg3ZGg2cHJTNy0teDBSOUxxR0JRNGNCUEpKZEoycXNOMS01Q0hhdFdVR0U5Z1FzS3d4MXIxaVFUT29MV0JSLWMxWVpjN0xxQkpybDQxaWROZFNTUzV5Y3UwREZ2VjNqeU1XUUV2ODNKVTF3Z0c4ZXplM1RKLXMyRzJxLUhDZ3RDdl9ZNUxydjBuWmc?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
    ]
   },
   {
@@ -601,6 +600,17 @@
    ]
   },
   {
+   "titre": "Viande, poisson, fruits... ces aliments que 2 Français sur 3 ne peuvent plus s'offrir à cause de l'inflation",
+   "source": "Doctissimo",
+   "date": "2026-12-16T11:01:32.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVEZYUldibVJwYjhBWDBYVWU3TUhzZEtHSVFMTkVacWsxajh1aGEwdnlvOExCZVVXZWtOYXh6YW9DWDB2eW1GOG5odWZMUExZbFBrZFEwVW5BQkhlYkEyZ0dmNkpVUko3dGNueEFVTktoZzNIRExMYzl0Rm9MOGJ4Q2xEUWxFSEg2Zk1FRGtlWHAwbFhlX2pGT1FUQkQxSzdfRlIyVFdyaFROVzhBYlJkS29KRURjQzZWMnl5M0sxQnM3MU52ci1KNzJKNWVjYXpmeVJBbHhPYTRFVUZtYk1GWFVGODkxU1RVVTMtSU02WmpTcnJIMFE?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
+  {
    "titre": "Poisson, viande, fruits et légumes : 2 Français sur 3 se privent à cause des prix et de l'Inflation",
    "source": "Breizh-info.com",
    "date": "2026-12-16T07:02:33.000Z",
@@ -716,17 +726,6 @@
    "source": "TF1 Info",
    "date": "2026-12-13T11:25:02.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTGIzVm0yOHdfN3hEWW05WG1aMHotRURBY3Q4SWRfaU5DbFhZdEQtbnhOUk5HM2ZXWU01b2wyaHZfRGJPREdrbkY4QWlPYWhsQ3Z6WTM4Z29HT2FnYUtVX1RRTkJ0WGtZWVdlRm45cVY3T3dGQ0RwcXZ6V19wS0hTQ3lJbTlpZzhzTm9ZQVpXQU92QVpUcVRITU1ERjBQUkRtZjJ4ZEJzUmxUUEZSMlpzSG5zWEQ1RGFIOGlRaE1oSnZIZEZzZHdVekRIWEJFY3Q1eGpPMTBJZUdqZDNsUHAyaTlDYlR5dnFl?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "« Une toxine super puissante » : ces tortillas vendues chez Lidl et Auchan présentent un risque de botulisme",
-   "source": "Actu.fr",
-   "date": "2026-12-12T16:09:04.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQWh4SERaR0ZsLWNjVnRLY2JSSTM2MExVSExhUjRxdm1kZ01aNnpxb2pER3dzT0Q5WFo1aFV4NVh3QlQ0LWNweEJmZkZQcm1KVFhCMkVveTRYQlJkSU44aWQwSTdjQmtTQ3hPckRwRm5ucXpYcV9RY2pNSm1Wa1hWckJWQ2ZPalhKdjhRdExNRGszVWdCRWV5UmQwZmlaM1p2VElhaVdMNVZmdGc0X2VvNjIycEEwSTZlV2JaUkV5S0UtMERwY3VicUZ1V3FiSjRiclNVcTF6NA?oc=5",
    "resume": "",
    "img": "",
    "cats": [
