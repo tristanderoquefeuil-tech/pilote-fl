@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T18:11:07.376Z",
+ "maj": "2026-12-20T22:59:33.458Z",
  "articles": [
   {
    "titre": "« Les clients et les personnels ont été évacués » : un départ de feu ce dimanche dans un centre commercial Carrefour à Cholet",
@@ -21,6 +21,17 @@
    "img": "",
    "cats": [
     "fl"
+   ]
+  },
+  {
+   "titre": "Les recettes de E.Leclerc pour dominer la grande distribution",
+   "source": "L'Essentiel de l'Éco",
+   "date": "2026-12-20T07:32:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEIwTmdNU2NrcFVyZWc2dHJZSUVaVFJ5Z3Nqcm02Mlh5eTJNc2RSbjhKQ3dJdmpZUVF4OUVGQ1hJemNyN0pxYWkyLVl4OTJUcFZ2dVpaMXREb3dTNC12NVF6UWVNTGU1ajhZNlJ4ZjFXX2JJdy0yWEZTdFNVY1NTc3VXOGdITmY0?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
    ]
   },
   {
@@ -84,17 +95,6 @@
    "source": "FrenchBreaches",
    "date": "2026-12-19T11:29:00.000Z",
    "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYW9uVDJiWG40QUJDS1d6Z2pld29PMEVnZFMyRTYxcmlOZzhUbmZYQ0lDZ0pHX0ZlRzFBbWtYS1hmeDBsZl9ZaWw3Z05oRWRaNXRUMWdtdExvR2tmbTUxS2ZMWFVpcDdmRndUNGpGajVKakZjZzhVWldvZ2ZPZWJ2eDFCdDEzRm00aEJyb2pZTW1yTXRkYjRHS0pQSnVHTTRGSlgw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "E.Leclerc confirme une cyberattaque : les données des titulaires de cartes de fidélité exposées",
-   "source": "Cyberattaque.org",
-   "date": "2026-12-19T11:18:50.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSDlGUDFDWkpqMVhsbDJmalpuc2JBdXRDNC1UVlRrd2tvbHo0SElkY0hfekp5N09FOFAyVHFOVU9SLVY2RmZ6SU9ObU1VbjlKQ05icXBvaWNmWjFGLUIyUC11dzdkYThzN2Qya0hJaUl4ZGNEaUVuMXhINEpDZUdmeWNIdmRzZHRPdHhpQ3RtSkZWVjdSSGFtb0VJYWQtckExbFhVTw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -345,17 +345,6 @@
    ]
   },
   {
-   "titre": "Fini les parkings : Lidl change tout dans ses nouveaux magasins en France",
-   "source": "Presse-citron",
-   "date": "2026-12-18T09:51:15.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2hYTTRuVTVFTEpoVVlLcjJuM2RHdjg0WElwSUV1OVF0QnZRRjhkN2Iwam9XbU55aUl6M3ZKQlRkcWhFN3kzbTJpQUZETTBOdjVObmJYUmpSdHlVSF9qMG9nT3J5V2VQQUhCTzNYbUh3UXZqdmFkSjdQazIwd3RKbE5mV0JaOHNfVllwRlY4VmNHYVRiUWZrLUFFU1NxenlzTFhiaA?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Calais : une nouvelle enseigne alimentaire va s’installer à la place de Jour de Fête",
    "source": "Delta FM",
    "date": "2026-12-18T09:45:00.000Z",
@@ -411,10 +400,10 @@
    ]
   },
   {
-   "titre": "Litchis : la promo maousse costaud d’Intermarché",
-   "source": "Olivier Dauvers",
-   "date": "2026-12-18T07:21:47.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPN21mVzUtTWRvZk90SFlRU1dGWXBNNGxYVmpnN1BGU1VTcnhTdEhucXMzVnhVbG1kcGpxbVZIYVZWVTRqVm9oekw0RzZEUlh6bzJlaF9DSUVjUFZXR2thcVdWZEVqTUliVm55MGdmcGU1VWcyMUdLT2l5Uk8ya19faXBlMkR6R01RQUw4by1zTTM?oc=5",
+   "titre": "Un sixième supermarché Match va ouvrir ses portes en Essonne : l’enseigne recrute déjà",
+   "source": "Actu.fr",
+   "date": "2026-12-18T05:10:01.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUEhYQUE4V1dmYTNVanpINVdkbEJrNWRNVENxbFh5RHhlXzBteW1zWWdGS3NrQWlBRk85UnB5c1dQNUszaVB4ZmJVNmt2aFpTd3RzcXdfN3BfRG9aa0d5RjdtQ1JJVV82YTNqQWpLNE8xaVB2UUpvZThHMGp5Z0pmU1NKcEY1eElscDlVbHlxV1ZWYlZRRU9USlhTeHpmNk1OU1NQTzlMbkdPUzUyb2lxRW1FRmFDVlhOZTZxME1HZ0tBblA0SW4tSUJvWS1WRExQUjRfVjlDekZRdGZrQjE0Vlo4WDZaS3pVcTBrVWhQb3Y4QQ?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -422,10 +411,10 @@
    ]
   },
   {
-   "titre": "Un sixième supermarché Match va ouvrir ses portes en Essonne : l’enseigne recrute déjà",
-   "source": "Actu.fr",
-   "date": "2026-12-18T05:10:01.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUEhYQUE4V1dmYTNVanpINVdkbEJrNWRNVENxbFh5RHhlXzBteW1zWWdGS3NrQWlBRk85UnB5c1dQNUszaVB4ZmJVNmt2aFpTd3RzcXdfN3BfRG9aa0d5RjdtQ1JJVV82YTNqQWpLNE8xaVB2UUpvZThHMGp5Z0pmU1NKcEY1eElscDlVbHlxV1ZWYlZRRU9USlhTeHpmNk1OU1NQTzlMbkdPUzUyb2lxRW1FRmFDVlhOZTZxME1HZ0tBblA0SW4tSUJvWS1WRExQUjRfVjlDekZRdGZrQjE0Vlo4WDZaS3pVcTBrVWhQb3Y4QQ?oc=5",
+   "titre": "Carrefour réalise sa première transaction intragroupe en stablecoin grâce à l'USDC",
+   "source": "Investir Les Echos",
+   "date": "2026-12-17T18:03:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRnppSEcwX1doZ1FWSE1Tc0l5S2h1NDJMZ0NWOXZWUmt4c0pxN3VDaTVGS3JlMHN0dHdQNmhoZ09wYjUyYWp5N0JidFJKT0dyanN5V1R3eFkzal9JeUdiTkwzQXQ1QnZqY2xBcF8tX1RsVkhyNGVveWRJeUlLYlNVNENEOEN4dGRuUUZ2c0V3Z0hmLXREV21RanhpUjhYLW9ZRk5SdFlrX25wT1hCQXd3blFPbEpVSTJHWkNrSkxCWXpKalZPa2pCUU1jU1prdnZEZzJVTjNycDV5NjJ4V2F2V3J3Y0d5ZURBM2c?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -487,17 +476,6 @@
    "cats": [
     "fl",
     "gms"
-   ]
-  },
-  {
-   "titre": "Les fruits et légumes sont vrais, mais les vendeurs seraient faux : démarchage en porte à porte près de Nogent-le-Rotrou",
-   "source": "Actu.fr",
-   "date": "2026-12-17T12:13:09.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOMFFXQ0duNWJPV0ZQNWo1VlJRT3E2U3NSekhDZVVIcWtIZlRpZGx3NnZ1NjJ6SWNxb1BSZnpaMDN0VlFpSWktUGl2OHo3SmEwMXRfMW5CdzhjdnFRQkItbkRSNjMza01LUGYxRGwxVUQ2Y3pDbXhvU1loRmFQY3NVTktpYkpnanZGSlB4aDBMbTg3ZGg2cHJTNy0teDBSOUxxR0JRNGNCUEpKZEoycXNOMS01Q0hhdFdVR0U5Z1FzS3d4MXIxaVFUT29MV0JSLWMxWVpjN0xxQkpybDQxaWROZFNTUzV5Y3UwREZ2VjNqeU1XUUV2ODNKVTF3Z0c4ZXplM1RKLXMyRzJxLUhDZ3RDdl9ZNUxydjBuWmc?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
    ]
   },
   {
@@ -633,6 +611,17 @@
    ]
   },
   {
+   "titre": "Viande, poisson, fruits... ces aliments que 2 Français sur 3 ne peuvent plus s'offrir à cause de l'inflation",
+   "source": "Doctissimo",
+   "date": "2026-12-16T11:01:32.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPVEZYUldibVJwYjhBWDBYVWU3TUhzZEtHSVFMTkVacWsxajh1aGEwdnlvOExCZVVXZWtOYXh6YW9DWDB2eW1GOG5odWZMUExZbFBrZFEwVW5BQkhlYkEyZ0dmNkpVUko3dGNueEFVTktoZzNIRExMYzl0Rm9MOGJ4Q2xEUWxFSEg2Zk1FRGtlWHAwbFhlX2pGT1FUQkQxSzdfRlIyVFdyaFROVzhBYlJkS29KRURjQzZWMnl5M0sxQnM3MU52ci1KNzJKNWVjYXpmeVJBbHhPYTRFVUZtYk1GWFVGODkxU1RVVTMtSU02WmpTcnJIMFE?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
+  {
    "titre": "Poisson, viande, fruits et légumes : 2 Français sur 3 se privent à cause des prix et de l'Inflation",
    "source": "Breizh-info.com",
    "date": "2026-12-16T07:02:33.000Z",
@@ -659,6 +648,17 @@
    "source": "Je Bosse en Grande Distribution",
    "date": "2026-12-15T17:52:03.000Z",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbV9kUngxdkpMUkVCTnBtMGtQZVdnOVdTaWN0UTZoX0l0VjMzQ0ZmWU9pWEtmdnVIenNvSjFJR29uOEhaRTB5aTU5amZtNGFFd1E2bTZrUzNaamh3VWZrSURJZ1JpMDYtbGpNWElFcTVuN2xGRTdPblZHcEpuakRGQ2VBSDhUSkJ4Q01V?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Peluche du louveteau Intermarché : ces précieux tickets permettront à certains clients de repartir avec sans attendre",
+   "source": "Marmiton",
+   "date": "2026-12-15T14:00:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON2V3and5bHNzb0pxSjZRbXFQTFdDLTdGXzI1dVpsdnF5WDZ3U1ptd3lOZmtCU2NoU2V5WUJ6ZnlSWlNmbzc1MlAyRnRqM21wakc5SGZYMUhpbVpHVHdGRlRFQUdZV1VRVkl2N0tQX1o0OXQtbnhZNG1jTzZfa1dwMzE0am5kMTZITjdSWS05QUNlMklwZmppYVZ6N0tLNk9FdDZMcHE3UHZKcDNCaUIxQTZ6ZXZqOVh6NDhuZVNYR1ZmOUh5X3ZucU1mZ2tOQndHUWloaTBrcjA3aGdUcnI1UXNlRzJwVlgwZ1kyWHdrQ3hFQXBsZENabDhsSHNGZEN4NWo0?oc=5",
    "resume": "",
    "img": "",
    "cats": [
