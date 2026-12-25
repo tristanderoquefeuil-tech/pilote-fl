@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T15:23:30.198Z",
+ "maj": "2026-12-25T21:47:16.788Z",
  "articles": [
   {
    "titre": "Fruits et légumes: Lunor étend à la patate douce son savoir-faire dans les frites fraîches",
@@ -10,6 +10,17 @@
    "img": "",
    "cats": [
     "fl"
+   ]
+  },
+  {
+   "titre": "Lessive : Carrefour a encore grillé la concurrence",
+   "source": "Olivier Dauvers",
+   "date": "2026-12-25T12:51:58.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd0ttdEQwa05KV3hKWUdWc1Y1REFMenJJT05EMjlmTVVxalgyRUlkVloyYUVidi1FSlpaTGYtNktMLUxVMU81OXdYMjBlVlR4WHhjZ1NLdVBvYnRUV2p1ek8yU3NpSDZyTFloRFdlXzJxVHhUcnNpVG1PT0tkYUdOaXpCOXJ6bmUySlIxMUJITkdJTEgw?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
    ]
   },
   {
@@ -32,6 +43,17 @@
    "img": "https://medias.reussir.fr/myreussir/styles/article_desktop/azblob/2026-12/_fel477_tech_conduite_carotte_dsh_canicule_niv1_01.jpg.webp",
    "cats": [
     "fl"
+   ]
+  },
+  {
+   "titre": "Ouverture d'un nouveau magasin Grand Frais à Saint-Priest",
+   "source": "Presse Agence",
+   "date": "2026-12-25T05:00:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmpTdTVvRktjQ2laQjk2YzF6WkFhZWJxWGYxc1RDbkpMY2NUcVJmNWdmX3ZmWUx1WGJISU92RmZTTTQwUzBRemJGdVVneF9fbE52MkdWVjhEakM0cUE0QTVDY3JEVmZ5Z3VvdEFaOUxOR1owcm9Pd2pjbU1JM1RycXJ3REJxRjhZZjdyMEwwVzdfVGZPRDF0RERRTjdXUTRmSFlOMA?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
    ]
   },
   {
@@ -212,10 +234,10 @@
    ]
   },
   {
-   "titre": "« Les prix des pommes sont raisonnables, mais compte tenu des stocks actuels, ils pourraient encore augmenter »",
+   "titre": "« Malgré une abondante récolte d'agrumes, une grande partie des fruits ne trouve pas preneur »",
    "source": "FreshPlaza.fr",
    "date": "2026-12-24T11:44:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSkozVUdxZ2pxeGdCSUp4MHBfTW5YdENQNDZWRTVxSGtKVWI3ZUlnYkZ0bjdMd2RjZlhEemtqejFjTnNLdXpQbGY1VFNNczdhWnpRSDhwSGstWnBQVWxzYURHNUNpc1Y4VGNaenZvU1JMV1dwNFZKeWZfUHhaZXRkcXV4WHBQVmxjTVlLcGhjdHNiX0NfOU5Ba2VfZl9HaVZPelhvaVQ0bWVNZ21xUTBXX18wMkRfZkJoT09IUUY5cFBlMFk5QTZuZG1nTTNHaXNpN25TdHJ4amVIT0NudjZtbXBn?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRm5Za0dvSm5fOEcyQVhXVmlOcXBYTm5kYWhZWEgxRXFGUGNnUDBQYUlzYjRsRTZJRWpGeVFXT1NiQ24xdDB1MU5sYWI4dHpVRTFVTG00TTlQcWMtbjk3dkdGT3hMSzFrZWpxbFg3VEc3SmZGLUZrd3VUNXpkWi1XTzItVVROaVNjb0NrbUhjMHJJWHZFUDdzOWY5QXVva3FDRHI5cWMtc3VzblplZzdhZ2dYcll3MC1NRjhGa0poakNvMG9aLVV1ZjE5Wmk?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -433,17 +455,6 @@
    ]
   },
   {
-   "titre": "Grande distribution: Migros rejoint l’alliance d’achats Everest (Intermarché, Auchan, Plésio, Edeka, Picnic...)",
-   "source": "LSA conso",
-   "date": "2026-12-23T06:50:56.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQndKWUFhMGRFVy1YZG1zaU5WZUdMbHNiMXBVQzJVMUhSV0NnMTZLa1phWDY5dXpUNXBlbEdGM1hTVV9saXd5b0k0Q0JZT210a29oZjN2Q2hILUJpdWNWQzEtNW5pMHNhcVVWQk9uQ1pLbTBLbmcwMGNfRXE2RjBPby1EVW15N2YzNTdwWFdNM1VlWTFkb2U4SXY2d3VkYnNDRFlLTl9BQ3JXc0kybGd3bzJ3c3RnYVJhSWIxX0t4OXkwXzJLRVBibEk3US1TNFNoUFNzUlBQX0NhREN2SWowa2RCZVFRei1fRW1XZGIxRk95azlFdVdBT0F0QUdiVnQtdWhMel9SVm9pYVFBRFRZVA?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Créée dans le Nord, l’enseigne Otera va ouvrir un nouveau magasin dans le Pas-de-Calais",
    "source": "Actu.fr",
    "date": "2026-12-23T05:00:03.000Z",
@@ -504,6 +515,17 @@
    "date": "2026-12-22T10:51:34.000Z",
    "lien": "https://www.vegetable.fr/banane-un-petit-prix-qui-coute-cher/",
    "resume": "Le magazine végétable n°449 de décembre vous propose d’approfondir le marché français du kiwi. Les plantations de kiwi vert cherchent à compenser les pertes liées au dépérissement pour maintenir les volumes. En…",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
+  {
+   "titre": "Fruits et légumes : El Mansouri table sur la baisse progressive des prix",
+   "source": "L'Opinion",
+   "date": "2026-12-22T06:51:25.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPV183am1QS1FONWVrSTNOb3lDeEVrY0hFNmJtYWhBX3Z0dy1XNENQY2QzR0pNTkdfdkdzV0ZMLVVzLXlHSW13dzh6M1ExVDMyR1U0NS1XWmg4bWNUQ1VFLVhEQlQtZDl5WHlBYVFKZmxXQjhheHVqUEN4U2NpRVM0akhUN1RNS0N4eU42b3JQc3RNa2JlNlhnZWdfREZTcVFUZXl3dFYzaUduT0JIQ0c2a1dKRVpYd2NKbFRTX0ZXREJaVHQ2WmxyUWtraWhoemdQTTdwMDF6ODNhUEk3RlY0Mkt6MUVkcEQzbUVfT0tfbExGdldFVzJCbjJSZlNOYmc?oc=5",
+   "resume": "",
    "img": "",
    "cats": [
     "fl"
@@ -621,17 +643,6 @@
    ]
   },
   {
-   "titre": "À Bondy, 72 foyers achètent des fruits et légumes moins chers",
-   "source": "laclepublique.fr",
-   "date": "2026-12-20T08:39:17.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbXBZY19Ic2toMTVxWEJrdlFMZU9kNXNlMXBDb0NvN3I0R2NCdmxsM3ZxLUlXSnVzdEhqRjRDM0R3SW94b0dlQ0ZDZnhUcXlyd2RkQnB2NWNaZ0I2Q0E1NGE2TldsdV9Hd21PYzdBemQyNi0zbEJBRklycFljNDdTVFc4dUR3TmpQN19YR2RmLVFnU1dkZl9YaTNybURxOTA?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
-   ]
-  },
-  {
    "titre": "Dans le Calvados, Amélie transforme les fruits et légumes pour des recettes uniques en bocaux",
    "source": "Actu.fr",
    "date": "2026-12-20T05:18:01.000Z",
@@ -681,17 +692,6 @@
    "source": "L'Alsace",
    "date": "2026-12-19T10:31:00.000Z",
    "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOXc1WTFxdzZnVzBYelpNWHdSS3g2VGZTbUlyeGgwVzJlTkZvTU5xZ0FEUV9kMEpFTmt6TFV1WUMzejBQVmFudmRWMXRYcWNVWUdPSnVYWjF1SHRDNmZ6LWlYekhUTmdqZ1UyRW9qZEVQU3F5aHNkdTA0eFVVZVk2emZScV93V1NJNjExQjhhQWJ0ZmFUNTNLYWtZVExHZGVKOU1VNjg2NTRjQllRN1BodndmZ0FfaEhRSllYazBB?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Amazon dans le frais : quelles chances de succès en France ?",
-   "source": "https://www.republikgroup.com/",
-   "date": "2026-12-18T16:00:34.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlQxanV5bjFhNEVXQW1jbnQzTTNEcHRpUXBLdmIzdW1wdmtXR2JRM2lPSXNWSXRyZ0NQeTcyV2lhbldJYy0wanhGbG5hUmdEM09DOEhzXzhOYUNJZXV0VFBIMjZ0ZWVlbjlvRnRFM0tzYTVCSU9qdEZlaTBhZWFUS2pqZWIwZ3N0TjFVejd6UGc0dFFqQUlaNUNfVjFBYjVvUWJybHhWRWVGeWNPUndiVjJ0OExvUQ?oc=5",
    "resume": "",
    "img": "",
    "cats": [
