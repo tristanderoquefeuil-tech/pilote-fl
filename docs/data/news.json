@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-27T14:58:40.287Z",
+ "maj": "2026-12-27T21:13:05.069Z",
  "articles": [
+  {
+   "titre": "Autour de Lieurey, Hélène livre viande et légumes à domicile \"moins cher qu'en grande surface\" et sans frais de port",
+   "source": "Actu.fr",
+   "date": "2026-12-27T16:30:01.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRlB3QU1ydmE1SF9tLUtrcXo0dXlkQk9pSG9OckVrY1U2TnA0bUtNU3RTUHZYc3ptOVhJcnNLNUlKUXZVSmY5XzlFMFZqc1gwMG1vbi1PU2xvS2p1S2tBUEx4R0s1NVZ3WWx2ZFVHTWhVc3hDNUdSNzR0aVJWY0dFSEk2c2FKcElmeWxrMVNia0plUlVieUtNVEV1Z09xdTRJTmpBVFRZemVFeGVDY2pfUTdzYktxRFFXcmtWd214SzBJU0ZIOGdZbFZFN3hoOTdXZVRMcGdyU3J4dEdIS3VCOVc1bjF3TVI1b3N0QzRYbXJYeG5sVWhyX2Fn?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
   {
    "titre": "Fruits et légumes prêts à l’emploi : la cotisation Interfel est prolongée jusqu’à fin 2027",
    "source": "Économie Matin",
@@ -68,10 +79,10 @@
    ]
   },
   {
-   "titre": "Ouverture d'un nouveau magasin Grand Frais à Saint-Priest",
-   "source": "Presse Agence",
-   "date": "2026-12-26T00:00:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMmpTdTVvRktjQ2laQjk2YzF6WkFhZWJxWGYxc1RDbkpMY2NUcVJmNWdmX3ZmWUx1WGJISU92RmZTTTQwUzBRemJGdVVneF9fbE52MkdWVjhEakM0cUE0QTVDY3JEVmZ5Z3VvdEFaOUxOR1owcm9Pd2pjbU1JM1RycXJ3REJxRjhZZjdyMEwwVzdfVGZPRDF0RERRTjdXUTRmSFlOMA?oc=5",
+   "titre": "Le loup d'Intermarché agace les éleveurs",
+   "source": "franceinfo",
+   "date": "2026-12-25T19:00:01.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjlLb2JYMHg4TC1ZVVlGSEN3MUk4V0Zxdzc0Q2Q2VWlOd0tfRFU1UW9kdGlrd0xVTFV2d1FaX1ZZMFFtUXdYblA4YmtyUkYwdkd1alRWWHhaYTNiYnZUSkZhSThNZ284U054TXFFY1RJSEdJUXI2TEk2TXo1NTlYZUVVd2piYTU4NmNlTzNrRFczTlh4MUsteVhBSlBxcG5uNFdKMzF1NEpBV0Y3SjJ0ZHBIZW42UQ?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -134,17 +145,6 @@
    ]
   },
   {
-   "titre": "[Le chiffre du jour] Grande distribution : la folle croissance du e-commerce alimentaire, portée par le succès du drive",
-   "source": "LSA conso",
-   "date": "2026-12-25T04:46:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOc1NPcmowaUFzTXJfOFd1dk1hZTh2ZS1zYW56bHRHY3luSkF4b0NFWnZXdTJnSUNoelZjYjdzSUh4UENNaGd5cW9vTDl4VTVPQXQyUWhCejB1NmVILUo5ZEVZUS1xNjc5ajk3MGRZekZKYzRFd3B3YXNqZVpwS2FRVFJVdE9ZVUJoMXhlTTluUFpJX01ZT3ZhYjZSSHl2Q3dpcm56TUo0V0FzSGg0RVZ2OUVuQTNkLW1DZ3RYUkJmd1IzMWYwdUE0THhWRG1Va2xuSm04NjJPQ1RyZktIOW5SSThfRmg5ZmdzSHBrRjlvTlNVeTRNUklXLTZJOGFLRmpMRXJESFctWnRNMnVOUU9iUXZOZDJPM0ROcktNMEJjbXN0ZWZU?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "\"Un message un peu désastreux\": des éleveurs remontés contre la publicité du loup d'Intermarché",
    "source": "BFM",
    "date": "2026-12-24T20:34:05.000Z",
@@ -182,17 +182,6 @@
    "source": "Idéal Investisseur",
    "date": "2026-12-24T12:37:00.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWHFoTzFuaG5EcElsWUNzWlVFTU96YzNpb2VRa1JCSFJmc1FhRXVBNHB0NlBjRWRCYzZ5SnRPV3g1QUY0RmxfWVhaR0lHWFRrQmYzclRXUUM0bl9ETGd6dzFuOVdJUV96eDJVUEdXeEVGSURUWGhCRnVqcHFrRFJaRXZKWmVmbDhNd0VxdF9uOUhhT3pLcmRDMm5xZ0FiX3R4WTNPT2xQd09pMmhYcUVtZFZlaGRkblcxV0pDdmYza2F4SFB6QmhtX2paTUpKVHlE?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Intermarché déréférence plusieurs grandes multinationales",
-   "source": "La France Agricole",
-   "date": "2026-12-24T12:30:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTlCd2pkT3BUNzN6Z2pCZlNRc042TU1NcVMtU1lya19WOFhZdXZvNC0yYzgwMGg4UTI1b1d2RmNVa3l2cHRNeTRkMlRvNTdKc281b0gwQVJfRTRNSlY1X1p6bHpFTzBSa2NmeU90dWNhdUJWemV1SUxOOXdZd2g4azEtdUtNRFlDQTJ3SDZ0QlNReVpVc1dCd2lyZXVFZVdEN0gwQ1BQOU1UUWxHWUpFMzN6SFBvVGpsc2FzVFI5eWVNOTdLekxMMDRR0gHPAUFVX3lxTFBWYVFzMk45NDFmejVjUUg1b25UMURjM2ZDLXF1Y29Va0R1azJDU3kzVU1xODFWYXBRYW4wYXFpS19VMHpSWV81X1lXSjRsS3JGTjdHWHdHMzhFX3VadWZkLWhUbzdiN0JPcFU2SjJSM2tJeTEzZng5bXpiS05OT3U3MU9wZHNvMFplMU1oWDRCQWwwWTl0YUlCd2Y2VldGcEpqRnQ2RVpTQ2VKMFgtdVpNYUJwaDFadFViY3FTd0VLNnhRV21TQ3kwWHJyU1JQMA?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -388,17 +377,6 @@
    ]
   },
   {
-   "titre": "Une publicité “difficile à accepter” : le loup d’Intermarché fait à nouveau polémique",
-   "source": "Femme Actuelle",
-   "date": "2026-12-24T07:03:53.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa09uNTZnd3pKbThWZktKZ2FVRjZBdUx3TGtkVXBnd2lSWWRPa3ZjX19CaERIbllsbEhNTWdNX1Baa0drUmhoN292OHg4bTFkbGw4YVM5dzRpQnROcVVIM3NvWG56OG12dmZmUUFmNVZGYTNaWXUzTnU0SGt3X0p2OU5HUWI3XzNtMjNxeWJZUUtPOFgtU1JLZE1FZ0RvY1l4bXk1UktKeXVHcHZhcnpqV2F0Qk90bjB6X3VtWGxGc1RjcUUtUFhqekg2V2w?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Une peluche XXL du Loup d’Intermarché vendue plus de 3 500 € aux enchères pour aider la famille d’Elohan, décédé d’une leucémie à 13 ans",
    "source": "Ouest-France",
    "date": "2026-12-24T05:45:08.000Z",
@@ -418,17 +396,6 @@
    "img": "",
    "cats": [
     "fl",
-    "gms"
-   ]
-  },
-  {
-   "titre": "Lidl écrase la concurrence ce jeudi 24 décembre : 5 appareils stars Silvercrest à moins de 10",
-   "source": "Yahoo Actualités",
-   "date": "2026-12-23T20:27:37.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcnRQRDJ0TEp2Sm1CSTJNU0pHZWIwcHc5ZHRDMlVkajFoYWlMZmxQSG9jUGFnUGhfdHp1bEppVHNRdTU5bGktLTJFREhCaDlMWkdtV2RwcW5hOThlaTJDZC1KQmduN1hlRmxLNFQyVF90d0xZUFgyRGN6WjlBcGFVYXdIaUI?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
     "gms"
    ]
   },
@@ -459,6 +426,17 @@
    "source": "Actu.fr",
    "date": "2026-12-23T16:49:32.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUF9ka1RKXzVKblRmdEZhdjY1VzlWdkV6NmhMQXFGVkYwYmtsdGRwTnNvRjVZN0VpOTFIY1AwNUp4OEhlT3lETlFKaHlnUHpPZFMxd1pmdGpDOGdKV1NGVTV1dG9PaEtNLV9qcUI1Mlh6TWVGcDN6amFLV1dnMWN4SjA4SFc2UndkdDN1em1TLTlldXdwSlZpNzh6VVBDUlRoQ2JUQkhBdHFKY1ZOem1MMVVXUnNVekFMSm00SGFMUDdWbDA2QU8yRlBCUjBtRXlPelpFbzAyR0VDZ2FnRUV6QUZDZUlpMGdxSG4tSjRfLXRtcUZOZzFhbDdR?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Lidl glisse des fautes dans ses affiches de Noël pour mieux parler de ses prix",
+   "source": "Dans Ta Pub",
+   "date": "2026-12-23T15:40:12.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ON3R6bWhQNENaY04xNkVSMmVNb21xcFhneEd4b3BZYTY1NTZwVVlIR3h2VnVnNWJab05CeGIzRzk2SWx3czdKNE9ONGZzd2FUb0NBc3ZYVXRCSDBpcmlOMlJTVC14Zk9kV3pESg?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -499,6 +477,17 @@
    ]
   },
   {
+   "titre": "Réveillon de Noël : jusqu’à quelle heure les supermarchés dans la Marne seront-ils ouverts ce jeudi 24 décembre ? Retrouvez les horaires",
+   "source": "L'Union",
+   "date": "2026-12-23T13:37:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYnlZZEw1VUVLc1VfM1dyR1VzbFA1ZUpUZEh4RTJCSGZRUGRrUEVvWE14ck1yZjVlRG9obnZ1eXZILWpVOVA1SUZwdkhuaGgwZUY0VjVZWDFhZGZ2NlozR0t0akRmN1J6LVJ1Sm50dG5zOWc3b0RXRXF4RDliR0gtaU10MEgxeUhlUmp5M3QxYUlKcGU1dG91R1pwN0tsVFI5YVo3eWliSmN2YUpMMDYza2dhUWJRekk3OUlGRGFudkpBQTk5VlhpdA?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
    "titre": "Projet Inter-MIN : des solutions pour réduire le gaspillage de fruits et légumes",
    "source": "FreshPlaza.fr",
    "date": "2026-12-23T13:28:00.000Z",
@@ -510,21 +499,21 @@
    ]
   },
   {
-   "titre": "Prix des fruits et légumes : la part du producteur à 30 %",
-   "source": "AgriMaroc.ma",
-   "date": "2026-12-23T12:05:44.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWVFkSE0tcjFYanBicTl1RGx4Y2xWenhqT0FobFdaOGxwS0JEbWNWdUV2ajYzSHNaTndWSVRxZU8zcW5DY3llRklhN3RpODZxYTRvUGJYclVkZVFWbjBQRkNpMDhXQjNJVkZHbHpqbFRIUS1USUtySzF5UEdDeTZ6VnNDMGR6aG1EYmFVTjBldldERTJESEE?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
-   ]
-  },
-  {
    "titre": "\"Au réveillon, ce sont les enfants qui vont coucher les parents\" : à la veille des fêtes de Noël, une grève à Auchan pour dénoncer les conditions de travail",
    "source": "France 3 Régions",
    "date": "2026-12-23T11:47:20.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQMHZiN0w3RGtIQk5TUWlpckhqdnFkcHJ1VVo1MVhORXA3d2Y5TDFMX1FFSmxsWVFoT001Q2ZHVmFZaldIajE0V25NSHhYbERXdGE1UWdrVFo1enQyVzNITUJLVlRDSDl5TFlpQlRWODFXUzBwUEJFTW1uRmlVQmRFemxxQUdhS29FUG5WRnJsOFhDeEdwb0xtOWlsRWQ4U3JFWTNZV3ZUbWlISHQyQ1pKZmY5c0gwODdUaHhoSkFBYTZCWlhkUC1QNkRLWFJuS2hHZ2toR2pNTlp3eWdRdlpoTlhrY2lRU0NTZDM4dERaYTR2b1k0ZWx2R3NaSGM0eTRROG4xNVFVVHhTRWZhM18ybk9TQkZKRUY2a29TdUF6TXFrU1VfNnh3UFhaSjFNOTcxWjZIdVhxZ3dkMTEtZTdmN0wzU3JsX3AySjZ2R25LVXk1dFU?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Intermarché déréférence plusieurs grandes multinationales",
+   "source": "La France Agricole",
+   "date": "2026-12-23T08:00:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTlCd2pkT3BUNzN6Z2pCZlNRc042TU1NcVMtU1lya19WOFhZdXZvNC0yYzgwMGg4UTI1b1d2RmNVa3l2cHRNeTRkMlRvNTdKc281b0gwQVJfRTRNSlY1X1p6bHpFTzBSa2NmeU90dWNhdUJWemV1SUxOOXdZd2g4azEtdUtNRFlDQTJ3SDZ0QlNReVpVc1dCd2lyZXVFZVdEN0gwQ1BQOU1UUWxHWUpFMzN6SFBvVGpsc2FzVFI5eWVNOTdLekxMMDRR0gHPAUFVX3lxTFBWYVFzMk45NDFmejVjUUg1b25UMURjM2ZDLXF1Y29Va0R1azJDU3kzVU1xODFWYXBRYW4wYXFpS19VMHpSWV81X1lXSjRsS3JGTjdHWHdHMzhFX3VadWZkLWhUbzdiN0JPcFU2SjJSM2tJeTEzZng5bXpiS05OT3U3MU9wZHNvMFplMU1oWDRCQWwwWTl0YUlCd2Y2VldGcEpqRnQ2RVpTQ2VKMFgtdVpNYUJwaDFadFViY3FTd0VLNnhRV21TQ3kwWHJyU1JQMA?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -694,6 +683,17 @@
    "img": "",
    "cats": [
     "fl"
+   ]
+  },
+  {
+   "titre": "Pour cet aliment du supermarché, le surgelé peut avoir un avantage nutritionnel sur le frais",
+   "source": "Top Santé",
+   "date": "2026-12-21T07:35:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeHVhVGU3VXdPdHQ3MWp1ZXJsenVOeDdmVzd2aDJWLTYtWFRUNXhzblBtLTNLbWpkMkUzMkUxbVdMc3p2TkZuS3V5QlBGeHpFOU9PUy1LWnlobFp5a2ZjeFRqTDVwd1Y4dlpLeGN1Q3dSUmpZLW8yRkVqaHlkd04xRWtMR0ItM3ExR0R2UjVvZzIwRGdrZzlYWGh5bEl3MlRIWklaa2V6QUZhU0hweGJvN21UMkU3cVRldlhpZ0xrb2tKdmJSZy1GVDhrelF5eXJPZUdJb0ZfVzhhSWtvaEt4VGZYblFIUUlSZmtteklEeHpodGx2M2dVay16LVpUYzJ1Z2c?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
    ]
   },
   {
