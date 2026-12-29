@@ -1,6 +1,17 @@
 {
- "maj": "2026-12-29T02:43:13.575Z",
+ "maj": "2026-12-29T13:14:35.623Z",
  "articles": [
+  {
+   "titre": "La FNPFruits veut cultiver l’avenir des arboriculteurs",
+   "source": "La Marne Agricole",
+   "date": "2026-12-29T11:10:36.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNa2FHcFVaWENISlFlT2RlZFQ2T1hiejVJbUhuclRSX3ZHVFdMTXVPazh0akZsbk9fTEJaRHk5MjUwSGdVcVUtM0xLejZfdVh5OTZkV1hYajR4OGtYVWhJUXdJRHJ0Z282TjB3Sk1zWUt3VkhXOUZJdnFBZzV1N3Q4QXZ5cF80bWtoTEZ3?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
   {
    "titre": "INFO OUEST-FRANCE. Une autorisation de travaux déposée près de Granville pour l’installation de l’enseigne de produits frais Fresh",
    "source": "Ouest-France",
@@ -32,6 +43,17 @@
    "img": "",
    "cats": [
     "gms"
+   ]
+  },
+  {
+   "titre": "Compiègne. Les frères Benhadj ouvrent Plaisirs Fruités, rue Solférino",
+   "source": "Oise Hebdo",
+   "date": "2026-12-28T11:27:20.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdWpuMlQyX2NWSHA5bDRGZ2plT3Y5NllvVjItWXcySERWWGFMQmhZSGloNGZwWEd4X3FIcG5MbHdCUENlYXN0YjJqdHZfZjlVcF9sNWN0RndnTzY1T0dEU3NiU2JsX3J0alFFUm1lUWN1d05vcVlnU2cwdGthc2NPREs4c09CdDZ1MmpZZ25mejVULTdieW5R?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
    ]
   },
   {
@@ -179,6 +201,17 @@
    ]
   },
   {
+   "titre": "Le coût de la vie en Australie",
+   "source": "pvtistes.net",
+   "date": "2026-12-26T08:00:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OcEhoM21zaENaSkl6MWkwaXhrSXBmbWZxOFFBWGZpRzFKSWlLc0V2UFE4blBERm9vUWRpYjlNTm95T24zSjBwSWpsdlB0UVphNjdWNW54bUMyUzh2WGdpQzdBcHRjbnhTM0NhSw?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
    "titre": "Titres-restaurant au supermarché : ce que prévoit la loi du 23 décembre",
    "source": "business-times.fr",
    "date": "2026-12-26T07:47:00.000Z",
@@ -202,7 +235,7 @@
   },
   {
    "titre": "Le loup d'Intermarché agace les éleveurs",
-   "source": "Franceinfo",
+   "source": "franceinfo",
    "date": "2026-12-25T19:00:01.000Z",
    "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjlLb2JYMHg4TC1ZVVlGSEN3MUk4V0Zxdzc0Q2Q2VWlOd0tfRFU1UW9kdGlrd0xVTFV2d1FaX1ZZMFFtUXdYblA4YmtyUkYwdkd1alRWWHhaYTNiYnZUSkZhSThNZ284U054TXFFY1RJSEdJUXI2TEk2TXo1NTlYZUVVd2piYTU4NmNlTzNrRFczTlh4MUsteVhBSlBxcG5uNFdKMzF1NEpBV0Y3SjJ0ZHBIZW42UQ?oc=5",
    "resume": "",
@@ -293,6 +326,17 @@
    "source": "Programme TV Ouest-France",
    "date": "2026-12-24T17:15:03.000Z",
    "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQa2FEblJnU0dEcHVuUEVCT3ZTSGlDd09jcmdwa1hCRTFROURodXc0WUx2SnFOUlc1WWRzZTJzMm5qVEptVVBtUFYzdy1odG9lcFhESmVTS2NpNUVOdkVmZjdwOVJScVBlR21pV0FjZzV4TUFzRWI0Nm9XTXBiSGpLV1Uzc2hQMnJTQTExQ0xTVXpGVjF0NlJjNXhnbGh4ck5yR09pV2tjUHpQX09lMUdMQmU4S1hJa1FlNnZseklEeFI5WlEwaVh5SWJPcElMQUJvXzVDek5Jd3JiczQzSlVfMkwyY1JBMDRVa2VVaFh2MlczZGY1Y2JjLXJzT0N2UWVNTkFQbWk3LXNvdDFodzNNTUhBTl9JQmJqOXRFX1gwbktkLUktdDYybVhuV0VfeXA2dENqYnRBbw?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
+   "titre": "Haïti: 340.000 personnes ont besoin d'une 'aide urgente' à Carrefour au coeur de la guerre contre les gangs, alerte l'ONU",
+   "source": "tv5monde",
+   "date": "2026-12-24T16:25:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOeTlwRGpsdTNMQmpEd2hTeUhwVWhJc0lTQUNmS1Z4ZmdFWWRZeDFWTVhBdDk5TUF3bXh5VW1tcVZ0N1I4SFlFdzk0cDEwd1pkblRRUkRlcjRBMGx3WXV0eEotT3ktd3FGb1dNempVWjZJM1ZvejVQZ1dCWnFQbDdXRUtkUTBJOWlWYVhMUjFkcDMtMWd5RkQ0QUJnLWxOM0JZZkZySTBJRTNQbWZkZko0Y0VmbTJ4MjhMMGdXTC15amVEdFUxME5rdVZOSGtHOE41VjVZRnF6QmJzb0FhSFhyRTBpUHJIWjB5LTVuTWpDaWkxY2RVclFoYm81cw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -433,10 +477,10 @@
    ]
   },
   {
-   "titre": "« Malgré une abondante récolte d'agrumes, une grande partie des fruits ne trouve pas preneur »",
+   "titre": "Emballages plastiques : Bruxelles lance une consultation sur les restrictions applicables aux fruits et légumes en 2030",
    "source": "FreshPlaza.fr",
    "date": "2026-12-24T11:44:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRm5Za0dvSm5fOEcyQVhXVmlOcXBYTm5kYWhZWEgxRXFGUGNnUDBQYUlzYjRsRTZJRWpGeVFXT1NiQ24xdDB1MU5sYWI4dHpVRTFVTG00TTlQcWMtbjk3dkdGT3hMSzFrZWpxbFg3VEc3SmZGLUZrd3VUNXpkWi1XTzItVVROaVNjb0NrbUhjMHJJWHZFUDdzOWY5QXVva3FDRHI5cWMtc3VzblplZzdhZ2dYcll3MC1NRjhGa0poakNvMG9aLVV1ZjE5Wmk?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNOTFBX1ZaQ3RwOEJ0VnUtX2syWndQakxHUjhTOVpveW9qSEE5WGVNaTVOTzJaM1pJRkswRTFxZ3dJMk9oSHh4aFQzOHQzSm9hUVp3YWpqM0kybmhJcjlIczNNWU5nYzVOc1pBdTJEakpRcXlTd19fM2lUNHF0eE5FaHpTdlRJdkF3U2FCUW15QXo4R1lxcjQ1WGpVc05rbW0yZDExTUFEdWRuU1ZkSnNYX2dka2ctQVMzTS12UkVJVVF6eEtTUVJhbHAzVzgtdzFXWVUyRWJzVjB3VVgxdGZBU3JZOEphMzY4NU9mbHBrZU92UQ?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -444,10 +488,10 @@
    ]
   },
   {
-   "titre": "Carrefour, Lidl, Leclerc, Intermarché… Voici les horaires d’ouverture des supermarchés dans le Gard ce 24 décembre",
+   "titre": "Carrefour, Lidl, Leclerc, Intermarché… Voici les horaires d’ouverture des supermarchés dans l’Hérault ce 24 décembre",
    "source": "Midi Libre",
-   "date": "2026-12-24T10:52:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQcjQ5YU5wQlpuYUxoS1JCR2NWamVpdVZjeEM2Nk15cUNLTks1SGdIQ0RvaS1NZlZaWkF3MTBaelc0R3h5dEFNRmVHdERONmVXZzFaalNNektIODlsZTFGeDdLckhkdlBuQ1lDaThMeUJyUFNpUElnX09PMTg2N0FkanlZUHktN3IxdFJTMUZCMXhHOWgxY1RzTUh2QzRNZzIyV09Fb1ItQkUyMDVfS0pPLWw0YUprdU90VjU3b0lGWEtVU1pobUlGTHJMVTZsZWN4UnJmREQ0S2dRdHkxTjh0amxoQy0tVlE3blhxMmNZcDNKR2d3SGFTQlhPQzJTUi0zSXJZNkRKWlBCWUJha0xIdHhLNDRlM01kZkpoSGVXWlE?oc=5",
+   "date": "2026-12-24T09:58:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxONjZJSFRscjBCbXFOTE1fZFYzRmpiREtTZ3B3aVFVTER1VTRGYjZKN0JfdGp6OFZRMXlrVFdPT3Jldi1KbllmUmtRalloa0l3RWpzZGZCU0gwdzhJZWxSLXY1d1FCNmFuemxfaTEyVHUyS3dyR05ZcTFadTZiajFQbjRRSHRjZjNha2RiUmo2cHNPSjVsWUNqdXhlaFliNmpYTG9Ka0pINU93MHBFNXpkV3UwOXFFcFFXM2xnOWNhdXJQUXhxYXJOTkFNSnpCVkMtRldNbkVRS0JrMF9ZQ2FMWE4xeHNVbHFBOUhkVy1NS3RQMGdhVmZCRHlBd3lpZHE3RlJKMS1wQ3g2Q05wNGZXQnlFaEJrRHpEQ3VVWFhPMDM2Zw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -459,28 +503,6 @@
    "source": "Olivier Dauvers",
    "date": "2026-12-24T09:34:30.000Z",
    "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR1JtamRuN2xXWnVNSHZDdjNNNHNEQmJrak5vUHVjYm5SbnNXeGJ6V0M3SFZYQWJXd3BhaHFFeFVXNnN6cldPWXlEeXE1VXdLZFkxbFduNkdhMTZpWWJOZWFJOFhtcWZuRnktanRLbGpzNl9odEVwQlcxb3p2d29sMnphdU9welhRNV81c3htZFBBcGdiMGVjUllZYWdLWEhXTm1aRTA3QnNfbl9oLXN5bVp4MGxOWkNnRE56WFg2N1JBMWxTWnJ4MktkSjZIMGpOTUE?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Intermarché : Danone, Magnum et Kronenbourg bientôt retirés des rayons ?",
-   "source": "Le Revenu",
-   "date": "2026-12-24T09:33:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVFhndXp1ek1LSTYybkVNX3NyX1JQVGNOUHNDSUM4QXc5OWx2TkJnSTRCSEdTVl9kVU1UWkxhZTVuTGJUbjRkXzl2R2tVdWJNOFlhRkIwMTJEbjFmQndZOU9uWkJveE1lb1hXdWJvYzZJeHpndWdhaGZ5ay12UnloYXpfMGlhc2ZGdzBfekcxUC1NaS1JMlZRcnVsajVjU24zSG8tVjZSbE9fVy1FeExCSFpLTTBiWWNiREw1RE83c1ptSjA2a2NWUFJSZHcySVNFNUVMTXUtLTdaZnY4SkRNcVg1Yw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Une peluche XXL du Loup d’Intermarché vendue plus de 3 500 € aux enchères pour aider la famille d’Elohan, décédé d’une leucémie à 13 ans",
-   "source": "Ouest-France",
-   "date": "2026-12-24T05:45:08.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQU51Qm0xNU92a3pkYWVoa1ZKQi1TMEZxdTZMVmNzT3ZUdHN6bUhiVHBLdlZLNWs1Q19vbmZfWWdRZzdpU2xvcFo0ZDhibjdFRVgxV3NCeHVXSTIyMjlDRlhsVGR1emVyRzBjSTJDN2ZxS0xycDg5Y014Sk9sNi1yS2xPa3l1Sk9uZFZ2QUZETkREbmhlMGhnSW9MTnI1Sk1KeDdHUWFyOEVDYkF0UTNxbjJhMl9OeS13aXoxcFhfVFZMNmRvV1pWUEZuaUhqbXB2Z21iN2J5Z1p0NXZTLWYxTnVHdk1sZGZTdXlDYnQyTFBnSXVkS3BEYzYyZlBtaS1sODdibkVwcUxFbkZfaVNaRU5HVWlMUUNNd3ZQS1ZTZUF1YUY1cTAxeF9BOGdPRU96V1Fpb3hKVQ?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -511,10 +533,10 @@
    ]
   },
   {
-   "titre": "Grand Frais ouvre à Saint-Priest et prévoit 40 créations d’emplois",
-   "source": "Lyon Entreprises [LE]",
-   "date": "2026-12-23T17:26:23.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVBNXzNJVHk5bDcyV21WcVVmU0hMVGVkSV9pOTAyRVpkckdiLXFBT1VPMkRTdEM4MURUUVRSOFpKekV0a09raXRNWnhKb1pnLU5NWkF6UU8yREJRck8wdEJUR0Jtb2puZC03SkpmM3FGYkJlc3M1RkZneXQ5OEY0N1VPbXZxazYyRGMyVkJRaEY4VElXcjNBcUZqbEkxVzZxTHd3cFc0M1pONDJZa1U5RGt4RnNCeGR0?oc=5",
+   "titre": "Lidl glisse des fautes dans ses affiches de Noël pour mieux parler de ses prix",
+   "source": "Dans Ta Pub",
+   "date": "2026-12-23T15:40:12.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ON3R6bWhQNENaY04xNkVSMmVNb21xcFhneEd4b3BZYTY1NTZwVVlIR3h2VnVnNWJab05CeGIzRzk2SWx3czdKNE9ONGZzd2FUb0NBc3ZYVXRCSDBpcmlOMlJTVC14Zk9kV3pESg?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -599,6 +621,17 @@
    ]
   },
   {
+   "titre": "Fruits et légumes : Global gap et la bio progressent depuis 2023, la HVE recule",
+   "source": "agra.fr",
+   "date": "2026-12-23T08:40:19.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQmJTcjNOM29BMS1TYmx0T0FKUThvc0lyVk5tOVlvRldqWjN5RTB2MDZMVjZkbndtSzU4bHVNbVkzcU5SSXRmSXJJNndWX0hseWlXR0tlQ2dsMDRGckdJWjdndFY3X3dmTVR5TTJjX3d1WF9kNUJKcks5MV9qX3R1RnNOZ2ZWYW9BSWFqR1ZFNy1Cc0pmRHdsbGZyZ0FnNkphdXlWNw?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
+  {
    "titre": "Intermarché déréférence plusieurs grandes multinationales",
    "source": "La France Agricole",
    "date": "2026-12-23T08:00:00.000Z",
@@ -618,6 +651,17 @@
    "img": "",
    "cats": [
     "fl"
+   ]
+  },
+  {
+   "titre": "Créée dans le Nord, l’enseigne Otera va ouvrir un nouveau magasin dans le Pas-de-Calais",
+   "source": "Actu.fr",
+   "date": "2026-12-23T05:00:03.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQalBiekhjcHdLeVF3WUM1QTdJdEdWcmNKaFRWXzlzYjlZSEp6SmxzZGthVnp3d0dQZ1EtajVrbDFpaFAwMEhuYk9pRHRkY3lvcF8ta1lYTGNoWFBkX2V0dy1QSUNTeDdRSW5QQW1iX1NyMk1IUWFyS3hqWjcyOHJYSGlLbVREMGNoc1VsWVI5Nm53OEhucE1nZlFrODhjV1Z6S1FPTDY5LVZkelVNSTdyT2lqSXk2cWVSSHp2dDJramZHR3kxenpuSTJ3N3czeDFpbjBuaWxrall1eVhu?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
    ]
   },
   {
@@ -643,55 +687,11 @@
    ]
   },
   {
-   "titre": "Fruits, fromages et produits du terroir… Un nouveau marché se prépare le mercredi matin à Narbonne",
-   "source": "Actu.fr",
-   "date": "2026-12-22T11:02:01.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSUFLZm12WDZzWG45QTNwRHYtc0NZNHRwUGNleTl6WnhLWTBsUEFZeTN5SS1zd0F2TjNTUm8wUmc0RG1feU96NzFQV1hCOWs4ZDdzY21kOEtOd0JHdXB1OHdpNUNFOWJ1a2xJTi1hUUNhVXo0dFBFbzN2cy1jNGlWcGUyMXk3X3B2anJZN2xXbWZCb0VIaUJGVi1JWjdhZGZaVk1yXzB3V1NULWdoMDFPc09uNUpFdXpwUlE3MDRLT1h2ZTlCenNCRGg1LXAwT2trU242OWZkczJ4Z0lMOC0xVEpBVGY0dw?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
-   ]
-  },
-  {
    "titre": "Banane : un petit prix qui coûte cher",
    "source": "Végétable",
    "date": "2026-12-22T10:51:34.000Z",
    "lien": "https://www.vegetable.fr/banane-un-petit-prix-qui-coute-cher/",
    "resume": "Le magazine végétable n°449 de décembre vous propose d’approfondir le marché français du kiwi. Les plantations de kiwi vert cherchent à compenser les pertes liées au dépérissement pour maintenir les volumes. En…",
-   "img": "",
-   "cats": [
-    "fl"
-   ]
-  },
-  {
-   "titre": "Près de Lyon. Ce magasin Gifi remplacé par un Grand Frais de 1 000 m², 40 emplois annoncés",
-   "source": "Actu.fr",
-   "date": "2026-12-22T10:00:35.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVTF3OWk4QzBRUGdPUzZiQVpkX2dFZ1BCaXlOQXZkSFI1SG1aSTB0OG5la1FUY0UyS25UV2tfSkQxdkkxd0NQVkppMy1ZNWUzcWN3dUFwY2hUZnZNYXE0Mmw4ZldtVENlMk5QVmVKd0loWHA3RjR0X2F2NU1pZHU4bGF4ZUVMRUxpeFlPQlNoZTkySl9odVNIYjhSSVJSMl9vZDBZWllIZzZzd3RTODhaUHNlUHdNQ2hBQ0hOY1NpVmR4SnNLRVpJVzdGS2NpWmRiN3lEbWRhVnBFdlVxVS0zZ1FyRWZfQmNUaDVrMGlB?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "Fruits et légumes : El Mansouri table sur la baisse progressive des prix",
-   "source": "L'Opinion",
-   "date": "2026-12-22T06:51:25.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPV183am1QS1FONWVrSTNOb3lDeEVrY0hFNmJtYWhBX3Z0dy1XNENQY2QzR0pNTkdfdkdzV0ZMLVVzLXlHSW13dzh6M1ExVDMyR1U0NS1XWmg4bWNUQ1VFLVhEQlQtZDl5WHlBYVFKZmxXQjhheHVqUEN4U2NpRVM0akhUN1RNS0N4eU42b3JQc3RNa2JlNlhnZWdfREZTcVFUZXl3dFYzaUduT0JIQ0c2a1dKRVpYd2NKbFRTX0ZXREJaVHQ2WmxyUWtraWhoemdQTTdwMDF6ODNhUEk3RlY0Mkt6MUVkcEQzbUVfT0tfbExGdldFVzJCbjJSZlNOYmc?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
-   ]
-  },
-  {
-   "titre": "Une halle de fruits et légumes a ouvert ses portes",
-   "source": "Midi Libre",
-   "date": "2026-12-22T04:05:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazExTHBZZ25QdldEcXp1ZUN3Y0Z5eFltbmdoOTV3UUNSZ19qRmNqb2k2NmZrZU55aG1vUzB0djk0ZkFZT0lPZFhMUkdsS19Hc3lKNlRmeFJCaXJJQUE1RmZhVzRkaGZzZDRIcXJrYlNRS0NiaHZCT3g5anpsM2t0bXA0ek9wS1Nfcm05Sm5lNmxXR2ZjNVVNTnlNVU9oNVVv?oc=5",
-   "resume": "",
    "img": "",
    "cats": [
     "fl"
@@ -728,18 +728,6 @@
    "img": "",
    "cats": [
     "fl"
-   ]
-  },
-  {
-   "titre": "Dossier agrumes : une saison en Méditerranée",
-   "source": "Végétable",
-   "date": "2026-12-15T09:19:36.000Z",
-   "lien": "https://www.vegetable.fr/dossier-agrumes-une-saison-en-mediterranee/",
-   "resume": "Le magazine végétable n°449 de décembre propose un dossier sur les agrumes, avec un tour d’horizon des origines méditerranéennes et les conseils pour bien réussir son implantation en rayon. Le bassin méditerranéen…",
-   "img": "",
-   "cats": [
-    "fl",
-    "gms"
    ]
   }
  ]
