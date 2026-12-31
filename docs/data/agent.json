@@ -1,8 +1,16 @@
 {
- "maj": "2026-12-30T12:30:07.108Z",
+ "maj": "2026-12-31T12:52:02.285Z",
  "mois": "décembre",
  "mode": "regles",
  "essentiel": [
+  {
+   "titre": "Intermarché et Netto : des chips croustillantes au sel de mer sont contaminées par des glycoalcaloïdes",
+   "source": "60 Millions de Consommateurs",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOUkhmaVh1OWFGeVdWTEdSVEp3cmh6MEpHcHlqS0tlWkxMMmVBclJiUTVOamk2RDc2MTVobzljTmhCclNHV3JCcDBmWmVnM0R6REgtcTFuSDhNZVR2MkkwT240TUxaRW55dGNnaS1JTldrdl9oQXJ5cmZXQ2xsN2Y0VnBZX096WjJNZVlkNlM4TnZ2Q1djbGM5cl85MjRvcWFOZmVBblAyeURNZWNSdlR3d3ZRU2hRMDRCdjM0V3l1Z3NEejJkZWxZZkJGNHQ5RFIwTXdTZTNQUGU5d2dReFhjemdFVXR5bWpvZzZTTWtscU1VaFpONndjWFVYUTJ6Q2xfYlVxdw?oc=5",
+   "date": "2026-12-30T12:00:00.000Z",
+   "theme": "Rappel produit",
+   "pourquoi": "Rappel ou alerte sanitaire : vérifiez si vos magasins ont reçu les lots concernés et retirez-les du rayon."
+  },
   {
    "titre": "Un lot de saumon fumé vendu par Intermarché fait l’objet d’un rappel en raison d’un risque de listériose",
    "source": "Le Monde.fr",
@@ -20,26 +28,18 @@
    "pourquoi": "Rappel ou alerte sanitaire : vérifiez si vos magasins ont reçu les lots concernés et retirez-les du rayon."
   },
   {
-   "titre": "En 2026, les canicules ont pénalisé les rendements des légumes",
-   "source": "La France Agricole",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXg5OFpfT0s5XzRIa29UTUNfQXQ4eTJDUkZvaFpsdzZIcEtTQkRTLXJqQzN6ck56aTg2TGUzZlVBbXh0R1ljWW83cVFnaGdyWmZHczBvS21INEpkOHRWSHBNUVh1TkU2TkY3eTkxTU4zYzJlelVMVnpxcl9nZS1jWnU1LW9pbzNBVFpmd2phcTBaQkpDeUE1UFBqS0Nubm1vZ3ZtNEU1SkJIY1ZNTUt0bkFjSzZmWEdGY004dlpCd9IBxAFBVV95cUxNQU1HRmRoQU5DakEwUHFKMm5rNW92Sm5XMVN4S3RMNm5hejdVM3I3Wmh5WEpYM2pteExFQlY1LUk0cEhtSnNWVWU4RlhiX2N2T1pWdDdCTHBnbW1ISkd0Rlh5MmRXZ2FrcFZlSFhFd21ULVJIWTN0V2FkdVRUd0hwcDJCX0FSbkFVMGdmdThZZ21zcUNSSmJBNWlCZ0V4VXo0cm1sbXlDanpNWGJOcnlJNXVyWTdoN2lpOGQ2VmRTNE1iSlBq?oc=5",
-   "date": "2026-12-29T13:03:00.000Z",
-   "theme": "Météo et récoltes",
-   "pourquoi": "Météo ou récolte : les volumes et la qualité disponibles peuvent changer dans les semaines qui viennent."
-  },
-  {
-   "titre": "Tomates: baisse de production et tension sur les prix en perspective",
+   "titre": "Casablanca: contraste sur les fruits et légumes, la viande rouge poursuit sa baisse",
    "source": "H24info",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1qTlptUzFlRThrUVFydnVJaGJPdTQxX2pZMkNrbHg2ZjhwRm95LU8xNnVWME54YUJEbmtwaTBwc0hwYnA1QUw5SXJ3ZDVCc3NNNEFCQnNVSTRGb19Cc1YwV05BLXFUV1h1WnNxMk9IXy1XVUxnWnVB?oc=5",
-   "date": "2026-12-25T11:15:38.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVGpRU29uSDRnNmZBaHRkSGhyY2FFc0o4TFdoa1FUeEdSdC01NUpEUno0andnU25ZUWI1Q2hGTlItZ1p6aC1Wdld1TGE3RG10cnpzNWtNYnJHZXd4VkFOdFR0SlJfcWJLMGM0M2p4YkN6Y3N0N3ZYNENqTmJBNWZEaA?oc=5",
+   "date": "2026-12-30T14:15:51.000Z",
    "theme": "Prix et cours",
    "pourquoi": "Mouvement de prix : à surveiller pour vos prix d'achat, votre marge et vos prix en rayon."
   },
   {
-   "titre": "L'innovation en matière d'emballage au service de la gestion post-récolte",
-   "source": "FreshPlaza",
-   "lien": "https://www.freshplaza.fr/article/9904829/l-innovation-en-matiere-d-emballage-au-service-de-la-gestion-post-recolte/",
-   "date": "2026-12-24T11:44:00.000Z",
+   "titre": "En 2026, les canicules ont pénalisé les rendements des légumes",
+   "source": "La France Agricole",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUXg5OFpfT0s5XzRIa29UTUNfQXQ4eTJDUkZvaFpsdzZIcEtTQkRTLXJqQzN6ck56aTg2TGUzZlVBbXh0R1ljWW83cVFnaGdyWmZHczBvS21INEpkOHRWSHBNUVh1TkU2TkY3eTkxTU4zYzJlelVMVnpxcl9nZS1jWnU1LW9pbzNBVFpmd2phcTBaQkpDeUE1UFBqS0Nubm1vZ3ZtNEU1SkJIY1ZNTUt0bkFjSzZmWEdGY004dlpCd9IBxAFBVV95cUxNQU1HRmRoQU5DakEwUHFKMm5rNW92Sm5XMVN4S3RMNm5hejdVM3I3Wmh5WEpYM2pteExFQlY1LUk0cEhtSnNWVWU4RlhiX2N2T1pWdDdCTHBnbW1ISkd0Rlh5MmRXZ2FrcFZlSFhFd21ULVJIWTN0V2FkdVRUd0hwcDJCX0FSbkFVMGdmdThZZ21zcUNSSmJBNWlCZ0V4VXo0cm1sbXlDanpNWGJOcnlJNXVyWTdoN2lpOGQ2VmRTNE1iSlBq?oc=5",
+   "date": "2026-12-29T13:03:00.000Z",
    "theme": "Météo et récoltes",
    "pourquoi": "Météo ou récolte : les volumes et la qualité disponibles peuvent changer dans les semaines qui viennent."
   }
@@ -50,28 +50,28 @@
    "source": "Commission européenne"
   },
   {
-   "texte": "Vérifier en magasin les produits concernés par le rappel : « Un lot de saumon fumé vendu par Intermarché fait l’objet d’un rappel en raison d’un risque de listériose ».",
-   "source": "Le Monde.fr"
+   "texte": "Vérifier en magasin les produits concernés par le rappel : « Intermarché et Netto : des chips croustillantes au sel de mer sont contaminées par des glycoalcaloïdes ».",
+   "source": "60 Millions de Consommateurs"
   },
   {
-   "texte": "Profiter de l'intérêt pour « pastèque » (7 messages sur les réseaux cette semaine contre 2) : mise en avant ou idée recette en rayon.",
+   "texte": "Profiter de l'intérêt pour « poireau » (5 messages sur les réseaux cette semaine contre 1) : mise en avant ou idée recette en rayon.",
    "source": "Bluesky et Mastodon"
   }
  ],
  "tendances": [
   {
-   "sujet": "pastèque",
-   "signal": "7 messages cette semaine sur les réseaux (2 la semaine d'avant)",
-   "idee": "Rendre « pastèque » plus visible en rayon (bout de gondole, idée recette).",
+   "sujet": "poireau",
+   "signal": "5 messages cette semaine sur les réseaux (1 la semaine d'avant)",
+   "idee": "Mettre « poireau » en tête de rayon avec une idée recette : produit en pleine saison.",
    "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=past%C3%A8que"
+   "lien": "https://bsky.app/search?q=poireau"
   },
   {
-   "sujet": "champignon",
-   "signal": "7 messages cette semaine sur les réseaux (3 la semaine d'avant)",
-   "idee": "Rendre « champignon » plus visible en rayon (bout de gondole, idée recette).",
+   "sujet": "ananas",
+   "signal": "9 messages cette semaine sur les réseaux (5 la semaine d'avant)",
+   "idee": "Rendre « ananas » plus visible en rayon (bout de gondole, idée recette).",
    "source": "Bluesky et Mastodon",
-   "lien": "https://bsky.app/search?q=champignon"
+   "lien": "https://bsky.app/search?q=ananas"
   }
  ],
  "reseaux": [
@@ -79,10 +79,10 @@
    "terme": "soupe",
    "type": "recette",
    "saison": false,
-   "semaine": 95,
-   "avant": 92,
-   "bluesky": 92,
-   "mastodon": 3,
+   "semaine": 91,
+   "avant": 96,
+   "bluesky": 89,
+   "mastodon": 2,
    "youtube": 0,
    "exemples": [
     {
@@ -91,8 +91,8 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "Malheureusement, c’était un problème de carburant (chèques déjeuners) donc rien à faire… plusieurs fois de suite. Il a fallu à chaque fois appeler le pompiste (",
-     "lien": "https://bsky.app/profile/virginie.bsky.social/post/3n5v57hrpzs25",
+     "texte": "Encore un gros repas ce midi. J'ai préparé de la soupe de mâche, des pommes de terre au four. Mon père a préparé un civet de chevreuil et en dessert j'ai fait d",
+     "lien": "https://bsky.app/profile/gilbertine.eurosky.social/post/3n5xpitfovs2a",
      "reseau": "Bluesky"
     }
    ]
@@ -101,20 +101,20 @@
    "terme": "salade",
    "type": "légume",
    "saison": false,
-   "semaine": 60,
-   "avant": 61,
-   "bluesky": 59,
-   "mastodon": 1,
+   "semaine": 61,
+   "avant": 65,
+   "bluesky": 61,
+   "mastodon": 0,
    "youtube": 0,
    "exemples": [
     {
-     "texte": "Vol-au-vent des pays de France Vous voulez une recette pour mettre d’accord votre cousin qui ne jure que par les recettes traditionnelles « bien de chez nous » ",
-     "lien": "https://lagaziniere850fcs.wordpress.com/2026/12/23/vol-au-vent-des-pays-de-france/",
-     "reseau": "Mastodon"
+     "texte": "#RappelProduit salade marco polo 300g - intermarche Risques : inertes (verre, métal, plastique, papier, textile…) Motif : ces produits sont susceptibles de cont",
+     "lien": "https://bsky.app/profile/rappelconso.rivals.space.ap.brid.gy/post/3n5vqbbtg57w2",
+     "reseau": "Bluesky"
     },
     {
-     "texte": "#RappelProduit salade de harengs - saint nicolas gourmet Risques : listeria monocytogenes (agent responsable de la listériose) Motif : listeria rappel.conso.gou",
-     "lien": "https://bsky.app/profile/rappelconso.rivals.space.ap.brid.gy/post/3n5uum4eeou62",
+     "texte": "#RappelProduit salade alaska vendue au rayon traiteur charcuterie - sans marque Risques : inertes (verre, métal, plastique, papier, textile…) Motif : ces produi",
+     "lien": "https://bsky.app/profile/rappelconso.rivals.space.ap.brid.gy/post/3n5vpgh2wxhu2",
      "reseau": "Bluesky"
     }
    ]
@@ -123,11 +123,11 @@
    "terme": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 44,
-   "avant": 51,
+   "semaine": 42,
+   "avant": 50,
    "bluesky": 37,
    "mastodon": 1,
-   "youtube": 6,
+   "youtube": 4,
    "exemples": [
     {
      "texte": "Houmous, tajine poulet, coings et légumes et tarte aux pommes alsacienne. # Marmitoot # Tajine # Cuisine # Maghreb # Miam",
@@ -135,12 +135,7 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "Oh, si, pour avoir la recette du gâteau patate réunionais, y'a un gros risque de devoir essorer tes patates, et aussi, ça dépend de la variété mais c'est claire",
-     "lien": "https://bsky.app/profile/faerilyth.bsky.social/post/3n5v47m7rr22z",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Si vous avez 3 pommes de terre à la maison #recette #pourtoi #recettefacile #youtubeshorts (ChefClick , 436 130 vues)",
+     "texte": "Si vous avez 3 pommes de terre à la maison #recette #pourtoi #recettefacile #youtubeshorts (ChefClick , 525 050 vues)",
      "lien": "https://www.youtube.com/watch?v=t6QMbs660Uw",
      "reseau": "YouTube"
     }
@@ -150,11 +145,11 @@
    "terme": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 28,
-   "avant": 29,
+   "semaine": 29,
+   "avant": 32,
    "bluesky": 23,
    "mastodon": 0,
-   "youtube": 5,
+   "youtube": 6,
    "exemples": [
     {
      "texte": "#ad 🗞️ DANS L'ACTU 👟 Nude Project et Sebago subliment la Ranger avec la cerise sur le gâteau Une actu sneakers à suivre de près 👀 Ça vous tente ? 👀 #Sneaker",
@@ -167,8 +162,8 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Tiramisu aux cerises 🍒 #shorts (diyandiyhome, 1 254 vues)",
-     "lien": "https://www.youtube.com/watch?v=4il51doeIdM",
+     "texte": "On teste le matcha cerise #drink #matcha #fete (emilieeteva.,, 2 324 vues)",
+     "lien": "https://www.youtube.com/watch?v=NQEvX48JgTI",
      "reseau": "YouTube"
     }
    ]
@@ -178,19 +173,19 @@
    "type": "recette",
    "saison": false,
    "semaine": 21,
-   "avant": 23,
+   "avant": 26,
    "bluesky": 21,
    "mastodon": 0,
    "youtube": 0,
    "exemples": [
     {
-     "texte": "Le 30/12/2026 à Marseille, Les Petites Cantines proposent un atelier de cuisine participative suivi d’un repas partagé autour d’une raclette. Un moment convivia",
-     "lien": "https://bsky.app/profile/tsoukou.bsky.social/post/3n5ppwiojec2d",
+     "texte": "De la raclette. À 25, ça fait pas des heures en cuisine.",
+     "lien": "https://bsky.app/profile/eclecticettoc.bsky.social/post/3n5w2zntac22l",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Et toujours, les légumes, c’est la période qui veut ça☝🏻 Toujours important. N’oubliez pas le fromage à raclette afin de bien assimiler les nutriments. #Coachi",
-     "lien": "https://bsky.app/profile/daori.eurosky.social/post/3n5o567vhrk25",
+     "texte": "Le 30/12/2026 à Marseille, Les Petites Cantines proposent un atelier de cuisine participative suivi d’un repas partagé autour d’une raclette. Un moment convivia",
+     "lien": "https://bsky.app/profile/tsoukou.bsky.social/post/3n5ppwiojec2d",
      "reseau": "Bluesky"
     }
    ]
@@ -199,52 +194,25 @@
    "terme": "tomate",
    "type": "légume",
    "saison": false,
-   "semaine": 20,
-   "avant": 22,
-   "bluesky": 13,
+   "semaine": 18,
+   "avant": 21,
+   "bluesky": 12,
    "mastodon": 0,
-   "youtube": 7,
+   "youtube": 6,
    "exemples": [
     {
-     "texte": "Pizza maison 🍕 au thon 🐟, tomate 🍅 et moutarde à l'ancienne 🍯... 📸🇫🇷 Homemade tuna 🐟, tomato 🍅, and whole-grain mustard 🍯 pizza 🍕... 📸🇫🇷 #GayFood ",
-     "lien": "https://bsky.app/profile/princesskonass.bsky.social/post/3n5tbjv23as2k",
+     "texte": "mon baquet de soupe du jour: tomate en sachet rhabillée de basilic sec, oignon sec, poivre moulu, et crème fraîche ♥",
+     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n5xoysub7cyl",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Soupe crémeuse aux crevettes : un velouté rosé au fumet de poisson, à la crème et à la tomate, avec des crevettes poêlées. Prête en 35 minutes pour 4.",
-     "lien": "https://bsky.app/profile/recettesquotidien.bsky.social/post/3n5pp7zviyv2v",
+     "texte": "Et si tu termines la cuisson en déglaçant avec du vinaigre ou bien de la sauce tomate, tout ce qui a attaché un peu à la cuisson se détachera pour faire une sup",
+     "lien": "https://bsky.app/profile/mailalala.bsky.social/post/3n5xavpwnwc2i",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Con dos tomates y dos huevos… ya tienes la cena (La Cocina del Abuelo Ramón, 791 541 vues)",
+     "texte": "Con dos tomates y dos huevos… ya tienes la cena (La Cocina del Abuelo Ramón, 866 384 vues)",
      "lien": "https://www.youtube.com/watch?v=H43KUZOKll4",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
-   "terme": "framboise",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 14,
-   "avant": 10,
-   "bluesky": 6,
-   "mastodon": 1,
-   "youtube": 7,
-   "exemples": [
-    {
-     "texte": "Découvrez notre article : \"Sans gluten, sans lait, sans œufs : à Noël, du gâteau pour tous !\" - Layer cake de fêtes chocolat clémentines, par Allergique Gourman",
-     "lien": "https://mastodon.social/@chefsimon/117836899763300383",
-     "reseau": "Mastodon"
-    },
-    {
-     "texte": "Dômes chocolat cœur framboise : un dessert irrésistible pour le Nouvel An. www.mesbonnesrecettes.com/recette/dome...",
-     "lien": "https://bsky.app/profile/cuisine-isidore.bsky.social/post/3n5v3cr4ors2q",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Le trifle à la framboise qui a fait 830 000 vues (MAISON LAMOTTE, 35 937 vues)",
-     "lien": "https://www.youtube.com/watch?v=mXqW0hz7af4",
      "reseau": "YouTube"
     }
    ]
@@ -253,52 +221,25 @@
    "terme": "poire",
    "type": "fruit",
    "saison": true,
-   "semaine": 14,
-   "avant": 19,
-   "bluesky": 7,
+   "semaine": 18,
+   "avant": 18,
+   "bluesky": 10,
    "mastodon": 0,
-   "youtube": 7,
+   "youtube": 8,
    "exemples": [
     {
-     "texte": "Wowowo... Galette = frangipane, le reste se sont des tartes poire/chocolat ou autres trucs de Zazous !!",
-     "lien": "https://bsky.app/profile/docpaf.bsky.social/post/3n5smvwv32s23",
+     "texte": "Location de laboratoire de cuisine professionnelle autour de Paris : Hub Kitchen, plus de 50 laboratoires au mois. Au travail, seuls vin, bière, cidre et poiré ",
+     "lien": "https://bsky.app/profile/hubkitchen.bsky.social/post/3n5vqya5mns2n",
      "reseau": "Bluesky"
     },
     {
-     "texte": "un presqu’houmous marron potimarron quatre épices, des panacotta cancoillotte potiron et en dessert un tiramisu marron poire chocolat.",
-     "lien": "https://bsky.app/profile/timini.bsky.social/post/3n5isgye27c2z",
+     "texte": "🔴 Qui a goûté le coca poire canelle de #mcdonald ? ✅ a7productions.blogspot.com/p/7-radio-10… ♥️ - C'est trop bon 🤮 - C'est mauvais #World #Travel #France #Ph",
+     "lien": "https://bsky.app/profile/a7production.mastodon.social.ap.brid.gy/post/3n5vndvjioab2",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Burrata aux châtaignes pomme et poire #recette #food #fromage (Zeus Sam, 37 874 vues)",
+     "texte": "Burrata aux châtaignes pomme et poire #recette #food #fromage (Zeus Sam, 38 310 vues)",
      "lien": "https://www.youtube.com/watch?v=Ytdrg_Yh-Vo",
-     "reseau": "YouTube"
-    }
-   ]
-  },
-  {
-   "terme": "raisin",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 13,
-   "avant": 9,
-   "bluesky": 6,
-   "mastodon": 0,
-   "youtube": 7,
-   "exemples": [
-    {
-     "texte": "L’avantage des treize desserts, c’est que c’est quand même difficile de rater le raisin et les fruits secs",
-     "lien": "https://bsky.app/profile/toperisteri.bsky.social/post/3n5iacr6quc2o",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Ton chien peut manger du chocolat ? Et du raisin ? #chien #humourchien #viedechien #calishop #quiz",
-     "lien": "https://bsky.app/profile/calishopfr.bsky.social/post/3n5fyqyegai2j",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Health Benefits of Kishmish | Raisins #recipe​ #shorts​ #raisins​ #kishmish #viral #trending #shorts (Julie Indian kitchen, 149 109 vues)",
-     "lien": "https://www.youtube.com/watch?v=hVQ1F-ZpLGw",
      "reseau": "YouTube"
     }
    ]
@@ -307,70 +248,134 @@
    "terme": "clémentine",
    "type": "fruit",
    "saison": true,
-   "semaine": 13,
-   "avant": 10,
+   "semaine": 14,
+   "avant": 11,
    "bluesky": 3,
    "mastodon": 2,
-   "youtube": 8,
+   "youtube": 9,
    "exemples": [
     {
-     "texte": "Et bien, ici, la belle mère a considéré qu'il était excessif de manger du fromage après avoir mangé des huîtres. On aurait sans doute dû faire comme elle : un y",
-     "lien": "https://bsky.app/profile/j-maurice1.bsky.social/post/3n5jkvgpfls2e",
+     "texte": "Découvrez notre article : \"Gibier au réveillon : trop tard pour la marinade ?\" - Filet de biche sauce poivrade, par Chef Simon - Pavé de cerf sauce foie gras, p",
+     "lien": "https://mastodon.social/@chefsimon/117876541395106342",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Découvrez notre article : \"Gibier au réveillon : trop tard pour la marinade ?\" - Filet de biche sauce poivrade, par Chef Simon - Pavé de cerf sauce foie gras, p",
+     "lien": "https://bsky.app/profile/chefsimon.bsky.social/post/3n5vqhkg2sgnm",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Tiramisu aux clémentines : le dessert de fêtes facile, frais et léger ! (Hervé Cuisine, 114 280 vues)",
+     "texte": "Tiramisu aux clémentines : le dessert de fêtes facile, frais et léger ! (Hervé Cuisine, 115 840 vues)",
      "lien": "https://www.youtube.com/watch?v=av_bZ8dinzA",
      "reseau": "YouTube"
     }
    ]
   },
   {
-   "terme": "butternut",
+   "terme": "carotte",
    "type": "légume",
    "saison": false,
-   "semaine": 12,
-   "avant": 20,
-   "bluesky": 6,
+   "semaine": 13,
+   "avant": 13,
+   "bluesky": 9,
    "mastodon": 0,
-   "youtube": 6,
+   "youtube": 4,
    "exemples": [
     {
-     "texte": "C'est la vrai recette. (J'ai remplacé la pancetta par des lardons et du butternut, et prié pour un gouv avec une colonne vertébrale. )",
-     "lien": "https://bsky.app/profile/pierre2ba.eurosky.social/post/3n5jbt5grok2w",
+     "texte": "via @defendanimals.com Même si les lapins 🐰 ne mangent pas de carottes, ils sont herbivores, donc #vegan 🌱",
+     "lien": "https://bsky.app/profile/hypathia.bsky.social/post/3n5vqoosfe226",
      "reseau": "Bluesky"
     },
     {
-     "texte": "On dirait que c’est la mode au veau/boeuf/butternut Wellington. Le mien avant d’aller au four. C’est un filet de veau, foie gras, duxel de champignon à l’armagn",
-     "lien": "https://bsky.app/profile/ogechter.bsky.social/post/3n5jbrwnvoc2s",
+     "texte": "👉 Couper une carotte dans la cuisine des Bad Boys avec toute l’intensité d'un agent top secret.",
+     "lien": "https://bsky.app/profile/humouretcitations.bsky.social/post/3n5tdudztps2t",
      "reseau": "Bluesky"
     },
     {
-     "texte": "baby bunny is the size of a butternut squash! (Lili & Sean, 24 701 vues)",
-     "lien": "https://www.youtube.com/watch?v=Y2XOEyNsO6s",
+     "texte": "Gâteau aux carottes entières 🥕 sans blé, sans beurre #shorts (Maria Carmen Chef, 36 553 vues)",
+     "lien": "https://www.youtube.com/watch?v=v1kBZQvNBVM",
      "reseau": "YouTube"
     }
    ]
   },
   {
-   "terme": "crumble",
-   "type": "recette",
+   "terme": "framboise",
+   "type": "fruit",
    "saison": false,
    "semaine": 12,
-   "avant": 9,
-   "bluesky": 10,
-   "mastodon": 2,
-   "youtube": 0,
+   "avant": 11,
+   "bluesky": 7,
+   "mastodon": 0,
+   "youtube": 5,
    "exemples": [
     {
-     "texte": "Découvrez notre article : \"Menu : nos recettes pour la semaine du 28 décembre 2026 au 1er janvier 2027\" - Crumble de poireaux, chèvre et noix, par Les filles, à",
-     "lien": "https://mastodon.social/@chefsimon/117853986362673064",
+     "texte": "Clover Club — ingrédients : Gin London dry, sirop de framboise, jus de citron jaune frais, blanc d'œuf. L'abus d'alcool est dangereux pour la santé. À consommer",
+     "lien": "https://bsky.app/profile/youcocktail.com/post/3n5vpgebvqa2a",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Dômes chocolat cœur framboise : un dessert irrésistible pour le Nouvel An. www.mesbonnesrecettes.com/recette/dome...",
+     "lien": "https://bsky.app/profile/cuisine-isidore.bsky.social/post/3n5v3cr4ors2q",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Le trifle à la framboise qui a fait 830 000 vues (MAISON LAMOTTE, 37 242 vues)",
+     "lien": "https://www.youtube.com/watch?v=mXqW0hz7af4",
+     "reseau": "YouTube"
+    }
+   ]
+  },
+  {
+   "terme": "myrtille",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 11,
+   "avant": 9,
+   "bluesky": 1,
+   "mastodon": 1,
+   "youtube": 9,
+   "exemples": [
+    {
+     "texte": "Pas de shaker pour le Nouvel An ? Nous avons choisi quatre verres faciles à faire : un spritz, un mojito à la clémentine, du crémant aux myrtilles et, pour ceux",
+     "lien": "https://mastodon.social/@chefsimon/117864785754275007",
      "reseau": "Mastodon"
     },
     {
-     "texte": "Quand le 27 tu prépares un crumble de légumes pour la maisonnée… « on est combien ce midi ? 13 mais c’est pas beaucoup il va y en avoir trois fois trop » #Atabl",
-     "lien": "https://bsky.app/profile/justbysabi.bsky.social/post/3n5nn344tvc25",
+     "texte": "Notre grille de test sur le Checkmeuhmeuh (D’Lice, 50/50) : cassis, myrtille et fraîcheur. Moyenne 4,81/5, dont 5/5 pour le goût. Les fruits noirs frais, vous l",
+     "lien": "https://bsky.app/profile/levapelier.bsky.social/post/3n5xd4aszki2e",
      "reseau": "Bluesky"
+    },
+    {
+     "texte": "Recette de brochette de myrtilles au chocolat 🍫 #chocolat #myrtille #recetterapide #goutermaison (En_cuisine_avec_Julie 👩‍🍳, 1 406 vues)",
+     "lien": "https://www.youtube.com/watch?v=fr2lA7sdAlY",
+     "reseau": "YouTube"
+    }
+   ]
+  },
+  {
+   "terme": "raisin",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 10,
+   "avant": 12,
+   "bluesky": 4,
+   "mastodon": 0,
+   "youtube": 6,
+   "exemples": [
+    {
+     "texte": "L’avantage des treize desserts, c’est que c’est quand même difficile de rater le raisin et les fruits secs",
+     "lien": "https://bsky.app/profile/toperisteri.bsky.social/post/3n5iacr6quc2o",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Maintenez vous en forme Dans cette formule, l’Aloe vera est associé à de la purée de pêche et du jus concentré de raisin blanc pour une saveur douce et onctueus",
+     "lien": "https://bsky.app/profile/syrenx35.bsky.social/post/3n5q444c5cc2h",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Health Benefits of Kishmish | Raisins #recipe​ #shorts​ #raisins​ #kishmish #viral #trending #shorts (Julie Indian kitchen, 196 369 vues)",
+     "lien": "https://www.youtube.com/watch?v=hVQ1F-ZpLGw",
+     "reseau": "YouTube"
     }
    ]
   }
@@ -384,29 +389,29 @@
     "lien": "https://www.youtube.com/watch?v=RpIbSJy14C8"
    },
    {
+    "titre": "imagine tu connais pas le spawn préféré de ton pote 😂 #humour #college #lycee #jeuxvideo",
+    "chaine": "Ddmoon",
+    "lien": "https://www.youtube.com/watch?v=scea1_ErkKw"
+   },
+   {
     "titre": "Frozen Sour Grapes Recipe at Home!",
     "chaine": "Crave Recipes",
     "lien": "https://www.youtube.com/watch?v=0H_W3ROd7Yo"
    },
    {
-    "titre": "How we cook our seafood gumbo ! #cooking #delicious #recipe",
-    "chaine": "945-Outdoors",
-    "lien": "https://www.youtube.com/watch?v=Ca9JA8i3Ar8"
+    "titre": "Un fruit qui se cuit!🔥",
+    "chaine": "Salut_c'est_Jacques",
+    "lien": "https://www.youtube.com/watch?v=8RnWzto_UAg"
    },
    {
-    "titre": "Chinese Prawn Stir Fry Recipe | Easy Chinese Garlic Prawns with Vegetables | Quick & Delicious!",
-    "chaine": "Yummy Kitchen",
-    "lien": "https://www.youtube.com/watch?v=XE267iDo-p8"
-   },
-   {
-    "titre": "كسكسو بالفواكه معسلة #المغرب #كسكس_مغربي #الجمعة",
-    "chaine": "موحا الشاف المغربي",
-    "lien": "https://www.youtube.com/watch?v=iiPwxmyTA8Q"
-   },
-   {
-    "titre": "Hwachae Recipe at Home!",
+    "titre": "Fruit Roll-Up Grapes Recipe at Home!",
     "chaine": "Crave Recipes",
-    "lien": "https://www.youtube.com/watch?v=dwvqyBTi3uk"
+    "lien": "https://www.youtube.com/watch?v=vuO0azaY-1w"
+   },
+   {
+    "titre": "Watermelon Ice Recipe at Home!",
+    "chaine": "Crave Recipes",
+    "lien": "https://www.youtube.com/watch?v=O7tPyxbU5tc"
    }
   ],
   "pinterest": []
@@ -416,10 +421,10 @@
    {
     "titre": "Coulis de tomate : l’astuce pour congeler la juste quantité",
     "chaine": "Creativo France",
-    "vues": 95409,
+    "vues": 96561,
     "lien": "https://www.youtube.com/watch?v=tznWtyUILIc",
     "image": "https://i.ytimg.com/vi/tznWtyUILIc/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -427,28 +432,39 @@
    {
     "titre": "La tarte aux courgettes qui a fait 850 000 vues",
     "chaine": "MAISON LAMOTTE",
-    "vues": 18157,
+    "vues": 18736,
     "lien": "https://www.youtube.com/watch?v=yooGXCjKWqQ",
     "image": "https://i.ytimg.com/vi/yooGXCjKWqQ/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
+    "avec": []
+   },
+   {
+    "titre": "🥒 Quiche courgettes et thon 🐟",
+    "chaine": "Cuisine Zohra",
+    "vues": 2032,
+    "lien": "https://www.youtube.com/watch?v=WE_HzYBEWcs",
+    "image": "https://i.ytimg.com/vi/WE_HzYBEWcs/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Pizza de courgette 📖 mes livres de recettes en bio  #short #shorts #ginie",
     "chaine": "ginie",
-    "vues": 1703,
+    "vues": 1868,
     "lien": "https://www.youtube.com/watch?v=n3e_GngczjI",
     "image": "https://i.ytimg.com/vi/n3e_GngczjI/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
-   },
+   }
+  ],
+  "Aubergine": [
    {
-    "titre": "Une recette simple, gourmande et pleine de saveurs ! ✨ #recette #follow #food #legumes #courgette",
-    "chaine": "Tisiaa 🌹",
-    "vues": 1471,
-    "lien": "https://www.youtube.com/watch?v=zZlNeq8gPlo",
-    "image": "https://i.ytimg.com/vi/zZlNeq8gPlo/mqdefault.jpg",
-    "le": "2026-12-30",
+    "titre": "Je ne fais plus frire les aubergines ! Peu de gens connaissent cette astuce! Recette d’aubergine",
+    "chaine": "Recette rapide sucrée ",
+    "vues": 19379,
+    "lien": "https://www.youtube.com/watch?v=iHxWrnaNq2g",
+    "image": "https://i.ytimg.com/vi/iHxWrnaNq2g/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -456,28 +472,19 @@
    {
     "titre": "Poivrons farcis au sofrito, prêts à congeler",
     "chaine": "MAISON LAMOTTE",
-    "vues": 8316,
+    "vues": 8537,
     "lien": "https://www.youtube.com/watch?v=LI2_FN48jsU",
     "image": "https://i.ytimg.com/vi/LI2_FN48jsU/mqdefault.jpg",
-    "le": "2026-12-30",
-    "avec": []
-   },
-   {
-    "titre": "poivrons farcis avec soupe de lentilles c'est délicieuse",
-    "chaine": "Mamik Hadouken",
-    "vues": 3129,
-    "lien": "https://www.youtube.com/watch?v=DeEpbsqKvx4",
-    "image": "https://i.ytimg.com/vi/DeEpbsqKvx4/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Fajitas : l'astuce pour couper les poivrons côté chair, puis bien relever la poêlée #shorts",
     "chaine": "750g",
-    "vues": 2637,
+    "vues": 2667,
     "lien": "https://www.youtube.com/watch?v=esgVAg8qQFQ",
     "image": "https://i.ytimg.com/vi/esgVAg8qQFQ/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -485,39 +492,39 @@
    {
     "titre": "Recette de jus de concombres facile à faire à la maison #humour #chinois #roblox",
     "chaine": "Liki liki ",
-    "vues": 11434,
+    "vues": 11458,
     "lien": "https://www.youtube.com/watch?v=Pqwf-2-rBE4",
     "image": "https://i.ytimg.com/vi/Pqwf-2-rBE4/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
   "Carotte": [
    {
-    "titre": "gâteau à la carotte #food #recettefacile #cake",
-    "chaine": "delicefresh",
-    "vues": 39024,
-    "lien": "https://www.youtube.com/watch?v=jGb4Y1IR2Zg",
-    "image": "https://i.ytimg.com/vi/jGb4Y1IR2Zg/mqdefault.jpg",
-    "le": "2026-12-30",
+    "titre": "Gâteau aux carottes entières 🥕 sans blé, sans beurre #shorts",
+    "chaine": "Maria Carmen Chef",
+    "vues": 36553,
+    "lien": "https://www.youtube.com/watch?v=v1kBZQvNBVM",
+    "image": "https://i.ytimg.com/vi/v1kBZQvNBVM/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    },
    {
-    "titre": "Gâteau aux carottes entières 🥕 sans blé, sans beurre #shorts",
-    "chaine": "Maria Carmen Chef",
-    "vues": 35000,
-    "lien": "https://www.youtube.com/watch?v=v1kBZQvNBVM",
-    "image": "https://i.ytimg.com/vi/v1kBZQvNBVM/mqdefault.jpg",
-    "le": "2026-12-30",
+    "titre": "🥕 Gâteau aux carottes bouillies, sans farine de blé #shorts",
+    "chaine": "Mamie Jeanne",
+    "vues": 8869,
+    "lien": "https://www.youtube.com/watch?v=ItSeparU4vY",
+    "image": "https://i.ytimg.com/vi/ItSeparU4vY/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Souris d’agneau confites, pommes grenailles et carottes glacées 🎄 | Recette de fête",
     "chaine": "Ma fleur d'oranger",
-    "vues": 6592,
+    "vues": 7812,
     "lien": "https://www.youtube.com/watch?v=OWITxFnHGzg",
     "image": "https://i.ytimg.com/vi/OWITxFnHGzg/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": [
      "Pomme de terre",
      "Pomme"
@@ -528,21 +535,10 @@
    {
     "titre": "Brocoli, chou-fleur et chou : c'est la même plante #brocoli #potager #jardinage #botanique",
     "chaine": "SciencePXL",
-    "vues": 93025,
+    "vues": 98133,
     "lien": "https://www.youtube.com/watch?v=yYBaAh0-RQs",
     "image": "https://i.ytimg.com/vi/yYBaAh0-RQs/mqdefault.jpg",
-    "le": "2026-12-30",
-    "avec": [
-     "Brocoli"
-    ]
-   },
-   {
-    "titre": "Aujourd’hui, chou-fleur et brocolis au menu ! 🥦👨‍🍳 Vous  😂👇#cantine #cuisine #recette #ecole #lycee",
-    "chaine": "karletcompagnie",
-    "vues": 3101,
-    "lien": "https://www.youtube.com/watch?v=qvzOezpRT90",
-    "image": "https://i.ytimg.com/vi/qvzOezpRT90/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": [
      "Brocoli"
     ]
@@ -550,32 +546,12 @@
   ],
   "Endive": [
    {
-    "titre": "Racines d'endives sous la serre : paillage épais et noir complet ! 🌱🌑#shorts  #potager #jardin",
-    "chaine": "Le Potager de Cyril",
-    "vues": 2213,
-    "lien": "https://www.youtube.com/watch?v=hDbcMB6Emhs",
-    "image": "https://i.ytimg.com/vi/hDbcMB6Emhs/mqdefault.jpg",
-    "le": "2026-12-30",
-    "avec": []
-   },
-   {
     "titre": "Barquettes d’endive au saumon fumé et à l’aneth",
     "chaine": "Nutri-Efficace | Recettes économiques",
-    "vues": 1423,
+    "vues": 1498,
     "lien": "https://www.youtube.com/watch?v=phnEYxY9KmA",
     "image": "https://i.ytimg.com/vi/phnEYxY9KmA/mqdefault.jpg",
-    "le": "2026-12-30",
-    "avec": []
-   }
-  ],
-  "Épinard": [
-   {
-    "titre": "Tarte aux épinards et fromage de chèvre 🐐",
-    "chaine": "La poulette aux fourneaux ",
-    "vues": 2088,
-    "lien": "https://www.youtube.com/watch?v=jtIKDJP1X38",
-    "image": "https://i.ytimg.com/vi/jtIKDJP1X38/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -583,10 +559,19 @@
    {
     "titre": "Mon Velouté aux Asperges Maison \"Audrey Cuisine Tuto\"  #recettevegetale #recette #food #cuisine",
     "chaine": "Cooking \"à la carte\"",
-    "vues": 456,
+    "vues": 458,
     "lien": "https://www.youtube.com/watch?v=SQzOJyu8u7M",
     "image": "https://i.ytimg.com/vi/SQzOJyu8u7M/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
+    "avec": []
+   },
+   {
+    "titre": "apero diet avec flan asperges  #cuisine #flanlegumes #apéro",
+    "chaine": "Les instants de Joy conseillere Guy Demarle Nantes",
+    "vues": 104,
+    "lien": "https://www.youtube.com/watch?v=aeqwDjJQ-eg",
+    "image": "https://i.ytimg.com/vi/aeqwDjJQ-eg/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -594,19 +579,19 @@
    {
     "titre": "Idée, recette le craquant du radis noir avec ￼l’onctuosité ￼ des œufs, de lumpe l’idéal, l’apéritif",
     "chaine": "🦞Christophe.pêche🦞",
-    "vues": 1795,
+    "vues": 1848,
     "lien": "https://www.youtube.com/watch?v=3Yt44cklyAY",
     "image": "https://i.ytimg.com/vi/3Yt44cklyAY/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Omelette roulée aux tomates et radis : recette facile et économique",
     "chaine": "À table sans se ruiner",
-    "vues": 31,
+    "vues": 32,
     "lien": "https://www.youtube.com/watch?v=ES0zVQSuxro",
     "image": "https://i.ytimg.com/vi/ES0zVQSuxro/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": [
      "Tomate"
     ]
@@ -614,10 +599,10 @@
    {
     "titre": "Danmuji 🇰🇷 Le radis jaune mariné coréen : facile, croquant et délicieux pour le kimbap 🍙",
     "chaine": "Bon appétit ! La Corée ! ",
-    "vues": 7,
+    "vues": 8,
     "lien": "https://www.youtube.com/watch?v=BK6zhT2KTNA",
     "image": "https://i.ytimg.com/vi/BK6zhT2KTNA/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -625,41 +610,39 @@
    {
     "titre": "🍫 Gâteau au chocolat à la betterave, sans farine de blé #shorts",
     "chaine": "Mamie Jeanne",
-    "vues": 70321,
+    "vues": 79667,
     "lien": "https://www.youtube.com/watch?v=jZfDA8qkW-Q",
     "image": "https://i.ytimg.com/vi/jZfDA8qkW-Q/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "🍲 حريرة رمضان بالباربا | Harira à la betterave : recette marocaine originale ! #رمضان #Harira #",
     "chaine": "Sehatouna Santé | صحتنا",
-    "vues": 11915,
+    "vues": 12620,
     "lien": "https://www.youtube.com/watch?v=-CLPLwukwCw",
     "image": "https://i.ytimg.com/vi/-CLPLwukwCw/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
-    "titre": "Qui a dit que les betteraves étaient réservées aux salades #shorts",
-    "chaine": "Lena Zu ",
-    "vues": 1998,
-    "lien": "https://www.youtube.com/watch?v=KTLqTJksvmk",
-    "image": "https://i.ytimg.com/vi/KTLqTJksvmk/mqdefault.jpg",
-    "le": "2026-12-30",
-    "avec": [
-     "Salade"
-    ]
+    "titre": "Un gâteau au chocolat à la betterave, sans blé ni beurre ? Voici la recette",
+    "chaine": "Maître Li",
+    "vues": 3109,
+    "lien": "https://www.youtube.com/watch?v=ZVJjJhCsF8U",
+    "image": "https://i.ytimg.com/vi/ZVJjJhCsF8U/mqdefault.jpg",
+    "le": "2026-12-31",
+    "avec": []
    }
   ],
   "Navet": [
    {
     "titre": "Chips de Navets #shorts",
     "chaine": "Les Recettes De Pinces",
-    "vues": 1260,
+    "vues": 1281,
     "lien": "https://www.youtube.com/watch?v=gVqzCEQjh14",
     "image": "https://i.ytimg.com/vi/gVqzCEQjh14/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -667,28 +650,19 @@
    {
     "titre": "Le gâteau aux fraises immanquable de Michel Oliver 🍓 | INA Les Recettes Vintage",
     "chaine": "Ina Les Recettes Vintage",
-    "vues": 3723,
+    "vues": 4081,
     "lien": "https://www.youtube.com/watch?v=O59rZSTJJsI",
     "image": "https://i.ytimg.com/vi/O59rZSTJJsI/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Bûche Fraise & Vanille 🍓 | بوش الفريز والفاني – Recette Professionnelle بكريمة ديبلومات",
     "chaine": "hliwati حلواتي",
-    "vues": 1781,
+    "vues": 1921,
     "lien": "https://www.youtube.com/watch?v=FDKvnsDMVMA",
     "image": "https://i.ytimg.com/vi/FDKvnsDMVMA/mqdefault.jpg",
-    "le": "2026-12-30",
-    "avec": []
-   },
-   {
-    "titre": "La fraise n'est pas une baie, mais la banane si 🍓 #faitsinsolites #shorts #science",
-    "chaine": "Adam_lazer",
-    "vues": 1723,
-    "lien": "https://www.youtube.com/watch?v=Bk2mETcO55E",
-    "image": "https://i.ytimg.com/vi/Bk2mETcO55E/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -696,28 +670,28 @@
    {
     "titre": "Le trifle à la framboise qui a fait 830 000 vues",
     "chaine": "MAISON LAMOTTE",
-    "vues": 35937,
+    "vues": 37242,
     "lien": "https://www.youtube.com/watch?v=mXqW0hz7af4",
     "image": "https://i.ytimg.com/vi/mXqW0hz7af4/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Recette Bûche Framboise coco ✨ Une délicieuse bûche à la crème chantilly avec des framboises et",
     "chaine": "Nessy Food",
-    "vues": 18669,
+    "vues": 19730,
     "lien": "https://www.youtube.com/watch?v=T80DifbGIEU",
     "image": "https://i.ytimg.com/vi/T80DifbGIEU/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Bûche framboise pistache, idée recette facile à faire #recipe #bonnecuisine #food",
     "chaine": "Twosistersscook",
-    "vues": 15731,
+    "vues": 16627,
     "lien": "https://www.youtube.com/watch?v=_Uf5xyB7R0w",
     "image": "https://i.ytimg.com/vi/_Uf5xyB7R0w/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -725,28 +699,28 @@
    {
     "titre": "Recette de brochette de myrtilles au chocolat 🍫 #chocolat #myrtille #recetterapide #goutermaison",
     "chaine": "En_cuisine_avec_Julie 👩‍🍳",
-    "vues": 1355,
+    "vues": 1406,
     "lien": "https://www.youtube.com/watch?v=fr2lA7sdAlY",
     "image": "https://i.ytimg.com/vi/fr2lA7sdAlY/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
-    "titre": "🎄🫐 Découvrez mes délicieux biscuits de Noël aux myrtilles. Un Délice à Croquer.🎁✨",
-    "chaine": "cuisine.zen6",
-    "vues": 173,
-    "lien": "https://www.youtube.com/watch?v=w1VdG1pRLKc",
-    "image": "https://i.ytimg.com/vi/w1VdG1pRLKc/mqdefault.jpg",
-    "le": "2026-12-30",
+    "titre": "Crumble aux myrtilles : un dessert de fête facile et gourmand | CRISTEL",
+    "chaine": "CRISTEL",
+    "vues": 625,
+    "lien": "https://www.youtube.com/watch?v=4R7bbZA8Z74",
+    "image": "https://i.ytimg.com/vi/4R7bbZA8Z74/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Bûche roulée marron et myrtille",
     "chaine": "Le rendez-vous gourmand",
-    "vues": 160,
+    "vues": 171,
     "lien": "https://www.youtube.com/watch?v=iN43mSSo8ak",
     "image": "https://i.ytimg.com/vi/iN43mSSo8ak/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -754,28 +728,28 @@
    {
     "titre": "Tiramisu aux cerises 🍒 #shorts",
     "chaine": "diyandiyhome",
-    "vues": 1254,
+    "vues": 1257,
     "lien": "https://www.youtube.com/watch?v=4il51doeIdM",
     "image": "https://i.ytimg.com/vi/4il51doeIdM/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Bûche de Noël cerise noire",
     "chaine": "ELSCADIAR",
-    "vues": 1012,
+    "vues": 1064,
     "lien": "https://www.youtube.com/watch?v=FqalrPFELRI",
     "image": "https://i.ytimg.com/vi/FqalrPFELRI/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Clafoutis aux cerises 🍒 #Recette #Clafoutis #Shorts",
     "chaine": "l'univers asia",
-    "vues": 567,
+    "vues": 577,
     "lien": "https://www.youtube.com/watch?v=2mbbgMOXanA",
     "image": "https://i.ytimg.com/vi/2mbbgMOXanA/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -783,57 +757,59 @@
    {
     "titre": "Rillettes de maquereau & abricots confits.",
     "chaine": "wonderfly",
-    "vues": 1210,
+    "vues": 1214,
     "lien": "https://www.youtube.com/watch?v=0e3FD8g4k5g",
     "image": "https://i.ytimg.com/vi/0e3FD8g4k5g/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Tarte à l'abricot facile, avec l'astuce du fond",
     "chaine": "La Table de l'Est",
-    "vues": 831,
+    "vues": 836,
     "lien": "https://www.youtube.com/watch?v=iI7VTnst2IY",
     "image": "https://i.ytimg.com/vi/iI7VTnst2IY/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "Gâteaux soleil ☀️ Sablés fondants à la meringue et à l’abricot",
     "chaine": "Cuisine de Khadidja.s",
-    "vues": 464,
+    "vues": 470,
     "lien": "https://www.youtube.com/watch?v=x3mAxWMNRXI",
     "image": "https://i.ytimg.com/vi/x3mAxWMNRXI/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
   "Figue": [
    {
+    "titre": "Bûchette de foie gras et châtaignes à la confiture de figues 😋 #shorts",
+    "chaine": "Chefclub France",
+    "vues": 6893,
+    "lien": "https://www.youtube.com/watch?v=LmvGD4hmTKM",
+    "image": "https://i.ytimg.com/vi/LmvGD4hmTKM/mqdefault.jpg",
+    "le": "2026-12-31",
+    "avec": [
+     "Châtaigne"
+    ]
+   },
+   {
     "titre": "Recette nouvel An : BOUCHEES CROUSTILLANTES CHEVRE FIGUE😋",
     "chaine": "Cuisine and Smile",
-    "vues": 1327,
+    "vues": 1421,
     "lien": "https://www.youtube.com/watch?v=DqPYbDAryTI",
     "image": "https://i.ytimg.com/vi/DqPYbDAryTI/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
-    "titre": "Feuilletés chèvre, miel et figues: team chèvre ou figue?",
-    "chaine": "Calypso M",
-    "vues": 1303,
-    "lien": "https://www.youtube.com/watch?v=SCvlS8bFAmw",
-    "image": "https://i.ytimg.com/vi/SCvlS8bFAmw/mqdefault.jpg",
-    "le": "2026-12-30",
-    "avec": []
-   },
-   {
-    "titre": "Couronne de Noël au chèvre, figues, noix et miel 🎄 Sans cuisson, 20 min !",
-    "chaine": "Momycuisine ",
-    "vues": 445,
-    "lien": "https://www.youtube.com/watch?v=Ujz7Ma1XwAI",
-    "image": "https://i.ytimg.com/vi/Ujz7Ma1XwAI/mqdefault.jpg",
-    "le": "2026-12-30",
+    "titre": "Tarte Aux Figues Au Village Et Jus D'Orange Pressé!",
+    "chaine": "Faraway Village Français",
+    "vues": 1362,
+    "lien": "https://www.youtube.com/watch?v=1Wc84smzzuI",
+    "image": "https://i.ytimg.com/vi/1Wc84smzzuI/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -841,28 +817,19 @@
    {
     "titre": "Pommes dauphine maison",
     "chaine": "ChesterFoodies",
-    "vues": 258539,
+    "vues": 287381,
     "lien": "https://www.youtube.com/watch?v=d5iJfE5LzMQ",
     "image": "https://i.ytimg.com/vi/d5iJfE5LzMQ/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
     "titre": "🍎 Gâteau aux pommes bouillies, sans farine de blé #shorts",
     "chaine": "Mamie Jeanne",
-    "vues": 122623,
+    "vues": 132156,
     "lien": "https://www.youtube.com/watch?v=5V6mIuZTTtc",
     "image": "https://i.ytimg.com/vi/5V6mIuZTTtc/mqdefault.jpg",
-    "le": "2026-12-30",
-    "avec": []
-   },
-   {
-    "titre": "Un dessert feuilleté aux pommes et au chocolat avec une astuce qui change tout",
-    "chaine": "Cookrate - France",
-    "vues": 64573,
-    "lien": "https://www.youtube.com/watch?v=N8TwyEze28o",
-    "image": "https://i.ytimg.com/vi/N8TwyEze28o/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -870,10 +837,10 @@
    {
     "titre": "Burrata aux châtaignes pomme et poire #recette #food #fromage",
     "chaine": "Zeus Sam",
-    "vues": 37874,
+    "vues": 38310,
     "lien": "https://www.youtube.com/watch?v=Ytdrg_Yh-Vo",
     "image": "https://i.ytimg.com/vi/Ytdrg_Yh-Vo/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": [
      "Pomme",
      "Châtaigne"
@@ -882,19 +849,19 @@
    {
     "titre": "Bûche de Noël Poire, Praliné et Pain d’Épices 🍐 | Recette Bûche Entremets Maison aux Épices de Noël",
     "chaine": "William's Kitchen",
-    "vues": 5665,
+    "vues": 6163,
     "lien": "https://www.youtube.com/watch?v=fCNndG7UsqU",
     "image": "https://i.ytimg.com/vi/fCNndG7UsqU/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
-    "titre": "DÉMOULAGE de ma charlotte aux poires :QUEL  BEAUTÉ !!! Je refais la recette de ma grand mère.",
-    "chaine": "COCO SÉSAME",
-    "vues": 2586,
-    "lien": "https://www.youtube.com/watch?v=1xov46yRygg",
-    "image": "https://i.ytimg.com/vi/1xov46yRygg/mqdefault.jpg",
-    "le": "2026-12-30",
+    "titre": "🍐Recette CAKE facile, Flan poire et pépites de chocolat au skyr #repasmaison #food",
+    "chaine": "Quentino Gusto",
+    "vues": 2875,
+    "lien": "https://www.youtube.com/watch?v=rqVJn2Y0MNo",
+    "image": "https://i.ytimg.com/vi/rqVJn2Y0MNo/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    }
   ],
@@ -902,148 +869,161 @@
    {
     "titre": "Tiramisu aux clémentines : le dessert de fêtes facile, frais et léger !",
     "chaine": "Hervé Cuisine",
-    "vues": 114280,
+    "vues": 115840,
     "lien": "https://www.youtube.com/watch?v=av_bZ8dinzA",
     "image": "https://i.ytimg.com/vi/av_bZ8dinzA/mqdefault.jpg",
-    "le": "2026-12-30",
+    "le": "2026-12-31",
     "avec": []
    },
    {
-    "titre": "Bûche de Noël  - bavaroise vanille  - crémeux clémentine  - gel clémentine  - biscuit pain d’épice",
-    "chaine": "emilieeteva.,",
-    "vues": 18406,
-    "lien": "https://www.youtube.com/watch?v=X-vW5uO4qjY",
-    "image": "https://i.ytimg.com/vi/X-vW5uO4qjY/mqdefault.jpg",
-    "le": "2026-12-30",
+    "titre": "Un gâteau à la clémentine sortis en spray à la fin par contre #cuisine #recette",
+    "chaine": "Alexbizz86",
+    "vues": 77337,
+    "lien": "https://www.youtube.com/watch?v=2KPGGv8Gsmw",
+    "image": "https://i.ytimg.com/vi/2KPGGv8Gsmw/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
    },
    {
-    "titre": "Gâteau Fondant Semoule & Clémentines : La Recette Inratable !",
-    "chaine": "cuisinerapide - diététique",
-    "vues": 9162,
-    "lien": "https://www.youtube.com/watch?v=YzqnVDW6CEI",
-    "image": "https://i.ytimg.com/vi/YzqnVDW6CEI/mqdefault.jpg",
-    "le": "2026-12-30",
+    "titre": "Clémentines Rôties, Chantilly et noix de Pécan 🍊✨ #clementine #dessert #nouvelan #dessertrecipe",
+    "chaine": "Alex & Laura ☀️",
+    "vues": 18685,
+    "lien": "https://www.youtube.com/watch?v=IPdZJg-_As0",
+    "image": "https://i.ytimg.com/vi/IPdZJg-_As0/mqdefault.jpg",
+    "le": "2026-12-31",
     "avec": []
+   }
+  ],
+  "Rhubarbe": [
+   {
+    "titre": "Fruits les moins sucrés, le TOP 15 (citron, rhubarbe, framboise) | fruits-et-legumes-de-saison.fr",
+    "chaine": "Fruits et Légumes de Saison",
+    "vues": 34,
+    "lien": "https://www.youtube.com/watch?v=xmSEPedBOS0",
+    "image": "https://i.ytimg.com/vi/xmSEPedBOS0/mqdefault.jpg",
+    "le": "2026-12-31",
+    "avec": [
+     "Framboise"
+    ]
    }
   ]
  },
  "youtubeTermes": {
   "pomme de terre": {
    "n": 1,
-   "vues": 342302
+   "vues": 351110
   },
   "poireau": {
-   "n": 0,
-   "vues": 0
+   "n": 1,
+   "vues": 54072
   },
   "chou-fleur": {
-   "n": 2,
-   "vues": 96126
+   "n": 1,
+   "vues": 98133
   },
   "endive": {
-   "n": 3,
-   "vues": 4951
+   "n": 2,
+   "vues": 2124
   },
   "courge / potiron": {
    "n": 0,
    "vues": 0
   },
   "betterave": {
-   "n": 8,
-   "vues": 91252
+   "n": 7,
+   "vues": 101335
   },
   "navet": {
    "n": 2,
-   "vues": 1616
+   "vues": 1669
   },
   "champignon de paris": {
    "n": 0,
    "vues": 0
   },
   "pommes": {
-   "n": 6,
-   "vues": 1108057
+   "n": 4,
+   "vues": 1065153
   },
   "poire": {
-   "n": 7,
-   "vues": 61686
+   "n": 8,
+   "vues": 101266
   },
   "kiwi": {
-   "n": 3,
-   "vues": 259758
+   "n": 2,
+   "vues": 330984
   },
   "clémentine": {
-   "n": 8,
-   "vues": 270558
+   "n": 9,
+   "vues": 373338
   },
   "tomate": {
-   "n": 7,
-   "vues": 1685113
+   "n": 6,
+   "vues": 1958241
   },
   "courgette": {
-   "n": 9,
-   "vues": 50928
+   "n": 7,
+   "vues": 51728
   },
   "aubergine": {
    "n": 2,
-   "vues": 18887
+   "vues": 34014
   },
   "poivron": {
-   "n": 5,
-   "vues": 17339
+   "n": 2,
+   "vues": 11204
   },
   "concombre": {
    "n": 2,
-   "vues": 12762
+   "vues": 12800
   },
   "haricot vert": {
    "n": 0,
    "vues": 0
   },
   "carotte": {
-   "n": 3,
-   "vues": 80616
+   "n": 4,
+   "vues": 68800
   },
   "brocoli": {
    "n": 0,
    "vues": 0
   },
   "épinard": {
-   "n": 8,
-   "vues": 65380
+   "n": 6,
+   "vues": 89552
   },
   "asperge": {
-   "n": 1,
-   "vues": 456
+   "n": 2,
+   "vues": 562
   },
   "salade": {
    "n": 0,
    "vues": 0
   },
   "radis": {
-   "n": 5,
-   "vues": 75053
+   "n": 8,
+   "vues": 79972
   },
   "fraise": {
-   "n": 5,
-   "vues": 10961
+   "n": 4,
+   "vues": 712066
   },
   "framboise": {
-   "n": 7,
-   "vues": 113060
+   "n": 5,
+   "vues": 103162
   },
   "myrtille": {
-   "n": 8,
-   "vues": 4008
+   "n": 9,
+   "vues": 4694
   },
   "cerise": {
-   "n": 5,
-   "vues": 4306
+   "n": 6,
+   "vues": 6265
   },
   "abricot": {
-   "n": 6,
-   "vues": 2938
+   "n": 7,
+   "vues": 3346
   },
   "pêche / nectarine": {
    "n": 0,
@@ -1051,59 +1031,59 @@
   },
   "melon": {
    "n": 3,
-   "vues": 398731
+   "vues": 410738
   },
   "pastèque": {
-   "n": 2,
-   "vues": 545
+   "n": 1,
+   "vues": 351
   },
   "prune": {
-   "n": 5,
-   "vues": 4945
+   "n": 3,
+   "vues": 10295
   },
   "figue": {
-   "n": 6,
-   "vues": 3338
+   "n": 9,
+   "vues": 11558
   },
   "raisin": {
-   "n": 7,
-   "vues": 243600
+   "n": 6,
+   "vues": 288672
   },
   "châtaigne": {
-   "n": 5,
-   "vues": 44170
+   "n": 4,
+   "vues": 47900
   },
   "rhubarbe": {
-   "n": 0,
-   "vues": 0
+   "n": 1,
+   "vues": 34
   },
   "patate douce": {
    "n": 0,
    "vues": 0
   },
   "potimarron": {
-   "n": 6,
-   "vues": 18173
+   "n": 4,
+   "vues": 34496
   },
   "butternut": {
-   "n": 6,
-   "vues": 67305
+   "n": 5,
+   "vues": 83167
   },
   "grenade": {
    "n": 7,
-   "vues": 5349
+   "vues": 6266
   },
   "mangue": {
    "n": 0,
    "vues": 0
   },
   "ananas": {
-   "n": 2,
-   "vues": 56349
+   "n": 4,
+   "vues": 310732
   },
   "litchi": {
    "n": 9,
-   "vues": 131298
+   "vues": 128963
   },
   "avocat recette": {
    "n": 0,
@@ -1116,20 +1096,20 @@
    "sujet": "soupe",
    "type": "recette",
    "saison": false,
-   "semaine": 95,
-   "avant": 92,
+   "semaine": 91,
+   "avant": 96,
    "sens": "stable",
-   "evolution": 3,
+   "evolution": -5,
    "force": 100,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 92,
+     "n": 89,
      "lien": "https://bsky.app/search?q=soupe"
     },
     {
      "nom": "Mastodon",
-     "n": 3,
+     "n": 2,
      "lien": "https://mastodon.social/@chefsimon/117865198382256121"
     }
    ],
@@ -1140,12 +1120,12 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "Malheureusement, c’était un problème de carburant (chèques déjeuners) donc rien à faire… plusieurs fois de suite. Il a fallu à chaque fois appeler le pompiste (",
-     "lien": "https://bsky.app/profile/virginie.bsky.social/post/3n5v57hrpzs25",
+     "texte": "Encore un gros repas ce midi. J'ai préparé de la soupe de mâche, des pommes de terre au four. Mon père a préparé un civet de chevreuil et en dessert j'ai fait d",
+     "lien": "https://bsky.app/profile/gilbertine.eurosky.social/post/3n5xpitfovs2a",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "95 publications cette semaine sur les réseaux (92 la semaine d'avant)",
+   "signal": "91 publications cette semaine sur les réseaux (96 la semaine d'avant)",
    "resume": "On en parle autant que la semaine dernière.",
    "idee": "Implantation croisée « soupe » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
@@ -1155,36 +1135,31 @@
    "sujet": "salade",
    "type": "légume",
    "saison": false,
-   "semaine": 60,
-   "avant": 61,
+   "semaine": 61,
+   "avant": 65,
    "sens": "stable",
-   "evolution": -2,
-   "force": 79,
+   "evolution": -6,
+   "force": 82,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 59,
+     "n": 61,
      "lien": "https://bsky.app/search?q=salade"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://lagaziniere850fcs.wordpress.com/2026/12/23/vol-au-vent-des-pays-de-france/"
     }
    ],
    "exemples": [
     {
-     "texte": "Vol-au-vent des pays de France Vous voulez une recette pour mettre d’accord votre cousin qui ne jure que par les recettes traditionnelles « bien de chez nous » ",
-     "lien": "https://lagaziniere850fcs.wordpress.com/2026/12/23/vol-au-vent-des-pays-de-france/",
-     "reseau": "Mastodon"
+     "texte": "#RappelProduit salade marco polo 300g - intermarche Risques : inertes (verre, métal, plastique, papier, textile…) Motif : ces produits sont susceptibles de cont",
+     "lien": "https://bsky.app/profile/rappelconso.rivals.space.ap.brid.gy/post/3n5vqbbtg57w2",
+     "reseau": "Bluesky"
     },
     {
-     "texte": "#RappelProduit salade de harengs - saint nicolas gourmet Risques : listeria monocytogenes (agent responsable de la listériose) Motif : listeria rappel.conso.gou",
-     "lien": "https://bsky.app/profile/rappelconso.rivals.space.ap.brid.gy/post/3n5uum4eeou62",
+     "texte": "#RappelProduit salade alaska vendue au rayon traiteur charcuterie - sans marque Risques : inertes (verre, métal, plastique, papier, textile…) Motif : ces produi",
+     "lien": "https://bsky.app/profile/rappelconso.rivals.space.ap.brid.gy/post/3n5vpgh2wxhu2",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "60 publications cette semaine sur les réseaux (61 la semaine d'avant)",
+   "signal": "61 publications cette semaine sur les réseaux (65 la semaine d'avant)",
    "resume": "On en parle autant que la semaine dernière.",
    "idee": "Rendre « salade » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
@@ -1194,10 +1169,10 @@
    "sujet": "pommes",
    "type": "fruit",
    "saison": true,
-   "semaine": 44,
-   "avant": 51,
+   "semaine": 42,
+   "avant": 50,
    "sens": "baisse",
-   "evolution": -14,
+   "evolution": -16,
    "force": 68,
    "sources": [
     {
@@ -1212,7 +1187,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "6 vidéos, 1,1 M de vues",
+     "n": "4 vidéos, 1,1 M de vues",
      "lien": "https://www.youtube.com/results?search_query=pommes%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1223,17 +1198,12 @@
      "reseau": "Mastodon"
     },
     {
-     "texte": "Oh, si, pour avoir la recette du gâteau patate réunionais, y'a un gros risque de devoir essorer tes patates, et aussi, ça dépend de la variété mais c'est claire",
-     "lien": "https://bsky.app/profile/faerilyth.bsky.social/post/3n5v47m7rr22z",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Si vous avez 3 pommes de terre à la maison #recette #pourtoi #recettefacile #youtubeshorts (ChefClick , 436 130 vues)",
+     "texte": "Si vous avez 3 pommes de terre à la maison #recette #pourtoi #recettefacile #youtubeshorts (ChefClick , 525 050 vues)",
      "lien": "https://www.youtube.com/watch?v=t6QMbs660Uw",
      "reseau": "YouTube"
     }
    ],
-   "signal": "44 publications cette semaine sur les réseaux (51 la semaine d'avant)",
+   "signal": "42 publications cette semaine sur les réseaux (50 la semaine d'avant)",
    "resume": "On en parle moins que la semaine dernière.",
    "idee": "Mettre « pommes » en tête de rayon avec une idée recette : produit en pleine saison.",
    "ia": false
@@ -1243,11 +1213,11 @@
    "sujet": "cerise",
    "type": "fruit",
    "saison": false,
-   "semaine": 28,
-   "avant": 29,
+   "semaine": 29,
+   "avant": 32,
    "sens": "stable",
-   "evolution": -3,
-   "force": 54,
+   "evolution": -9,
+   "force": 56,
    "sources": [
     {
      "nom": "Bluesky",
@@ -1256,7 +1226,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "5 vidéos, 4 306 vues",
+     "n": "6 vidéos, 6 265 vues",
      "lien": "https://www.youtube.com/results?search_query=cerise%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1272,12 +1242,12 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Tiramisu aux cerises 🍒 #shorts (diyandiyhome, 1 254 vues)",
-     "lien": "https://www.youtube.com/watch?v=4il51doeIdM",
+     "texte": "On teste le matcha cerise #drink #matcha #fete (emilieeteva.,, 2 324 vues)",
+     "lien": "https://www.youtube.com/watch?v=NQEvX48JgTI",
      "reseau": "YouTube"
     }
    ],
-   "signal": "28 publications cette semaine sur les réseaux (29 la semaine d'avant)",
+   "signal": "29 publications cette semaine sur les réseaux (32 la semaine d'avant)",
    "resume": "On en parle autant que la semaine dernière.",
    "idee": "Rendre « cerise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
@@ -1288,10 +1258,10 @@
    "type": "recette",
    "saison": false,
    "semaine": 21,
-   "avant": 23,
-   "sens": "stable",
-   "evolution": -9,
-   "force": 47,
+   "avant": 26,
+   "sens": "baisse",
+   "evolution": -19,
+   "force": 48,
    "sources": [
     {
      "nom": "Bluesky",
@@ -1301,18 +1271,18 @@
    ],
    "exemples": [
     {
-     "texte": "Le 30/12/2026 à Marseille, Les Petites Cantines proposent un atelier de cuisine participative suivi d’un repas partagé autour d’une raclette. Un moment convivia",
-     "lien": "https://bsky.app/profile/tsoukou.bsky.social/post/3n5ppwiojec2d",
+     "texte": "De la raclette. À 25, ça fait pas des heures en cuisine.",
+     "lien": "https://bsky.app/profile/eclecticettoc.bsky.social/post/3n5w2zntac22l",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Et toujours, les légumes, c’est la période qui veut ça☝🏻 Toujours important. N’oubliez pas le fromage à raclette afin de bien assimiler les nutriments. #Coachi",
-     "lien": "https://bsky.app/profile/daori.eurosky.social/post/3n5o567vhrk25",
+     "texte": "Le 30/12/2026 à Marseille, Les Petites Cantines proposent un atelier de cuisine participative suivi d’un repas partagé autour d’une raclette. Un moment convivia",
+     "lien": "https://bsky.app/profile/tsoukou.bsky.social/post/3n5ppwiojec2d",
      "reseau": "Bluesky"
     }
    ],
-   "signal": "21 publications cette semaine sur les réseaux (23 la semaine d'avant)",
-   "resume": "On en parle autant que la semaine dernière.",
+   "signal": "21 publications cette semaine sur les réseaux (26 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
    "idee": "Implantation croisée « raclette » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
   },
@@ -1321,77 +1291,209 @@
    "sujet": "tomate",
    "type": "légume",
    "saison": false,
-   "semaine": 20,
-   "avant": 22,
-   "sens": "stable",
-   "evolution": -9,
-   "force": 46,
+   "semaine": 18,
+   "avant": 21,
+   "sens": "baisse",
+   "evolution": -14,
+   "force": 44,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 13,
+     "n": 12,
      "lien": "https://bsky.app/search?q=tomate"
     },
     {
      "nom": "YouTube",
-     "n": "7 vidéos, 1,7 M de vues",
+     "n": "6 vidéos, 2 M de vues",
      "lien": "https://www.youtube.com/results?search_query=tomate%20recette&sp=EgIIAw%253D%253D"
     }
    ],
    "exemples": [
     {
-     "texte": "Pizza maison 🍕 au thon 🐟, tomate 🍅 et moutarde à l'ancienne 🍯... 📸🇫🇷 Homemade tuna 🐟, tomato 🍅, and whole-grain mustard 🍯 pizza 🍕... 📸🇫🇷 #GayFood ",
-     "lien": "https://bsky.app/profile/princesskonass.bsky.social/post/3n5tbjv23as2k",
+     "texte": "mon baquet de soupe du jour: tomate en sachet rhabillée de basilic sec, oignon sec, poivre moulu, et crème fraîche ♥",
+     "lien": "https://bsky.app/profile/krysaliah.bsky.social/post/3n5xoysub7cyl",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Soupe crémeuse aux crevettes : un velouté rosé au fumet de poisson, à la crème et à la tomate, avec des crevettes poêlées. Prête en 35 minutes pour 4.",
-     "lien": "https://bsky.app/profile/recettesquotidien.bsky.social/post/3n5pp7zviyv2v",
+     "texte": "Et si tu termines la cuisson en déglaçant avec du vinaigre ou bien de la sauce tomate, tout ce qui a attaché un peu à la cuisson se détachera pour faire une sup",
+     "lien": "https://bsky.app/profile/mailalala.bsky.social/post/3n5xavpwnwc2i",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Con dos tomates y dos huevos… ya tienes la cena (La Cocina del Abuelo Ramón, 791 541 vues)",
+     "texte": "Con dos tomates y dos huevos… ya tienes la cena (La Cocina del Abuelo Ramón, 866 384 vues)",
      "lien": "https://www.youtube.com/watch?v=H43KUZOKll4",
      "reseau": "YouTube"
     }
    ],
-   "signal": "20 publications cette semaine sur les réseaux (22 la semaine d'avant)",
-   "resume": "On en parle autant que la semaine dernière.",
+   "signal": "18 publications cette semaine sur les réseaux (21 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
    "idee": "Rendre « tomate » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
    "id": "B7",
-   "sujet": "framboise",
+   "sujet": "poire",
    "type": "fruit",
-   "saison": false,
+   "saison": true,
+   "semaine": 18,
+   "avant": 18,
+   "sens": "stable",
+   "evolution": 0,
+   "force": 44,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 10,
+     "lien": "https://bsky.app/search?q=poire"
+    },
+    {
+     "nom": "YouTube",
+     "n": "8 vidéos, 101 266 vues",
+     "lien": "https://www.youtube.com/results?search_query=poire%20recette&sp=EgIIAw%253D%253D"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Location de laboratoire de cuisine professionnelle autour de Paris : Hub Kitchen, plus de 50 laboratoires au mois. Au travail, seuls vin, bière, cidre et poiré ",
+     "lien": "https://bsky.app/profile/hubkitchen.bsky.social/post/3n5vqya5mns2n",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "🔴 Qui a goûté le coca poire canelle de #mcdonald ? ✅ a7productions.blogspot.com/p/7-radio-10… ♥️ - C'est trop bon 🤮 - C'est mauvais #World #Travel #France #Ph",
+     "lien": "https://bsky.app/profile/a7production.mastodon.social.ap.brid.gy/post/3n5vndvjioab2",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Burrata aux châtaignes pomme et poire #recette #food #fromage (Zeus Sam, 38 310 vues)",
+     "lien": "https://www.youtube.com/watch?v=Ytdrg_Yh-Vo",
+     "reseau": "YouTube"
+    }
+   ],
+   "signal": "18 publications cette semaine sur les réseaux (18 la semaine d'avant)",
+   "resume": "On en parle autant que la semaine dernière.",
+   "idee": "Mettre « poire » en tête de rayon avec une idée recette : produit en pleine saison.",
+   "ia": false
+  },
+  {
+   "id": "B8",
+   "sujet": "clémentine",
+   "type": "fruit",
+   "saison": true,
    "semaine": 14,
-   "avant": 10,
+   "avant": 11,
    "sens": "hausse",
-   "evolution": 40,
+   "evolution": 27,
+   "force": 39,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 3,
+     "lien": "https://bsky.app/search?q=cl%C3%A9mentine"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 2,
+     "lien": "https://mastodon.social/@chefsimon/117876541395106342"
+    },
+    {
+     "nom": "YouTube",
+     "n": "9 vidéos, 373 338 vues",
+     "lien": "https://www.youtube.com/results?search_query=cl%C3%A9mentine%20recette&sp=EgIIAw%253D%253D"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "Découvrez notre article : \"Gibier au réveillon : trop tard pour la marinade ?\" - Filet de biche sauce poivrade, par Chef Simon - Pavé de cerf sauce foie gras, p",
+     "lien": "https://mastodon.social/@chefsimon/117876541395106342",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Découvrez notre article : \"Gibier au réveillon : trop tard pour la marinade ?\" - Filet de biche sauce poivrade, par Chef Simon - Pavé de cerf sauce foie gras, p",
+     "lien": "https://bsky.app/profile/chefsimon.bsky.social/post/3n5vqhkg2sgnm",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Tiramisu aux clémentines : le dessert de fêtes facile, frais et léger ! (Hervé Cuisine, 115 840 vues)",
+     "lien": "https://www.youtube.com/watch?v=av_bZ8dinzA",
+     "reseau": "YouTube"
+    }
+   ],
+   "signal": "14 publications cette semaine sur les réseaux (11 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Mettre « clémentine » en tête de rayon avec une idée recette : produit en pleine saison.",
+   "ia": false
+  },
+  {
+   "id": "B9",
+   "sujet": "carotte",
+   "type": "légume",
+   "saison": false,
+   "semaine": 13,
+   "avant": 13,
+   "sens": "stable",
+   "evolution": 0,
    "force": 38,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 6,
-     "lien": "https://bsky.app/search?q=framboise"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 1,
-     "lien": "https://mastodon.social/@chefsimon/117836899763300383"
+     "n": 9,
+     "lien": "https://bsky.app/search?q=carotte"
     },
     {
      "nom": "YouTube",
-     "n": "7 vidéos, 113 060 vues",
+     "n": "4 vidéos, 68 800 vues",
+     "lien": "https://www.youtube.com/results?search_query=carotte%20recette&sp=EgIIAw%253D%253D"
+    }
+   ],
+   "exemples": [
+    {
+     "texte": "via @defendanimals.com Même si les lapins 🐰 ne mangent pas de carottes, ils sont herbivores, donc #vegan 🌱",
+     "lien": "https://bsky.app/profile/hypathia.bsky.social/post/3n5vqoosfe226",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "👉 Couper une carotte dans la cuisine des Bad Boys avec toute l’intensité d'un agent top secret.",
+     "lien": "https://bsky.app/profile/humouretcitations.bsky.social/post/3n5tdudztps2t",
+     "reseau": "Bluesky"
+    },
+    {
+     "texte": "Gâteau aux carottes entières 🥕 sans blé, sans beurre #shorts (Maria Carmen Chef, 36 553 vues)",
+     "lien": "https://www.youtube.com/watch?v=v1kBZQvNBVM",
+     "reseau": "YouTube"
+    }
+   ],
+   "signal": "13 publications cette semaine sur les réseaux (13 la semaine d'avant)",
+   "resume": "On en parle autant que la semaine dernière.",
+   "idee": "Rendre « carotte » plus visible en rayon (bout de gondole, idée recette).",
+   "ia": false
+  },
+  {
+   "id": "B10",
+   "sujet": "framboise",
+   "type": "fruit",
+   "saison": false,
+   "semaine": 12,
+   "avant": 11,
+   "sens": "stable",
+   "evolution": 9,
+   "force": 36,
+   "sources": [
+    {
+     "nom": "Bluesky",
+     "n": 7,
+     "lien": "https://bsky.app/search?q=framboise"
+    },
+    {
+     "nom": "YouTube",
+     "n": "5 vidéos, 103 162 vues",
      "lien": "https://www.youtube.com/results?search_query=framboise%20recette&sp=EgIIAw%253D%253D"
     }
    ],
    "exemples": [
     {
-     "texte": "Découvrez notre article : \"Sans gluten, sans lait, sans œufs : à Noël, du gâteau pour tous !\" - Layer cake de fêtes chocolat clémentines, par Allergique Gourman",
-     "lien": "https://mastodon.social/@chefsimon/117836899763300383",
-     "reseau": "Mastodon"
+     "texte": "Clover Club — ingrédients : Gin London dry, sirop de framboise, jus de citron jaune frais, blanc d'œuf. L'abus d'alcool est dangereux pour la santé. À consommer",
+     "lien": "https://bsky.app/profile/youcocktail.com/post/3n5vpgebvqa2a",
+     "reseau": "Bluesky"
     },
     {
      "texte": "Dômes chocolat cœur framboise : un dessert irrésistible pour le Nouvel An. www.mesbonnesrecettes.com/recette/dome...",
@@ -1399,79 +1501,84 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Le trifle à la framboise qui a fait 830 000 vues (MAISON LAMOTTE, 35 937 vues)",
+     "texte": "Le trifle à la framboise qui a fait 830 000 vues (MAISON LAMOTTE, 37 242 vues)",
      "lien": "https://www.youtube.com/watch?v=mXqW0hz7af4",
      "reseau": "YouTube"
     }
    ],
-   "signal": "14 publications cette semaine sur les réseaux (10 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
+   "signal": "12 publications cette semaine sur les réseaux (11 la semaine d'avant)",
+   "resume": "On en parle autant que la semaine dernière.",
    "idee": "Rendre « framboise » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
-   "id": "B8",
-   "sujet": "poire",
+   "id": "B11",
+   "sujet": "myrtille",
    "type": "fruit",
-   "saison": true,
-   "semaine": 14,
-   "avant": 19,
-   "sens": "baisse",
-   "evolution": -26,
-   "force": 38,
+   "saison": false,
+   "semaine": 11,
+   "avant": 9,
+   "sens": "hausse",
+   "evolution": 22,
+   "force": 35,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 7,
-     "lien": "https://bsky.app/search?q=poire"
+     "n": 1,
+     "lien": "https://bsky.app/search?q=myrtille"
+    },
+    {
+     "nom": "Mastodon",
+     "n": 1,
+     "lien": "https://mastodon.social/@chefsimon/117864785754275007"
     },
     {
      "nom": "YouTube",
-     "n": "7 vidéos, 61 686 vues",
-     "lien": "https://www.youtube.com/results?search_query=poire%20recette&sp=EgIIAw%253D%253D"
+     "n": "9 vidéos, 4 694 vues",
+     "lien": "https://www.youtube.com/results?search_query=myrtille%20recette&sp=EgIIAw%253D%253D"
     }
    ],
    "exemples": [
     {
-     "texte": "Wowowo... Galette = frangipane, le reste se sont des tartes poire/chocolat ou autres trucs de Zazous !!",
-     "lien": "https://bsky.app/profile/docpaf.bsky.social/post/3n5smvwv32s23",
+     "texte": "Pas de shaker pour le Nouvel An ? Nous avons choisi quatre verres faciles à faire : un spritz, un mojito à la clémentine, du crémant aux myrtilles et, pour ceux",
+     "lien": "https://mastodon.social/@chefsimon/117864785754275007",
+     "reseau": "Mastodon"
+    },
+    {
+     "texte": "Notre grille de test sur le Checkmeuhmeuh (D’Lice, 50/50) : cassis, myrtille et fraîcheur. Moyenne 4,81/5, dont 5/5 pour le goût. Les fruits noirs frais, vous l",
+     "lien": "https://bsky.app/profile/levapelier.bsky.social/post/3n5xd4aszki2e",
      "reseau": "Bluesky"
     },
     {
-     "texte": "un presqu’houmous marron potimarron quatre épices, des panacotta cancoillotte potiron et en dessert un tiramisu marron poire chocolat.",
-     "lien": "https://bsky.app/profile/timini.bsky.social/post/3n5isgye27c2z",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Burrata aux châtaignes pomme et poire #recette #food #fromage (Zeus Sam, 37 874 vues)",
-     "lien": "https://www.youtube.com/watch?v=Ytdrg_Yh-Vo",
+     "texte": "Recette de brochette de myrtilles au chocolat 🍫 #chocolat #myrtille #recetterapide #goutermaison (En_cuisine_avec_Julie 👩‍🍳, 1 406 vues)",
+     "lien": "https://www.youtube.com/watch?v=fr2lA7sdAlY",
      "reseau": "YouTube"
     }
    ],
-   "signal": "14 publications cette semaine sur les réseaux (19 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
-   "idee": "Mettre « poire » en tête de rayon avec une idée recette : produit en pleine saison.",
+   "signal": "11 publications cette semaine sur les réseaux (9 la semaine d'avant)",
+   "resume": "On en parle de plus en plus sur les réseaux.",
+   "idee": "Rendre « myrtille » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
-   "id": "B9",
+   "id": "B12",
    "sujet": "raisin",
    "type": "fruit",
    "saison": false,
-   "semaine": 13,
-   "avant": 9,
-   "sens": "hausse",
-   "evolution": 44,
-   "force": 37,
+   "semaine": 10,
+   "avant": 12,
+   "sens": "baisse",
+   "evolution": -17,
+   "force": 33,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 6,
+     "n": 4,
      "lien": "https://bsky.app/search?q=raisin"
     },
     {
      "nom": "YouTube",
-     "n": "7 vidéos, 243 600 vues",
+     "n": "6 vidéos, 288 672 vues",
      "lien": "https://www.youtube.com/results?search_query=raisin%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1482,128 +1589,79 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "Ton chien peut manger du chocolat ? Et du raisin ? #chien #humourchien #viedechien #calishop #quiz",
-     "lien": "https://bsky.app/profile/calishopfr.bsky.social/post/3n5fyqyegai2j",
+     "texte": "Maintenez vous en forme Dans cette formule, l’Aloe vera est associé à de la purée de pêche et du jus concentré de raisin blanc pour une saveur douce et onctueus",
+     "lien": "https://bsky.app/profile/syrenx35.bsky.social/post/3n5q444c5cc2h",
      "reseau": "Bluesky"
     },
     {
-     "texte": "Health Benefits of Kishmish | Raisins #recipe​ #shorts​ #raisins​ #kishmish #viral #trending #shorts (Julie Indian kitchen, 149 109 vues)",
+     "texte": "Health Benefits of Kishmish | Raisins #recipe​ #shorts​ #raisins​ #kishmish #viral #trending #shorts (Julie Indian kitchen, 196 369 vues)",
      "lien": "https://www.youtube.com/watch?v=hVQ1F-ZpLGw",
      "reseau": "YouTube"
     }
    ],
-   "signal": "13 publications cette semaine sur les réseaux (9 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
+   "signal": "10 publications cette semaine sur les réseaux (12 la semaine d'avant)",
+   "resume": "On en parle moins que la semaine dernière.",
    "idee": "Rendre « raisin » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
-   "id": "B10",
-   "sujet": "clémentine",
+   "id": "B13",
+   "sujet": "litchi",
    "type": "fruit",
-   "saison": true,
-   "semaine": 13,
-   "avant": 10,
-   "sens": "hausse",
-   "evolution": 30,
-   "force": 37,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 3,
-     "lien": "https://bsky.app/search?q=cl%C3%A9mentine"
-    },
-    {
-     "nom": "Mastodon",
-     "n": 2,
-     "lien": ""
-    },
-    {
-     "nom": "YouTube",
-     "n": "8 vidéos, 270 558 vues",
-     "lien": "https://www.youtube.com/results?search_query=cl%C3%A9mentine%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Et bien, ici, la belle mère a considéré qu'il était excessif de manger du fromage après avoir mangé des huîtres. On aurait sans doute dû faire comme elle : un y",
-     "lien": "https://bsky.app/profile/j-maurice1.bsky.social/post/3n5jkvgpfls2e",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Tiramisu aux clémentines : le dessert de fêtes facile, frais et léger ! (Hervé Cuisine, 114 280 vues)",
-     "lien": "https://www.youtube.com/watch?v=av_bZ8dinzA",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "13 publications cette semaine sur les réseaux (10 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
-   "idee": "Mettre « clémentine » en tête de rayon avec une idée recette : produit en pleine saison.",
-   "ia": false
-  },
-  {
-   "id": "B11",
-   "sujet": "butternut",
-   "type": "légume",
    "saison": false,
-   "semaine": 12,
-   "avant": 20,
-   "sens": "baisse",
-   "evolution": -40,
-   "force": 36,
+   "semaine": 10,
+   "avant": 10,
+   "sens": "stable",
+   "evolution": 0,
+   "force": 33,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 6,
-     "lien": "https://bsky.app/search?q=butternut"
+     "n": 1,
+     "lien": "https://bsky.app/search?q=litchi"
     },
     {
      "nom": "YouTube",
-     "n": "6 vidéos, 67 305 vues",
-     "lien": "https://www.youtube.com/results?search_query=butternut%20recette&sp=EgIIAw%253D%253D"
+     "n": "9 vidéos, 128 963 vues",
+     "lien": "https://www.youtube.com/results?search_query=litchi%20recette&sp=EgIIAw%253D%253D"
     }
    ],
    "exemples": [
     {
-     "texte": "C'est la vrai recette. (J'ai remplacé la pancetta par des lardons et du butternut, et prié pour un gouv avec une colonne vertébrale. )",
-     "lien": "https://bsky.app/profile/pierre2ba.eurosky.social/post/3n5jbt5grok2w",
+     "texte": "Notre grille de test sur le Litchi Glacé (gamme Wpuff Flavors) (Liquideo, 50/50) : litchi juteux et sucré. Moyenne 4,59/5, dont 5/5 pour le goût. Le litchi seul",
+     "lien": "https://bsky.app/profile/levapelier.bsky.social/post/3n5uti64nxw2o",
      "reseau": "Bluesky"
     },
     {
-     "texte": "On dirait que c’est la mode au veau/boeuf/butternut Wellington. Le mien avant d’aller au four. C’est un filet de veau, foie gras, duxel de champignon à l’armagn",
-     "lien": "https://bsky.app/profile/ogechter.bsky.social/post/3n5jbrwnvoc2s",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "baby bunny is the size of a butternut squash! (Lili & Sean, 24 701 vues)",
-     "lien": "https://www.youtube.com/watch?v=Y2XOEyNsO6s",
+     "texte": "🍹 How to Make Freshly Picked Litchi Juice (“comfort Home Food by sheeba \", 37 794 vues)",
+     "lien": "https://www.youtube.com/watch?v=84pFcHrkfeo",
      "reseau": "YouTube"
     }
    ],
-   "signal": "12 publications cette semaine sur les réseaux (20 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
-   "idee": "Rendre « butternut » plus visible en rayon (bout de gondole, idée recette).",
+   "signal": "10 publications cette semaine sur les réseaux (10 la semaine d'avant)",
+   "resume": "On en parle autant que la semaine dernière.",
+   "idee": "Rendre « litchi » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
-   "id": "B12",
+   "id": "B14",
    "sujet": "crumble",
    "type": "recette",
    "saison": false,
-   "semaine": 12,
-   "avant": 9,
-   "sens": "hausse",
-   "evolution": 33,
-   "force": 36,
+   "semaine": 10,
+   "avant": 10,
+   "sens": "stable",
+   "evolution": 0,
+   "force": 33,
    "sources": [
     {
      "nom": "Bluesky",
-     "n": 10,
+     "n": 9,
      "lien": "https://bsky.app/search?q=crumble"
     },
     {
      "nom": "Mastodon",
-     "n": 2,
+     "n": 1,
      "lien": "https://mastodon.social/@chefsimon/117853986362673064"
     }
    ],
@@ -1619,21 +1677,21 @@
      "reseau": "Bluesky"
     }
    ],
-   "signal": "12 publications cette semaine sur les réseaux (9 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
+   "signal": "10 publications cette semaine sur les réseaux (10 la semaine d'avant)",
+   "resume": "On en parle autant que la semaine dernière.",
    "idee": "Implantation croisée « crumble » : regrouper les fruits et légumes de la recette avec une fiche recette.",
    "ia": false
   },
   {
-   "id": "B13",
+   "id": "B15",
    "sujet": "courgette",
    "type": "légume",
    "saison": false,
-   "semaine": 11,
-   "avant": 8,
-   "sens": "hausse",
-   "evolution": 38,
-   "force": 34,
+   "semaine": 9,
+   "avant": 10,
+   "sens": "stable",
+   "evolution": -10,
+   "force": 31,
    "sources": [
     {
      "nom": "Bluesky",
@@ -1642,7 +1700,7 @@
     },
     {
      "nom": "YouTube",
-     "n": "9 vidéos, 50 928 vues",
+     "n": "7 vidéos, 51 728 vues",
      "lien": "https://www.youtube.com/results?search_query=courgette%20recette&sp=EgIIAw%253D%253D"
     }
    ],
@@ -1658,141 +1716,53 @@
      "reseau": "Bluesky"
     },
     {
-     "texte": "La tarte aux courgettes qui a fait 850 000 vues (MAISON LAMOTTE, 18 157 vues)",
+     "texte": "La tarte aux courgettes qui a fait 850 000 vues (MAISON LAMOTTE, 18 736 vues)",
      "lien": "https://www.youtube.com/watch?v=yooGXCjKWqQ",
      "reseau": "YouTube"
     }
    ],
-   "signal": "11 publications cette semaine sur les réseaux (8 la semaine d'avant)",
-   "resume": "On en parle de plus en plus sur les réseaux.",
+   "signal": "9 publications cette semaine sur les réseaux (10 la semaine d'avant)",
+   "resume": "On en parle autant que la semaine dernière.",
    "idee": "Rendre « courgette » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   },
   {
-   "id": "B14",
-   "sujet": "carotte",
+   "id": "B16",
+   "sujet": "radis",
    "type": "légume",
    "saison": false,
-   "semaine": 11,
-   "avant": 13,
-   "sens": "baisse",
-   "evolution": -15,
-   "force": 34,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 8,
-     "lien": "https://bsky.app/search?q=carotte"
-    },
-    {
-     "nom": "YouTube",
-     "n": "3 vidéos, 80 616 vues",
-     "lien": "https://www.youtube.com/results?search_query=carotte%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "👉 Couper une carotte dans la cuisine des Bad Boys avec toute l’intensité d'un agent top secret.",
-     "lien": "https://bsky.app/profile/humouretcitations.bsky.social/post/3n5tdudztps2t",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "J'ai pas de recette à donner mais faire mariner des lamelles de carotte dans de la sauce soja et des algues (du nori par exemple) ça marche bien. Ça doit être f",
-     "lien": "https://bsky.app/profile/rine-nell.eurosky.social/post/3n5r3oso72c2x",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "gâteau à la carotte #food #recettefacile #cake (delicefresh, 39 024 vues)",
-     "lien": "https://www.youtube.com/watch?v=jGb4Y1IR2Zg",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "11 publications cette semaine sur les réseaux (13 la semaine d'avant)",
-   "resume": "On en parle moins que la semaine dernière.",
-   "idee": "Rendre « carotte » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B15",
-   "sujet": "grenade",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 11,
-   "avant": 11,
+   "semaine": 9,
+   "avant": 10,
    "sens": "stable",
-   "evolution": 0,
-   "force": 34,
-   "sources": [
-    {
-     "nom": "Bluesky",
-     "n": 4,
-     "lien": "https://bsky.app/search?q=grenade"
-    },
-    {
-     "nom": "YouTube",
-     "n": "7 vidéos, 5 349 vues",
-     "lien": "https://www.youtube.com/results?search_query=grenade%20recette&sp=EgIIAw%253D%253D"
-    }
-   ],
-   "exemples": [
-    {
-     "texte": "Décision de justice sur la cuisine, hausse des recettes fiscales et repas de Noël plus chers, ainsi que l’aide apportée à Grenade après le séisme et des différe",
-     "lien": "https://bsky.app/profile/akerix-fr.bsky.social/post/3n5felwce2t23",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "J’ai cru que c'était une grenade 😭",
-     "lien": "https://bsky.app/profile/francescug.eurosky.social/post/3n5qvcorhxk2h",
-     "reseau": "Bluesky"
-    },
-    {
-     "texte": "Verrines saumon fumé, avocat et grenade : team saumon ou avocat ? (Calypso M, 1 168 vues)",
-     "lien": "https://www.youtube.com/watch?v=UKj2D10vCHA",
-     "reseau": "YouTube"
-    }
-   ],
-   "signal": "11 publications cette semaine sur les réseaux (11 la semaine d'avant)",
-   "resume": "On en parle autant que la semaine dernière.",
-   "idee": "Rendre « grenade » plus visible en rayon (bout de gondole, idée recette).",
-   "ia": false
-  },
-  {
-   "id": "B16",
-   "sujet": "litchi",
-   "type": "fruit",
-   "saison": false,
-   "semaine": 10,
-   "avant": 11,
-   "sens": "stable",
-   "evolution": -9,
-   "force": 32,
+   "evolution": -10,
+   "force": 31,
    "sources": [
     {
      "nom": "Bluesky",
      "n": 1,
-     "lien": "https://bsky.app/search?q=litchi"
+     "lien": "https://bsky.app/search?q=radis"
     },
     {
      "nom": "YouTube",
-     "n": "9 vidéos, 131 298 vues",
-     "lien": "https://www.youtube.com/results?search_query=litchi%20recette&sp=EgIIAw%253D%253D"
+     "n": "8 vidéos, 79 972 vues",
+     "lien": "https://www.youtube.com/results?search_query=radis%20recette&sp=EgIIAw%253D%253D"
     }
    ],
    "exemples": [
     {
-     "texte": "Notre grille de test sur le Litchi Glacé (gamme Wpuff Flavors) (Liquideo, 50/50) : litchi juteux et sucré. Moyenne 4,59/5, dont 5/5 pour le goût. Le litchi seul",
-     "lien": "https://bsky.app/profile/levapelier.bsky.social/post/3n5uti64nxw2o",
+     "texte": "Faque le pharmacien : cliché du français arrogant qui fait de l'éducation en ayant lair de te snober... Sortie avec Gaviscon liquide + famotidine. Suggère...d'e",
+     "lien": "https://bsky.app/profile/martineb.bsky.social/post/3n5gd73hzxk2p",
      "reseau": "Bluesky"
     },
     {
-     "texte": "🍹 How to Make Freshly Picked Litchi Juice (“comfort Home Food by sheeba \", 37 617 vues)",
-     "lien": "https://www.youtube.com/watch?v=84pFcHrkfeo",
+     "texte": "Les Chinois ont créé un plat incroyable avec des feuilles de radis !😋 #shorts (Znaïs Plus, 77 038 vues)",
+     "lien": "https://www.youtube.com/watch?v=vFhdW9TvVq8",
      "reseau": "YouTube"
     }
    ],
-   "signal": "10 publications cette semaine sur les réseaux (11 la semaine d'avant)",
+   "signal": "9 publications cette semaine sur les réseaux (10 la semaine d'avant)",
    "resume": "On en parle autant que la semaine dernière.",
-   "idee": "Rendre « litchi » plus visible en rayon (bout de gondole, idée recette).",
+   "idee": "Rendre « radis » plus visible en rayon (bout de gondole, idée recette).",
    "ia": false
   }
  ]
