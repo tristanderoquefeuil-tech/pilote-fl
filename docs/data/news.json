@@ -1,6 +1,17 @@
 {
- "maj": "2027-01-02T11:52:49.848Z",
+ "maj": "2027-01-02T14:58:57.505Z",
  "articles": [
+  {
+   "titre": "\"On est producteurs avant d'être commerçants\" : c'est quoi Super Frais, ce supermarché qui va ouvrir près de Rennes ?",
+   "source": "Actu.fr",
+   "date": "2027-01-02T14:16:01.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSG1iQWNlY3Q1czNhZ0dWakFQUzhMY3kwQnRyNGUwSHFycUo3OWlwUXdjSlEwejNRM2NXY1BEc1hnNndnMmF0eEhET1RSSkFQUVZaVDJTNmJoM1BOSHRlZlR1Z2gtLTJJOXY0Rkg3MF9UeTc2US1kdGE5Y2NKbE9GamhRWDJGZ3lBRXhmVUFFcjdQTmQybmJIWXpxMU1Za1ZHS2lZdFFGTkZJa1RvVWt4cWRINk1RZFZteEdTWF9ONTlzWHp6RkxacExvSE1JYm1iZHd1ZFAtaVZoaDZ2T2RhNkROZk02Vy1IN05ldF96VDlhTHFQ?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
   {
    "titre": "La tomate marocaine de nouveau attaquée en Espagne",
    "source": "Bladi.net",
@@ -50,17 +61,6 @@
    "source": "Économie Matin",
    "date": "2027-01-01T11:59:12.000Z",
    "lien": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0ZCZmNnSzlTSVFycC1Ub2hvckE3QkJXTTVZMmYyZm45OE5NOUFiS1IzXzU5bUJFaHNUZjhhb0Y3azIyTy1SOUFKcG5fR1ZQR3RfZVZSd25sQjJVYkUwb1VGRHN1elNES3A5eDJZUHR0UmpoZEJqOEtsSC1GZ3BkWVd3NTNaS0Y5Z1VnZV9TZXA?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "fl"
-   ]
-  },
-  {
-   "titre": "Maroc, Égypte, Sénégal, Afrique du Sud: positions et dynamiques dans le commerce espagnol de fruits et légumes frais en 2026",
-   "source": "Le360 Afrique",
-   "date": "2027-01-01T04:24:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOVzlnR09ZMzRWWUZaN1JIYnk3MGhNQ24yYWZya1c3NHNXbnF1c0xSa19mRkpUTTk0N1ZIbkJDaTVmd0NqMmNWUVFMZFpsMVRhVlFZQ0FtZVRRa0xtSzNOODdhYTBOb0tfMzRDd3U1TXBRb1dqRjdLd0Y4dHN2RUp3a0VSOExfc0U4VHgwcms5bTR2U0RvUzduNEpkd2pBWW5OWXhQVmM0SEpicndueGdxeWttRTFjNmpGMHhMUVpMcjBJQ0duMWxyNGpYQmZRR2R4UWJNX0dLeXpwQnpNVzIyUkZDR3lHU1B1d191NXBxM1dQdw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -444,6 +444,28 @@
    ]
   },
   {
+   "titre": "Concentré de tomate : à Ségou, six kilos de fruits pour un seul kilo de rouge",
+   "source": "Mali Actu",
+   "date": "2026-12-29T09:00:14.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUXVWV1Q4cHhXQmdkZTRYbkJkWUFOSkE4eXNnS1BLSlgxTzg2TlpZT1lSNUROVGk3c0JYb2w1dGUxNHBNc0pZWF9UWmdFMmVKYWp4by00YlE3bzZMME9xYi1RSkZIYWJ1TUlyRFRiRktyOFZTNEtrV3NzWDk3VElnVkdsamxnZEp4SEhCQzBVMGFOUnAzR3ZWd3hBb3XSAaQBQVVfeXFMTUJ6aFNzZVREX2Q5ZWpITlI2MzRDNGFZckxFSWJhdXQ2QzlFT0I5WkhpNHpfSjZYSjV1NDY1R0ZQVWlIMzNLdkxQRTJ6cUtHVjJ6aDBSTW5IMmM2Vzg1dC1wU3dIZWdrX0lSenp1Y0lEWXV3cVI2R2x0MXhEN29meWZtVGF5QWpxbkM3a1NPVzNtU1gzQnAydnVfQVAtOW9oVUk3aHE?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "fl"
+   ]
+  },
+  {
+   "titre": "« C’est tellement précieux » : dans l’ancienne école, l’épicerie solidaire est devenue un mini-supermarché pour les plus fragiles",
+   "source": "maville.com",
+   "date": "2026-12-28T18:35:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQQzlVZ1hwUUptU3ZUSFlzMXUzc2JzaU0wODc5WTdSLXljVlRtSVlFYVZqOWt2M2ZTckVReGlCYnp1WUlaWXlyVTJ3cDJlWWh1UjdHWFl4dVdZRm45T1FEbmg2STJTdXVJOWVrQklCa3VzazUwY2NGMElXY3FQLU5jSEZKUl8xZFczeVpXNFVmMHRhN3piT1dLSTczZGlXVE9fSDZsenVaOEpXUHM0Szc1c0FVbHVnemNCOWIwdi1jbFZ0VmRNY2VsUnNyZkhRMmc4dkN0T3ZtdmsyeHViVlFuX0w2azJaUVMyQ21BdGJOMXREa2tIcUVDT2JEbW50OGgybklMZFBuWEwxZWtaeWc?oc=5",
+   "resume": "",
+   "img": "",
+   "cats": [
+    "gms"
+   ]
+  },
+  {
    "titre": "Intermarché glisse des mini-sculptures de Richard Orlinski dans ses galettes des rois",
    "source": "Creapills",
    "date": "2026-12-28T14:28:04.000Z",
@@ -500,17 +522,6 @@
    ]
   },
   {
-   "titre": "[Le chiffre du jour] Grande distribution : les produits frais traditionnels pèsent 40 milliards d’euros dans les dépenses des Français et sont plébiscités par les seniors",
-   "source": "LSA conso",
-   "date": "2026-12-28T04:49:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQeUgyQmJ4X0Utb2t4WnJMX0VnaWhZZl9nN1ZlWWRuaUU1VlNCWXFDY0ZJN0w2ZVk0TWh5VmI1S1dwVHVPTHZwd05TT0dCMDl5T0tueEZtUXFSQkt0NW1mTk5zNDBKY3FIMGNzVmxHNFhVemhlRjA0ajI1aUJiNzhDS0hRcVpSdEtiaElmMWRQa01XQ3dpOUdjR2toWVUxaFhsQjBqd0FCeXl1OENXQW1lYVdHTnlOdTREMHAzTXFHVi1iOEliWGt4a1J4VTVyZXkxZklKODBOdTFfRFpSR2FJOFIzYkhpTklidTVmQkI2R3V6S0xFSUNSX3hvWjRJTU9mZXIzTF9DTVhmRjRpcFp4OC1kVnU1TllMM0Z2cW56eWxRcmFla1h1T3hSMWQ4V3YtUVFndGVXSkNIZmQta3V6MmpJUWxuWmZkbnIyTmtrVnQxU0NIcXB3eXZyQWVrRWtKd1NqZkpxYXk?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
    "titre": "Fruits et légumes sans pesticides : les 15 les moins touchés",
    "source": "ConsoGlobe",
    "date": "2026-12-28T00:39:04.000Z",
@@ -545,21 +556,10 @@
    ]
   },
   {
-   "titre": "À Pacy-sur-Eure, Les Éleveurs de la Charentonne ouvrent un magasin de produits locaux normands très attendu",
-   "source": "Actu.fr",
-   "date": "2026-12-27T07:00:02.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSlRkX3RtS3lkUzJ0eHIteUtoLUxIYVRyRThCYWkzWm1jNnh5YjllakJVbkVETzNCcmhxU3JwdzRxb1hmQ0lxN1JGaDFkem8xb21UWWZIWWpkZkxhUHd5eGZrQ2RxbG9Eb1hWTEVDWWtZM1hveEJDemZKMDctdml6T1VBekRma0J4dHNfRkc5bTB3Z2VzQjBqNnU0amczVE5ObGgwaktvUWJ2RldEU09lZWJpdWZLNV9xTjNsa25uWnFkck5HbjNZYmQ5Ujk0S2NadTJoUktveElJUGZRUG1qbkVpbV9QdUc1T1p3WFNkVlpIc1FoQUdVVUVB?oc=5",
-   "resume": "",
-   "img": "",
-   "cats": [
-    "gms"
-   ]
-  },
-  {
-   "titre": "VIDÉO. « On récupère les surplus agricoles » : en Maine-et-Loire, ils travaillent des légumes invendus pour leur conserverie",
-   "source": "Ouest-France",
-   "date": "2026-12-26T16:00:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPTUZBNmJVeEZ4bkZrQVBhTlhnT0ItYnhOb3g3OHRuU1RUX1VyUnEybnZudWZOenVoRkRIRXNpMWlaTkJlNWM3YVp3ekN2ZTRoYlF2Q3pRcmJJZllrbWFtV1dqRTI4WlJ5SkQxc29CTXRZNEJwYU5HcnIxZnFDZ1NCOXh0TExoTkhqQTRkSmRRcEhCM1FWZS1mQWxlSDQxREpRNWgwUjFndXRoVllhWlp6NFhpZEJQYmpveDFLRkVwOEcxV0hfR0pLLU4xT2xoSXhkUzkyQ1E0czlDblV6VENvWUV2MjY1TjRSN3MxTlFid2ZRU2toSjJGT0F0bDQ0dnlOVE44Q1dzcVVpbDRwWGhtQkFTd2l3d0xwN1VNdjhGTFBadXc?oc=5",
+   "titre": "Agriculture française : la production de légumes devrait chuter de 9 % et les prix à la production bondir de 19,1 % en 2026",
+   "source": "Le Média en 4-4-2",
+   "date": "2026-12-27T09:00:59.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbFIxM3Z4WS1JRVZUMEc1eUFJUG1yaWdiYlhnTldpZG5YNnpWWG05UmNDZFRkNnFmTFplbm80V3c4YTdabzRqVmplSUhlVmE2cldEQWhQWkxGR1FNX1JWTlNLUHpMQTUtZEhUalU3dUpfUjNmc3VEa1RDb0x5Qk9ablNybVRCaU1vTUZKS19CcTFGUXU4RDNuM1ZuQ2ZDb24tMTNsRDJyVWFOOUowSFV6QjZoMmI3OFM0RER6cG1EcW10OS05ZGkxTVRpc1I1cGRmMEdEMlpESGw?oc=5",
    "resume": "",
    "img": "",
    "cats": [
@@ -567,10 +567,10 @@
    ]
   },
   {
-   "titre": "Les prix des tomates risquent de flamber à l’approche du Ramadan sous l’effet du froid",
-   "source": "Le Matin.ma",
-   "date": "2026-12-26T12:20:00.000Z",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVEg3VkJoOGVramVqbVJ4UjBMX3ItTllrbURnOW8zeTlWUzBPcGtFNTRhQV9CV0xmM21UTHJwZS1GSHVlRUpKNG9wTXJ1T2RiMm1nYWN5YlpPVWVvVFlraWpCZkktZWlhN1oxblNvb3lTOURGNGY0R1BzZXBRZW13RzJSZXN5dlRZeDJleHN5ZnRScDdPc1B1Y28wRHh2N1HSAaQBQVVfeXFMUHlzWnNNQ2F1RVBzbWFneFFMbnhTSDBMNkhDdXdKcnZDMDNhdVRsTDljU3E1NnM1RXctWkdOSFh1elhRckhGNXhQdkIzRmhWZUlpYXprOHlxbjNjd0dSODFXZWUwdExmNGhlR08xcm5OSU5tT0kwZHJPV2JXQ2ZtNVJWNTdIaFo0SFpZMEQ4ZDVWMDNIZVpXSDQ2TTdCTHpFVHJqLW0?oc=5",
+   "titre": "VIDÉO. « On récupère les surplus agricoles » : en Maine-et-Loire, ils travaillent des légumes invendus pour leur conserverie",
+   "source": "Ouest-France",
+   "date": "2026-12-26T16:00:00.000Z",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPTUZBNmJVeEZ4bkZrQVBhTlhnT0ItYnhOb3g3OHRuU1RUX1VyUnEybnZudWZOenVoRkRIRXNpMWlaTkJlNWM3YVp3ekN2ZTRoYlF2Q3pRcmJJZllrbWFtV1dqRTI4WlJ5SkQxc29CTXRZNEJwYU5HcnIxZnFDZ1NCOXh0TExoTkhqQTRkSmRRcEhCM1FWZS1mQWxlSDQxREpRNWgwUjFndXRoVllhWlp6NFhpZEJQYmpveDFLRkVwOEcxV0hfR0pLLU4xT2xoSXhkUzkyQ1E0czlDblV6VENvWUV2MjY1TjRSN3MxTlFid2ZRU2toSjJGT0F0bDQ0dnlOVE44Q1dzcVVpbDRwWGhtQkFTd2l3d0xwN1VNdjhGTFBadXc?oc=5",
    "resume": "",
    "img": "",
    "cats": [
